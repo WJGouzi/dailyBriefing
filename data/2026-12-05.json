@@ -1,0 +1,1287 @@
+{
+  "issue": 24,
+  "date": "2026-12-05",
+  "weekday": "星期六",
+  "updatedAt": "2026-12-05T21:35:00+08:00",
+  "nextUpdates": [
+    "08:30"
+  ],
+  "quote": "把今天过完，明天再说明天的。",
+  "weather": {
+    "current": 13.8,
+    "high": 19.7,
+    "low": 10.4,
+    "condition": "晴",
+    "code": 0,
+    "humidity": 85,
+    "feelsLike": 14.0,
+    "wind": 1.0,
+    "rainChance": 0,
+    "uv": 4.15,
+    "sunrise": "07:46",
+    "sunset": "18:01",
+    "aqi": 240,
+    "aqiLabel": "重度污染",
+    "pm25": 323.2,
+    "pm10": 330.6,
+    "source": "Open-Meteo",
+    "observedAt": "21:30",
+    "advice": "夜里静风，霾还在；明天早晨 10℃ 左右，外套加一层，敏感人群少开窗。"
+  },
+  "oil": {
+    "id": "oil01",
+    "title": "92 号还是 8.11 元，12 月 10 日窗口再看",
+    "verdict": "已下调 · 按新价加",
+    "effective": "2026-11-26 24:00",
+    "before": {
+      "92": 8.46,
+      "95": 9.04,
+      "0": 8.09
+    },
+    "after": {
+      "92": 8.11,
+      "95": 8.67,
+      "0": 7.73
+    },
+    "delta": {
+      "92": -0.35,
+      "95": -0.37,
+      "0": -0.36
+    },
+    "reason": "上一轮国际原油均价低于上轮，变化率约 -8.37%，汽油每吨下调 440 元、柴油 425 元；年内第七次下调，也是连续第二次跌。",
+    "next": "截至 12 月 5 日 21:30 未收到新的调价通知，现行价仍按 11 月 26 日 24 时执行。下一轮窗口按 10 个工作日推算在 12 月 10 日 24 时。",
+    "note": "预测只作加油参考，最终以发改委调价通知为准。",
+    "source": "国家发改委 / 四川发改委 / 中国新闻网",
+    "tags": [
+      "油价",
+      "成都",
+      "民生"
+    ],
+    "forecast": {
+      "direction": "上调",
+      "range": "0.08–0.12",
+      "window": "12 月 10 日 24 时",
+      "prices": {
+        "0": 7.82,
+        "92": 8.2,
+        "95": 8.76
+      },
+      "text": "截至 12 月 5 日，预测下一轮（12 月 10 日 24 时）上调 0.08–0.12 元/升。布油仍在 96 美元附近，原油变化率由负转正；离窗口还有 3 个工作日，幅度会变，先按小幅上调准备。",
+      "note": "预测只作加油参考，最终以发改委调价为准。"
+    }
+  },
+  "news": [
+    {
+      "id": "n01",
+      "category": "财经",
+      "title": "比特币跌破4.5万美元，币圈去杠杆加速",
+      "summary": "加密市场连续两日大跌，杠杆仓位被集中清算，资金转向黄金和美债避险。",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/articles/3787417",
+      "tags": [
+        "比特币",
+        "加密"
+      ]
+    },
+    {
+      "id": "n02",
+      "category": "财经",
+      "title": "“P=BQP”传闻引发币圈大屠杀，OpenAI紧急否认",
+      "summary": "一份被指可攻破 P-256 的论文传闻搅动市场，OpenAI 称相关说法不实。",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/articles/3787425",
+      "tags": [
+        "加密",
+        "安全"
+      ]
+    },
+    {
+      "id": "n03",
+      "category": "财经",
+      "title": "华尔街押注明年“史诗级暴涨”，法兴警告这是危险的1999",
+      "summary": "多头押注流动性和 AI 资本开支继续推高估值，法兴认为定价已脱离盈利。",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/articles/3787431",
+      "tags": [
+        "美股",
+        "策略"
+      ]
+    },
+    {
+      "id": "n04",
+      "category": "财经",
+      "title": "三星150亿美元洽购摩丁，进军数据中心冷却",
+      "summary": "若交易落地，将是韩国最大海外收购案之一，目标直指 AI 数据中心热管理。",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/articles/3787436",
+      "tags": [
+        "三星",
+        "数据中心"
+      ]
+    },
+    {
+      "id": "n05",
+      "category": "财经",
+      "title": "明年超万亿美元“股东解禁”冲击美股",
+      "summary": "IPO 和私募股权锁定期集中到期，供给压力可能压低成长股估值。",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/articles/3787434",
+      "tags": [
+        "美股",
+        "流动性"
+      ]
+    },
+    {
+      "id": "n06",
+      "category": "财经",
+      "title": "全球养老金巨头加速撤离美国资产",
+      "summary": "美元资产配置比例下降，机构把仓位转向欧洲、日本和新兴市场。",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/articles/3787433",
+      "tags": [
+        "养老金",
+        "配置"
+      ]
+    },
+    {
+      "id": "n07",
+      "category": "财经",
+      "title": "日元跌破关口，野村称美财政部或默许日本单独干预",
+      "summary": "日本口头干预效果有限，市场开始押注实际入市，美方态度成关键。",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/articles/3787432",
+      "tags": [
+        "日元",
+        "汇率"
+      ]
+    },
+    {
+      "id": "n08",
+      "category": "财经",
+      "title": "大摩下调宁德时代目标价12%：降价换出清",
+      "summary": "储能和动力电池价格战延续，机构把 2027 年视为盈利低点。",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/articles/3787429",
+      "tags": [
+        "宁德时代",
+        "新能源"
+      ]
+    },
+    {
+      "id": "n09",
+      "category": "财经",
+      "title": "摩根士丹利邢自强：下一步关键是科技民生并重",
+      "summary": "谈明年政策组合：科技投资要继续，民生和消费端也要补上。",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/articles/3787426",
+      "tags": [
+        "宏观",
+        "政策"
+      ]
+    },
+    {
+      "id": "n10",
+      "category": "财经",
+      "title": "正大集团：从“在中国，为中国”迈向“在中国，为世界”",
+      "summary": "跨国企业把中国供应链和研发能力用于全球市场，投资逻辑正在变化。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743505.shtml",
+      "tags": [
+        "外资",
+        "供应链"
+      ]
+    },
+    {
+      "id": "n11",
+      "category": "财经",
+      "title": "11月中国仓储指数重回扩张区间",
+      "summary": "新订单和周转效率回升，行业运行企稳，但利润压力仍在。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743506.shtml",
+      "tags": [
+        "仓储",
+        "经济"
+      ]
+    },
+    {
+      "id": "n12",
+      "category": "财经",
+      "title": "共享充电宝将可在粤港澳三地通借通还",
+      "summary": "三地平台打通借还网络，跨城出行少一道押金和归还的麻烦。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743480.shtml",
+      "tags": [
+        "大湾区",
+        "消费"
+      ]
+    },
+    {
+      "id": "n13",
+      "category": "财经",
+      "title": "平陆运河通航重塑广西水运格局",
+      "summary": "江海联动后，西南货物出海多一条通道，港口和产业布局跟着调整。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743418.shtml",
+      "tags": [
+        "运河",
+        "物流"
+      ]
+    },
+    {
+      "id": "n14",
+      "category": "财经",
+      "title": "长沙发布“长沙智造 全球链接”出海成果",
+      "summary": "工程机械、电子信息和新能源企业把服务网络铺到海外，订单结构在变。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743411.shtml",
+      "tags": [
+        "长沙",
+        "制造"
+      ]
+    },
+    {
+      "id": "n15",
+      "category": "科技",
+      "title": "字节Seed：国产算力可能为大规模训练提供关键支撑",
+      "summary": "字节 Seed 团队谈训练基础设施，国产芯片和集群调度是下一阶段的变量。",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/articles/3787439",
+      "tags": [
+        "字节",
+        "算力"
+      ]
+    },
+    {
+      "id": "n16",
+      "category": "科技",
+      "title": "伯恩斯坦：DeepSeek+华为联手，击穿英伟达CUDA护城河",
+      "summary": "报告认为国产模型和芯片的软硬协同，正在削弱 CUDA 的锁定效应。",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/articles/3787435",
+      "tags": [
+        "DeepSeek",
+        "华为"
+      ]
+    },
+    {
+      "id": "n17",
+      "category": "科技",
+      "title": "高盛：2028年后半导体真正的瓶颈在封装和互连",
+      "summary": "摩尔定律放缓后，先进封装、光互连和材料成为新的黄金赛道。",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/articles/3787430",
+      "tags": [
+        "半导体",
+        "封装"
+      ]
+    },
+    {
+      "id": "n18",
+      "category": "科技",
+      "title": "DeepSeek爆改循环Transformer，4张GPU循环8轮",
+      "summary": "把循环结构接进 Transformer，用小算力换更长的推理深度，代码已开源。",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/articles/3787428",
+      "tags": [
+        "DeepSeek",
+        "模型"
+      ]
+    },
+    {
+      "id": "n19",
+      "category": "科技",
+      "title": "英伟达CUDA在GitHub被开源了",
+      "summary": "一个兼容层项目把 CUDA 调用搬到开源栈，生态锁定出现新的裂缝。",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/articles/3787421",
+      "tags": [
+        "CUDA",
+        "开源"
+      ]
+    },
+    {
+      "id": "n20",
+      "category": "科技",
+      "title": "AI催生材料缺口，光通信行业掀起并购潮",
+      "summary": "高速光模块需求上行，厂商向上游激光器和材料整合，抢产能。",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/articles/3787422",
+      "tags": [
+        "光通信",
+        "并购"
+      ]
+    },
+    {
+      "id": "n21",
+      "category": "科技",
+      "title": "买不到晶圆了？魏哲家：都怪芯片设备商",
+      "summary": "先进制程扩产受设备交付限制，台积电把矛盾指向供应链。",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/articles/3787420",
+      "tags": [
+        "台积电",
+        "晶圆"
+      ]
+    },
+    {
+      "id": "n22",
+      "category": "科技",
+      "title": "美国网安股单周暴涨，“千年虫”再现？",
+      "summary": "AI 攻击面扩大，资金涌入安全软件和身份认证，估值快速抬升。",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/articles/3787418",
+      "tags": [
+        "网络安全",
+        "美股"
+      ]
+    },
+    {
+      "id": "n23",
+      "category": "科技",
+      "title": "国家级脑机接口数据中心在沪启动筹建",
+      "summary": "统一采集、标注和共享脑机接口数据，给临床和算法团队做底座。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743434.shtml",
+      "tags": [
+        "脑机接口",
+        "数据"
+      ]
+    },
+    {
+      "id": "n24",
+      "category": "科技",
+      "title": "报告：中国新媒体行业数智技术应用持续深化",
+      "summary": "采编、分发和商业化都在用大模型，但版权和内容质量仍是短板。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743447.shtml",
+      "tags": [
+        "新媒体",
+        "AI"
+      ]
+    },
+    {
+      "id": "n25",
+      "category": "科技",
+      "title": "中国航空工业集团将携370余项装备亮相航展",
+      "summary": "一展三区，多项首秀，无人机和机载系统是看点。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743425.shtml",
+      "tags": [
+        "航空",
+        "航展"
+      ]
+    },
+    {
+      "id": "n26",
+      "category": "科技",
+      "title": "《全球媒体数智共享联合倡议》在长沙发布",
+      "summary": "倡议提出内容共享、技术共建和事实核查协作，先从小范围试点。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743430.shtml",
+      "tags": [
+        "媒体",
+        "合作"
+      ]
+    },
+    {
+      "id": "n27",
+      "category": "科技",
+      "title": "广西—北航东盟具身智能创新中心落地运营",
+      "summary": "面向东盟做机器人本体、场景数据和人才培养，先从工业巡检切入。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743443.shtml",
+      "tags": [
+        "具身智能",
+        "东盟"
+      ]
+    },
+    {
+      "id": "n28",
+      "category": "科技",
+      "title": "教学智能体应用广场数字人在沪亮相",
+      "summary": "把备课、答疑和实训做成可调用的智能体，学校可按场景选用。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-05/10743503.shtml",
+      "tags": [
+        "教育",
+        "智能体"
+      ]
+    },
+    {
+      "id": "n29",
+      "category": "汽车",
+      "title": "特斯拉辅助驾驶落地中国，首批覆盖四大车系",
+      "summary": "特斯拉 FSD 在国内分批推送，只支持 HW4.0 车型，选装价 6.4 万元。",
+      "source": "新浪汽车",
+      "url": "https://auto.sina.cn/2026-12-05/detail-inkazffk5248073.d.html?vt=4",
+      "tags": [
+        "特斯拉",
+        "智驾"
+      ]
+    },
+    {
+      "id": "n30",
+      "category": "汽车",
+      "title": "比亚迪巴西工厂员工破万，累计下线16万辆",
+      "summary": "本地化生产进入规模阶段，巴西成为比亚迪出海的重要支点。",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2553921",
+      "tags": [
+        "比亚迪",
+        "出海"
+      ]
+    },
+    {
+      "id": "n31",
+      "category": "汽车",
+      "title": "浙江：2028年新能源汽车年产量突破200万辆",
+      "summary": "三年行动计划把渗透率、集群产出和防止低效重复建设一起写进目标。",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/037/514.htm",
+      "tags": [
+        "浙江",
+        "新能源"
+      ]
+    },
+    {
+      "id": "n32",
+      "category": "汽车",
+      "title": "新能源车快充大量上线，监管权责待厘清",
+      "summary": "地库快充存在未备案、缺消防评估等问题，运营方和物业责任需要划清。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743227.shtml",
+      "tags": [
+        "充电",
+        "监管"
+      ]
+    },
+    {
+      "id": "n33",
+      "category": "体育",
+      "title": "短道速滑世巡赛北京站：中国小将决赛再现“兔子战术”",
+      "summary": "年轻选手用突然提速打乱对手节奏，主场观众看得过瘾。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-05/10743513.shtml",
+      "tags": [
+        "短道",
+        "北京"
+      ]
+    },
+    {
+      "id": "n34",
+      "category": "体育",
+      "title": "2026四会亚洲柔道公开赛收官，中国队获6金",
+      "summary": "年轻阵容以赛代练，多个级别打出有效得分，主场收获信心。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-05/10743501.shtml",
+      "tags": [
+        "柔道",
+        "中国队"
+      ]
+    },
+    {
+      "id": "n35",
+      "category": "体育",
+      "title": "国际赛事扎堆，“双奥之城”上演冰雪与水之歌",
+      "summary": "短道、花滑、冰球和游泳赛事接连落地，冬季体育消费跟着升温。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-05/10743479.shtml",
+      "tags": [
+        "冰雪",
+        "北京"
+      ]
+    },
+    {
+      "id": "n36",
+      "category": "体育",
+      "title": "国乒战胜德国队，晋级混团世界杯决赛",
+      "summary": "混双和单打都顶住关键分，明天与日本争冠。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-05/10743449.shtml",
+      "tags": [
+        "乒乓球",
+        "世界杯"
+      ]
+    },
+    {
+      "id": "n37",
+      "category": "文化",
+      "title": "古都西安上演“无界”剧场，艺术融入市井",
+      "summary": "把舞台搬进街区和小店，观众边走边看，古城空间成了布景。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-05/10743507.shtml",
+      "tags": [
+        "西安",
+        "戏剧"
+      ]
+    },
+    {
+      "id": "n38",
+      "category": "文化",
+      "title": "第八届海南岛国际电影节将展映108部中外影片",
+      "summary": "片单覆盖新导演、类型片和纪录片，海岛城市把首映和文旅绑在一起。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-05/10743500.shtml",
+      "tags": [
+        "电影",
+        "海南"
+      ]
+    },
+    {
+      "id": "n39",
+      "category": "文化",
+      "title": "福州启动2026书香文化月，水系文化融入全民阅读",
+      "summary": "沿河设阅读点，把书展、讲座和夜游串起来，城市阅读场景更日常。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-05/10743499.shtml",
+      "tags": [
+        "阅读",
+        "福州"
+      ]
+    },
+    {
+      "id": "n40",
+      "category": "文化",
+      "title": "柬埔寨珍贵文物亮相辽博，再现古代高棉文明",
+      "summary": "石雕和金属器跨海展出，展览把贸易、宗教和王朝更替讲成一条线。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-05/10743428.shtml",
+      "tags": [
+        "文物",
+        "展览"
+      ]
+    },
+    {
+      "id": "n41",
+      "category": "知识",
+      "title": "中外专家在上海共论大学人才培养",
+      "summary": "AI 时代课程怎么改、老师怎么用工具，讨论从“教什么”转向“怎么学”。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743508.shtml",
+      "tags": [
+        "教育",
+        "大学"
+      ]
+    },
+    {
+      "id": "n42",
+      "category": "知识",
+      "title": "学习型社会建设三年立项772个项目",
+      "summary": "终身学习制度开始立标准，社区、职业教育和在线平台都被纳入。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743451.shtml",
+      "tags": [
+        "学习",
+        "政策"
+      ]
+    },
+    {
+      "id": "n43",
+      "category": "知识",
+      "title": "数字技术助力华侨建筑遗产保护",
+      "summary": "病害预警、三维扫描和大模型解码一起上，先保住结构再谈活化。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/hr/2026/12-05/10743486.shtml",
+      "tags": [
+        "遗产",
+        "数字化"
+      ]
+    },
+    {
+      "id": "n44",
+      "category": "知识",
+      "title": "400余名中外师生同台演绎“北京之夜”",
+      "summary": "把在京求学故事排成歌舞和短剧，交流从课堂延伸到舞台。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-05/10743419.shtml",
+      "tags": [
+        "教育",
+        "交流"
+      ]
+    },
+    {
+      "id": "n45",
+      "category": "社会",
+      "title": "钟南山：医疗AI要回到临床，还要经得住多重考验",
+      "summary": "他提醒别只看模型分数，诊断路径、责任边界和医生培训都要跟上。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743497.shtml",
+      "tags": [
+        "医疗",
+        "AI"
+      ]
+    },
+    {
+      "id": "n46",
+      "category": "社会",
+      "title": "“雨林歌王”长臂猿五点多就睡？监测人员揭秘一天",
+      "summary": "红外相机和声学监测拼出长臂猿的作息，保护从了解开始。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743496.shtml",
+      "tags": [
+        "生态",
+        "海南"
+      ]
+    },
+    {
+      "id": "n47",
+      "category": "社会",
+      "title": "闽宁戏剧村落冬季研学破万人次",
+      "summary": "游客换装进村当“村民”，把移民故事和乡村运营接在一起。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743475.shtml",
+      "tags": [
+        "乡村",
+        "文旅"
+      ]
+    },
+    {
+      "id": "n48",
+      "category": "社会",
+      "title": "白眉企鹅在横琴长隆实现“五代同堂”",
+      "summary": "繁育群体稳定后，园区把重点转向基因多样性和公众科普。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743416.shtml",
+      "tags": [
+        "动物",
+        "横琴"
+      ]
+    },
+    {
+      "id": "n49",
+      "category": "美食",
+      "title": "“中华美食·西藏味道”美食大赛总决赛在拉萨开赛",
+      "summary": "高原食材和传统做法同台，比赛也在推本地餐饮的品牌化。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743509.shtml",
+      "tags": [
+        "美食",
+        "西藏"
+      ]
+    },
+    {
+      "id": "n50",
+      "category": "美食",
+      "title": "第四届广州茶文化节“大茶荟”开席",
+      "summary": "老茶仓、新茶饮和器皿品牌一起摆摊，喝茶这件事被做成城市活动。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/tp/2026/12-05/10743461.shtml",
+      "tags": [
+        "茶文化",
+        "广州"
+      ]
+    },
+    {
+      "id": "n51",
+      "category": "美食",
+      "title": "“中餐”申遗成功，申报参与者盼以职教赋能传承",
+      "summary": "从技艺保护转向人才培养，下一步是把标准、师徒制和海外门店接起来。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743437.shtml",
+      "tags": [
+        "中餐",
+        "非遗"
+      ]
+    },
+    {
+      "id": "n52",
+      "category": "美食",
+      "title": "广西钦州大蚝的绿色转身",
+      "summary": "蚝田和运河治理一起推进，养殖户按水质和密度调整，产量更稳。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743446.shtml",
+      "tags": [
+        "水产",
+        "广西"
+      ]
+    }
+  ],
+  "github": [
+    {
+      "id": "g01",
+      "name": "langchain-ai/open_deep_research",
+      "url": "https://github.com/langchain-ai/open_deep_research",
+      "stars": 109000,
+      "language": "Python",
+      "desc": "把深度研究拆成检索、读页、写报告的多代理流程，适合做行业调研和长文资料整理。",
+      "tags": [
+        "Agent",
+        "研究"
+      ]
+    },
+    {
+      "id": "g02",
+      "name": "microsoft/autogen",
+      "url": "https://github.com/microsoft/autogen",
+      "stars": 56000,
+      "language": "Python",
+      "desc": "微软的多代理框架，擅长把角色、工具和对话编排成可调试的工作流，适合原型到生产。",
+      "tags": [
+        "Agent",
+        "框架"
+      ]
+    },
+    {
+      "id": "g03",
+      "name": "run-llama/llama_index",
+      "url": "https://github.com/run-llama/llama_index",
+      "stars": 49000,
+      "language": "Python",
+      "desc": "围绕数据和检索搭 LLM 应用，文档解析、索引、查询引擎一条龙，适合 RAG 项目。",
+      "tags": [
+        "RAG",
+        "数据"
+      ]
+    },
+    {
+      "id": "g04",
+      "name": "mem0ai/mem0",
+      "url": "https://github.com/mem0ai/mem0",
+      "stars": 47000,
+      "language": "Python",
+      "desc": "给 agent 加长期记忆层，自动抽取用户偏好和事实，适合做跨会话的个性化助手。",
+      "tags": [
+        "记忆",
+        "Agent"
+      ]
+    },
+    {
+      "id": "g05",
+      "name": "browserbase/stagehand",
+      "url": "https://github.com/browserbase/stagehand",
+      "stars": 21000,
+      "language": "TypeScript",
+      "desc": "让模型用自然语言操作浏览器，点击、填表、抓取都能编排，适合做网页自动化和巡检。",
+      "tags": [
+        "浏览器",
+        "自动化"
+      ]
+    },
+    {
+      "id": "g06",
+      "name": "sgl-project/sglang",
+      "url": "https://github.com/sgl-project/sglang",
+      "stars": 25000,
+      "language": "Python",
+      "desc": "高性能 LLM 推理和服务框架，擅长结构化输出和高并发，适合自建推理集群。",
+      "tags": [
+        "推理",
+        "部署"
+      ]
+    },
+    {
+      "id": "g07",
+      "name": "huggingface/smolagents",
+      "url": "https://github.com/huggingface/smolagents",
+      "stars": 25000,
+      "language": "Python",
+      "desc": "轻量 agent 库，代码和工具调用都写得很直白，适合教学、快速验证和小型自动化。",
+      "tags": [
+        "Agent",
+        "轻量"
+      ]
+    },
+    {
+      "id": "g08",
+      "name": "livekit/agents",
+      "url": "https://github.com/livekit/agents",
+      "stars": 10000,
+      "language": "Python",
+      "desc": "面向实时语音和视频的 agent 框架，延迟低、可打断，适合做语音客服和陪伴应用。",
+      "tags": [
+        "语音",
+        "实时"
+      ]
+    }
+  ],
+  "tips": [
+    {
+      "id": "t01",
+      "title": "用 todo_write 把大任务拆成看得见的步骤",
+      "body": "任务一复杂就容易漏步骤。先让 agent 写一份 todo，边做边勾，最后你一眼能看出哪里没做完。",
+      "example": "先列一份 todo，再按顺序做，完成一项就更新一项",
+      "links": [
+        {
+          "label": "官方 · 工具文档",
+          "url": "https://deepseek-harness.github.io/docs/tools/todo_write"
+        },
+        {
+          "label": "社区 · 任务拆解",
+          "url": "https://github.com/obra/superpowers"
+        }
+      ],
+      "tags": [
+        "计划",
+        "执行"
+      ]
+    },
+    {
+      "id": "t02",
+      "title": "让 agent 自己看截图验收",
+      "body": "排版、图表和报错窗口，文字描述容易失真；直接让它读图，按布局和元素逐项核对。",
+      "example": "打开这个页面截图，检查按钮有没有被遮挡",
+      "links": [
+        {
+          "label": "官方 · 读图工具",
+          "url": "https://deepseek-harness.github.io/docs/tools/read_image"
+        },
+        {
+          "label": "社区 · 视觉验收",
+          "url": "https://github.com/liustack/modlens"
+        }
+      ],
+      "tags": [
+        "视觉",
+        "验收"
+      ]
+    },
+    {
+      "id": "t03",
+      "title": "抓网页先清洗，再交给模型",
+      "body": "外部页面可能带脚本、广告和奇怪字符；先取正文、去标签，再让模型读，既省 token 也更稳。",
+      "example": "抓这篇文章，提正文，去掉导航和广告再总结",
+      "links": [
+        {
+          "label": "官方 · 抓取工具",
+          "url": "https://deepseek-harness.github.io/docs/tools/web_fetch"
+        },
+        {
+          "label": "社区 · 内容清洗",
+          "url": "https://github.com/mozilla/readability"
+        }
+      ],
+      "tags": [
+        "抓取",
+        "清洗"
+      ]
+    },
+    {
+      "id": "t04",
+      "title": "大规模分叉用 workflow 脚本编排",
+      "body": "几十个文件、上百个页面要并行处理时，写一段 workflow 比逐个对话更省心，失败也能单独重跑。",
+      "example": "用 workflow 并行审这 40 个文件，按严重级别汇总",
+      "links": [
+        {
+          "label": "官方 · 工作流",
+          "url": "https://deepseek-harness.github.io/docs/tools/workflow"
+        },
+        {
+          "label": "社区 · 编排实践",
+          "url": "https://github.com/obra/superpowers"
+        }
+      ],
+      "tags": [
+        "编排",
+        "批量"
+      ]
+    },
+    {
+      "id": "t05",
+      "title": "让子代理带着上下文做评审",
+      "body": "主对话写得正热时，开一个 fork 子代理专门挑错，它能看到前文，又不会把主对话搅乱。",
+      "example": "fork 一个评审代理，只看这次改动有没有边界问题",
+      "links": [
+        {
+          "label": "官方 · 子代理",
+          "url": "https://deepseek-harness.github.io/docs/tools/subagent_fork"
+        },
+        {
+          "label": "社区 · 评审流程",
+          "url": "https://github.com/github/awesome-copilot"
+        }
+      ],
+      "tags": [
+        "子代理",
+        "评审"
+      ]
+    },
+    {
+      "id": "t06",
+      "title": "后台任务别靠记忆，用 job_list 找回来",
+      "body": "长任务跑在后台，关掉窗口也不怕；先列 job，再按 id 取输出，不会把同一件事重复跑一遍。",
+      "example": "列一下现在的后台任务，把昨晚那个构建结果发我",
+      "links": [
+        {
+          "label": "官方 · 任务列表",
+          "url": "https://deepseek-harness.github.io/docs/tools/job_list"
+        },
+        {
+          "label": "社区 · 后台任务",
+          "url": "https://github.com/obra/superpowers"
+        }
+      ],
+      "tags": [
+        "后台",
+        "任务"
+      ]
+    },
+    {
+      "id": "t07",
+      "title": "改定时任务前先 schedule_view",
+      "body": "先看当前 RRULE、目标和下一次触发，再决定改哪一项；盲目 edit 容易把时间或会话改错。",
+      "example": "先看这个定时任务的配置，再把 22:30 取消",
+      "links": [
+        {
+          "label": "官方 · 任务查看",
+          "url": "https://deepseek-harness.github.io/docs/tools/schedule_view"
+        },
+        {
+          "label": "社区 · 定时实践",
+          "url": "https://github.com/obra/superpowers"
+        }
+      ],
+      "tags": [
+        "定时",
+        "运维"
+      ]
+    },
+    {
+      "id": "t08",
+      "title": "跨多轮的目标用 create_goal 挂住",
+      "body": "不是每件事都能一轮做完。把目标写清楚，让 agent 每轮接着推进，做完再标记完成，不会聊着聊着忘了。",
+      "example": "建一个目标：这周把站点迁移做完，每轮汇报进度",
+      "links": [
+        {
+          "label": "官方 · 目标",
+          "url": "https://deepseek-harness.github.io/docs/tools/create_goal"
+        },
+        {
+          "label": "社区 · 长任务",
+          "url": "https://github.com/obra/superpowers"
+        }
+      ],
+      "tags": [
+        "目标",
+        "长任务"
+      ]
+    },
+    {
+      "id": "t09",
+      "title": "翻群聊记录用 dsh_im_group_history",
+      "body": "要找之前发过的文件或结论，直接按群和时间翻归档，比在聊天窗口里一路往上滑快得多。",
+      "example": "翻一下设计群上周的文件，找那个 Figma 链接",
+      "links": [
+        {
+          "label": "官方 · 群聊归档",
+          "url": "https://deepseek-harness.github.io/docs/tools/dsh_im_group_history"
+        },
+        {
+          "label": "社区 · IM 使用",
+          "url": "https://github.com/obra/superpowers"
+        }
+      ],
+      "tags": [
+        "IM",
+        "归档"
+      ]
+    },
+    {
+      "id": "t10",
+      "title": "工具不生效，先看 ops_status",
+      "body": "插件、MCP 或内置工具突然不可用时，先读发布诊断，确认是没加载、版本不匹配还是权限被挡。",
+      "example": "ops_status 看一下，为什么这个工具没出现",
+      "links": [
+        {
+          "label": "官方 · 状态诊断",
+          "url": "https://deepseek-harness.github.io/docs/tools/ops_status"
+        },
+        {
+          "label": "社区 · 排障",
+          "url": "https://github.com/obra/superpowers"
+        }
+      ],
+      "tags": [
+        "排障",
+        "工具"
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "id": "sk01",
+      "name": "brooks-test",
+      "source": "社区",
+      "desc": "把测试套件拆开看脆不脆、慢不慢，改动前先知道哪块最该补，适合接手老项目。",
+      "tags": [
+        "测试",
+        "质量"
+      ],
+      "links": [
+        {
+          "label": "GitHub · 来源",
+          "url": "https://github.com/obra/superpowers"
+        }
+      ]
+    },
+    {
+      "id": "sk02",
+      "name": "brooks-audit",
+      "source": "社区",
+      "desc": "扫模块依赖、分层和循环引用，回答代码为什么越改越乱，适合接手陌生仓库。",
+      "tags": [
+        "架构",
+        "审计"
+      ],
+      "links": [
+        {
+          "label": "GitHub · 来源",
+          "url": "https://github.com/obra/superpowers"
+        }
+      ]
+    },
+    {
+      "id": "sk03",
+      "name": "brooks-health",
+      "source": "社区",
+      "desc": "一次给 PR、架构、技术债和测试打分，适合发布前做整体体检，找到最该先修的那块。",
+      "tags": [
+        "体检",
+        "工程"
+      ],
+      "links": [
+        {
+          "label": "GitHub · 来源",
+          "url": "https://github.com/obra/superpowers"
+        }
+      ]
+    },
+    {
+      "id": "sk04",
+      "name": "guizang-ppt-skill",
+      "source": "社区",
+      "desc": "把大纲或文档排成横向翻页网页 PPT，带演讲者视图和背景，适合分享与内部汇报。",
+      "tags": [
+        "演示",
+        "网页"
+      ],
+      "links": [
+        {
+          "label": "GitHub · 来源",
+          "url": "https://github.com/op7418/guizang-skill"
+        }
+      ]
+    },
+    {
+      "id": "sk05",
+      "name": "guizang-social-card-skill",
+      "source": "社区",
+      "desc": "把文章或照片做成小红书图文、封面和实况卡片，3:4 与九宫格都能出，适合内容分发。",
+      "tags": [
+        "社交卡片",
+        "设计"
+      ],
+      "links": [
+        {
+          "label": "GitHub · 来源",
+          "url": "https://github.com/op7418/guizang-skill"
+        }
+      ]
+    },
+    {
+      "id": "sk06",
+      "name": "office",
+      "source": "官方",
+      "desc": "读写 Word、Excel、PPT，做周报、数据表和汇报稿不用换工具，适合文档全流程。",
+      "tags": [
+        "Office",
+        "文档"
+      ],
+      "links": [
+        {
+          "label": "GitHub · 来源",
+          "url": "https://github.com/anthropics/skills"
+        }
+      ]
+    },
+    {
+      "id": "sk07",
+      "name": "office-xlsx",
+      "source": "官方",
+      "desc": "专做 Excel 读写、公式和校验，批量整理数据、做周报表格时直接改单元格，适合表格活。",
+      "tags": [
+        "Excel",
+        "表格"
+      ],
+      "links": [
+        {
+          "label": "GitHub · 来源",
+          "url": "https://github.com/anthropics/skills"
+        }
+      ]
+    },
+    {
+      "id": "sk08",
+      "name": "code-review-excellence",
+      "source": "社区",
+      "desc": "给 PR 做结构化审查，按正确性、可读性和边界条件给修改建议，适合合并前过一遍。",
+      "tags": [
+        "代码审查",
+        "协作"
+      ],
+      "links": [
+        {
+          "label": "GitHub · 来源",
+          "url": "https://github.com/github/awesome-copilot"
+        }
+      ]
+    },
+    {
+      "id": "sk09",
+      "name": "web-design-guidelines",
+      "source": "社区",
+      "desc": "按现代网页规范检查排版、交互和可访问性，适合做落地页或改旧页面前对照。",
+      "tags": [
+        "网页",
+        "设计"
+      ],
+      "links": [
+        {
+          "label": "GitHub · 来源",
+          "url": "https://github.com/vercel-labs/agent-skills"
+        }
+      ]
+    },
+    {
+      "id": "sk10",
+      "name": "machine",
+      "source": "社区",
+      "desc": "把一句机械描述变成可交互 3D 仿真和短片，适合讲原理、做科普或产品演示。",
+      "tags": [
+        "3D",
+        "科普"
+      ],
+      "links": [
+        {
+          "label": "GitHub · 来源",
+          "url": "https://github.com/liustack/machine"
+        }
+      ]
+    }
+  ],
+  "history": [
+    {
+      "id": "h01",
+      "year": "1492",
+      "title": "哥伦布船队抵达伊斯帕尼奥拉岛",
+      "body": "哥伦布在加勒比海继续航行，抵达今天的海地和多米尼加一带，欧洲与美洲的接触由此改写。",
+      "tags": [
+        "航海",
+        "美洲"
+      ]
+    },
+    {
+      "id": "h02",
+      "year": "1791",
+      "title": "莫扎特在维也纳去世",
+      "body": "35 岁的莫扎特留下《安魂曲》未完成稿；死因至今没有定论，作品却一直演到今天。",
+      "tags": [
+        "音乐",
+        "维也纳"
+      ]
+    },
+    {
+      "id": "h03",
+      "year": "1901",
+      "title": "沃尔特·迪士尼出生",
+      "body": "他后来把动画从短片带进长片，《白雪公主》和迪士尼乐园改变了大众娱乐的形态。",
+      "tags": [
+        "动画",
+        "美国"
+      ]
+    },
+    {
+      "id": "h04",
+      "year": "1933",
+      "title": "美国禁酒令正式废除",
+      "body": "宪法第二十一修正案生效，持续 13 年的全国禁酒结束，酒类生产和销售重新合法化。",
+      "tags": [
+        "美国",
+        "法律"
+      ]
+    },
+    {
+      "id": "h05",
+      "year": "1952",
+      "title": "伦敦“大雾”开始",
+      "body": "连续几天的浓雾和燃煤污染造成上万人死亡，推动英国后来出台清洁空气法。",
+      "tags": [
+        "环境",
+        "伦敦"
+      ]
+    }
+  ],
+  "travel": {
+    "id": "tr14",
+    "title": "去广汉看三星堆，下午逛雒城",
+    "subtitle": "成都 → 广汉 → 三星堆 → 雒城",
+    "intro": "自驾一个小时到广汉，上午看三星堆，下午进雒城老城走走；不赶景点，一天刚好。",
+    "duration": "1 天",
+    "budget": "三星堆门票约 72 元 · 雒城免费 · 午饭人均 40–60 元",
+    "distance": "成都到广汉约 60 公里，自驾 1 小时",
+    "best": "全年，工作日人少",
+    "route": [
+      {
+        "time": "08:30",
+        "name": "成都出发 · 成绵高速",
+        "text": "走成绵高速到广汉，周末早走，避开出城车流。"
+      },
+      {
+        "time": "09:30",
+        "name": "三星堆博物馆",
+        "text": "先看青铜大立人、金面具和神树；租个讲解器，慢慢看 2.5 小时。"
+      },
+      {
+        "time": "12:30",
+        "name": "广汉市区 · 午饭",
+        "text": "吃缠丝兔、连山回锅肉或一碗杂酱面，城区小馆子人均四五十。"
+      },
+      {
+        "time": "14:00",
+        "name": "雒城遗址 · 房湖公园",
+        "text": "沿城墙和城门走一圈，房湖公园里喝茶、看本地人下棋，节奏慢下来。"
+      },
+      {
+        "time": "16:30",
+        "name": "老城喝茶",
+        "text": "找家临街茶馆坐半小时，晒太阳；冬天风大，外套别脱太快。"
+      },
+      {
+        "time": "18:00",
+        "name": "返程",
+        "text": "回成都约 1 小时；不想赶夜路就吃完晚饭再走。"
+      }
+    ],
+    "tips": [
+      "三星堆需提前预约，周一闭馆，出发前看官方公告。",
+      "博物馆里不能用闪光灯，青铜器展柜反光，拍照别贴太近。",
+      "雒城和房湖公园免费，部分小景点单独收费。",
+      "自驾走成绵高速，回程避开晚高峰。"
+    ],
+    "images": [
+      {
+        "src": "assets/sanxingdui.jpg",
+        "alt": "三星堆青铜大立人",
+        "caption": "三星堆青铜大立人，2017 年。图 / Siyuwj · CC BY-SA 4.0"
+      },
+      {
+        "src": "assets/guanghan-luocheng.jpg",
+        "alt": "广汉雒城城门",
+        "caption": "广汉雒城城门。图 / MspreilsCN · CC0"
+      }
+    ],
+    "source": "综合 三星堆博物馆 / 广汉文旅公开信息",
+    "tags": [
+      "成都周边",
+      "一日游",
+      "广汉"
+    ]
+  },
+  "city": {
+    "name": "成都",
+    "province": "四川省",
+    "lat": 30.67,
+    "lon": 104.07,
+    "source": "网络 IP 定位",
+    "note": "中国电信 171.217.181.28，IP 定位可能有偏差"
+  }
+}

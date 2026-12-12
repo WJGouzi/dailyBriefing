@@ -1,0 +1,980 @@
+{
+  "date": "2026-11-28",
+  "weekday": "星期六",
+  "issue": 12,
+  "updatedAt": "2026-11-28T22:30:00+08:00",
+  "nextUpdates": [
+    "08:30",
+    "22:30"
+  ],
+  "city": {
+    "name": "成都",
+    "province": "四川省",
+    "lat": 30.67,
+    "lon": 104.07,
+    "source": "网络 IP 定位",
+    "note": "中国电信 171.217.181.28，IP 定位可能有偏差"
+  },
+  "weather": {
+    "current": 11.3,
+    "high": 17.3,
+    "low": 6.6,
+    "condition": "晴",
+    "code": 0,
+    "humidity": 82,
+    "feelsLike": 9.8,
+    "wind": 6.8,
+    "rainChance": 0,
+    "uv": 4.45,
+    "sunrise": "07:40",
+    "sunset": "18:02",
+    "aqi": 194,
+    "aqiLabel": "偏高",
+    "pm25": 144.8,
+    "advice": "夜里 10℃ 出头，明早 7℃ 左右，外套别收。AQI 194、PM2.5 偏高，关窗，敏感人群少在户外久留。",
+    "source": "Open-Meteo",
+    "observedAt": "22:30",
+    "pm10": 150.4
+  },
+  "news": [
+    {
+      "id": "n01",
+      "category": "财经",
+      "title": "美国“黑五”购物季遇冷：消费者削减预算、缩短清单",
+      "summary": "今年黑五，消费者更早开始比价、缩短购物清单，折扣力度也没能把人拉回商场。",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/articles/3786876",
+      "tags": [
+        "财经"
+      ]
+    },
+    {
+      "id": "n02",
+      "category": "财经",
+      "title": "美国 10 月贸易逆差创一年半新高：AI 基建推高进口",
+      "summary": "AI 数据中心和算力设备进口增加，把美国 10 月进口额推上历史高位，贸易逆差随之扩大。",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/articles/3786881",
+      "tags": [
+        "财经"
+      ]
+    },
+    {
+      "id": "n03",
+      "category": "财经",
+      "title": "标普创 19 个月最佳一周：AI 交易巨震后收高",
+      "summary": "黄仁勋回归、政策押注和监管风险交织，AI 板块经历剧烈波动，标普仍录得 19 个月来最好的一周。",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/articles/3786878",
+      "tags": [
+        "财经"
+      ]
+    },
+    {
+      "id": "n04",
+      "category": "财经",
+      "title": "铝市场逼空惊动 LME：一场库存危机如何把交易所推向险境",
+      "summary": "铝库存偏紧、空头被迫回补，LME 紧急出手干预；交易所的库存和规则再次成为焦点。",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/articles/3786875",
+      "tags": [
+        "财经"
+      ]
+    },
+    {
+      "id": "n05",
+      "category": "财经",
+      "title": "日本烟草大涨：市场押注其与奥驰亚联手收购帝国品牌",
+      "summary": "投资者押注日本烟草与奥驰亚可能联手收购并分拆帝国品牌，相关公司股价随之波动。",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/articles/3786874",
+      "tags": [
+        "财经"
+      ]
+    },
+    {
+      "id": "n06",
+      "category": "财经",
+      "title": "高盛 Molavi：AI 拥挤交易退潮后，市场进入“脆弱平衡”",
+      "summary": "高盛交易员认为，AI 拥挤交易退潮后市场看似平静，但信贷风险会决定后市方向。",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/articles/3786880",
+      "tags": [
+        "财经"
+      ]
+    },
+    {
+      "id": "n07",
+      "category": "科技",
+      "title": "OpenAI 反击苹果：指控窃取商业机密、威胁供应商",
+      "summary": "OpenAI 与苹果的诉讼战升级，OpenAI 称苹果窃取商业机密并向供应商施压；苹果尚未详细回应。",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/articles/3786877",
+      "tags": [
+        "科技"
+      ]
+    },
+    {
+      "id": "n08",
+      "category": "科技",
+      "title": "美存储芯片与光通信领涨，纳指涨 2.3%",
+      "summary": "美股AI交易回暖，存储芯片、光通信领涨，纳指涨 2.3%；金银铜齐涨，美债下跌，原油冲高回落。",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/articles/3786838",
+      "tags": [
+        "科技"
+      ]
+    },
+    {
+      "id": "n09",
+      "category": "科技",
+      "title": "7050 亿美元 AI 债与 CCC 级“垃圾债”承压",
+      "summary": "信贷市场表里不一：AI 相关债务规模已到 7050 亿美元，低评级债券承压，优质企业仍在独自坚挺。",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/articles/3786882",
+      "tags": [
+        "科技"
+      ]
+    },
+    {
+      "id": "n10",
+      "category": "科技",
+      "title": "Anthropic 周五收涨 10.98%，重新站上发行价",
+      "summary": "Anthropic 周五收涨 10.98% 至 91.88 美元，重新回到发行价上方，AI 板块情绪有所修复。",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/articles/3786884",
+      "tags": [
+        "科技"
+      ]
+    },
+    {
+      "id": "n11",
+      "category": "科技",
+      "title": "美国空军核心云平台 Cloud One 遭黑客入侵",
+      "summary": "Cloud One 被曝遭入侵，内部人士警告“事态极其严重”；美军正在排查影响范围。",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/articles/3786872",
+      "tags": [
+        "科技"
+      ]
+    },
+    {
+      "id": "n12",
+      "category": "科技",
+      "title": "DeepSeek App 更新账单，网友猜测要收费",
+      "summary": "DeepSeek App 突然更新账单页面，引发“要收费了”的猜测；官方尚未给出完整说明。",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/articles/3786869",
+      "tags": [
+        "科技"
+      ]
+    },
+    {
+      "id": "n13",
+      "category": "汽车",
+      "title": "支付宝加码车载支付，争夺汽车里的交易入口",
+      "summary": "支付宝把支付能力往车机里搬，停车、充电、加油等场景先落地，争夺智能汽车的交易入口。",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/articles/3786870",
+      "tags": [
+        "汽车"
+      ]
+    },
+    {
+      "id": "n14",
+      "category": "汽车",
+      "title": "阿维塔要抢问界 M9 的生意",
+      "summary": "阿维塔把目标对准问界 M9 所在的高端市场，产品和服务策略都在往“抢存量”上调。",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/articles/3786867",
+      "tags": [
+        "汽车"
+      ]
+    },
+    {
+      "id": "n15",
+      "category": "体育",
+      "title": "近 500 名骑友“骑”聚广州增城",
+      "summary": "广州增城举行骑行活动，近 500 名爱好者参加，路线串起当地山水和乡村绿道。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/ty/2026/11-28/10739388.shtml",
+      "tags": [
+        "体育"
+      ]
+    },
+    {
+      "id": "n16",
+      "category": "体育",
+      "title": "22 国留学生齐聚中国北疆对弈",
+      "summary": "来自 22 个国家的留学生在北疆参加棋类交流活动，以棋会友，体验中国传统文化。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/ty/2026/11-28/10739366.shtml",
+      "tags": [
+        "体育"
+      ]
+    },
+    {
+      "id": "n17",
+      "category": "体育",
+      "title": "中国男子冰球职业联赛：辽宁沈阳队战胜深圳队",
+      "summary": "中国男子冰球职业联赛继续进行，辽宁沈阳队在与深圳队的比赛中拿下胜利。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/ty/2026/11-28/10739228.shtml",
+      "tags": [
+        "体育"
+      ]
+    },
+    {
+      "id": "n18",
+      "category": "体育",
+      "title": "黄河流域九省（区）羽毛球邀请赛银川开赛",
+      "summary": "黄河流域九省（区）羽毛球邀请赛在银川开赛，选手们将进行多轮角逐。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/ty/2026/11-28/10739222.shtml",
+      "tags": [
+        "体育"
+      ]
+    },
+    {
+      "id": "n19",
+      "category": "文化",
+      "title": "作家刘震云：文学的底色一定是哲学",
+      "summary": "刘震云在分享中谈到，文学写的是生活，但底色一定是哲学；好作品要能穿过故事看到人。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/cul/2026/11-28/10739403.shtml",
+      "tags": [
+        "文化"
+      ]
+    },
+    {
+      "id": "n20",
+      "category": "文化",
+      "title": "海内外专家学者北京论舞蹈、促文明互鉴",
+      "summary": "舞蹈论坛在北京举行，海内外学者从创作、教育和跨文化交流等角度讨论舞蹈的当代表达。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/cul/2026/11-28/10739369.shtml",
+      "tags": [
+        "文化"
+      ]
+    },
+    {
+      "id": "n21",
+      "category": "知识",
+      "title": "中国首次发现南方猛犸象完整头骨",
+      "summary": "考古人员在南方发现猛犸象完整头骨化石，为研究猛犸象的分布和迁徙提供了新证据。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/cul/2026/11-28/10739235.shtml",
+      "tags": [
+        "知识"
+      ]
+    },
+    {
+      "id": "n22",
+      "category": "知识",
+      "title": "为什么要打穿天山？独库公路“姊妹线”的隧道难题",
+      "summary": "独库公路“姊妹线”要穿越天山，隧道面临地质、通风和冬季施工等多重难题，工程团队给出了方案。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/txy/2026/11-28/10739127.shtml",
+      "tags": [
+        "知识"
+      ]
+    },
+    {
+      "id": "n23",
+      "category": "社会",
+      "title": "台湾建筑师团队驻村“陪护”福建古村新生",
+      "summary": "台湾建筑师团队住进福建古村，从老屋修缮、公共空间到业态引入，陪村民一起做改造。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/sh/2026/11-28/10739371.shtml",
+      "tags": [
+        "社会"
+      ]
+    },
+    {
+      "id": "n24",
+      "category": "社会",
+      "title": "北京永定河故道沉船发掘始末",
+      "summary": "永定河故道发现沉船，考古人员还原了船只结构、装载和沉没过程，为运河交通研究补上一块拼图。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/sh/2026/11-28/10739110.shtml",
+      "tags": [
+        "社会"
+      ]
+    },
+    {
+      "id": "n25",
+      "category": "美食",
+      "title": "几道潮粤菜，让普京回国前打包带上飞机",
+      "summary": "普京在深圳出席活动期间尝到潮粤菜，回国前还把心仪的菜打包带上飞机；美食成了交流的轻松话题。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/dxw/2026/11-28/10739343.shtml",
+      "tags": [
+        "美食"
+      ]
+    },
+    {
+      "id": "n26",
+      "category": "美食",
+      "title": "安徽太和板面“煮”出 200 亿元产业",
+      "summary": "太和板面从街边小吃做成连锁和预包装产业，带动面粉、辣椒、冷链和就业，年产值到 200 亿元。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/cj/2026/11-28/10739355.shtml",
+      "tags": [
+        "美食"
+      ]
+    }
+  ],
+  "github": [
+    {
+      "id": "g01",
+      "name": "vllm-project/vllm",
+      "url": "https://github.com/vllm-project/vllm",
+      "stars": 61000,
+      "language": "Python",
+      "desc": "高吞吐 LLM 推理与服务引擎，PagedAttention 把显存利用率拉高；自建 API 时先看它。",
+      "tags": [
+        "推理",
+        "部署"
+      ]
+    },
+    {
+      "id": "g02",
+      "name": "ollama/ollama",
+      "url": "https://github.com/ollama/ollama",
+      "stars": 154000,
+      "language": "Go",
+      "desc": "一条命令在本机跑开源模型，模型拉取、量化、API 都打包好了；做本地 demo 最省事。",
+      "tags": [
+        "本地",
+        "模型"
+      ]
+    },
+    {
+      "id": "g03",
+      "name": "comfyanonymous/ComfyUI",
+      "url": "https://github.com/comfyanonymous/ComfyUI",
+      "stars": 83000,
+      "language": "Python",
+      "desc": "节点式扩散模型工作流，出图、视频、放大都能拼；适合把生成流程做成可复用的图。",
+      "tags": [
+        "图像",
+        "工作流"
+      ]
+    },
+    {
+      "id": "g04",
+      "name": "Aider-AI/aider",
+      "url": "https://github.com/Aider-AI/aider",
+      "stars": 39000,
+      "language": "Python",
+      "desc": "终端里的结对编程 agent，直接改仓库、跑测试、提交 commit；小步改代码很顺手。",
+      "tags": [
+        "编程",
+        "Agent"
+      ]
+    },
+    {
+      "id": "g05",
+      "name": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "stars": 47000,
+      "language": "Python",
+      "desc": "把 LoRA/QLoRA 微调做得更快更省显存，单卡也能玩；适合拿开源模型改自己的任务。",
+      "tags": [
+        "微调",
+        "训练"
+      ]
+    },
+    {
+      "id": "g06",
+      "name": "huggingface/transformers",
+      "url": "https://github.com/huggingface/transformers",
+      "stars": 158000,
+      "language": "Python",
+      "desc": "模型库里的“万能接口”，文本、视觉、音频模型都能统一加载；做基线实验绕不开。",
+      "tags": [
+        "模型库",
+        "基线"
+      ]
+    },
+    {
+      "id": "g07",
+      "name": "OpenBMB/ChatDev",
+      "url": "https://github.com/OpenBMB/ChatDev",
+      "stars": 32000,
+      "language": "Python",
+      "desc": "用多个 agent 模拟一家软件公司，从需求到代码分工协作；适合观察多 agent 流程。",
+      "tags": [
+        "多 Agent",
+        "研究"
+      ]
+    },
+    {
+      "id": "g08",
+      "name": "stanfordnlp/dspy",
+      "url": "https://github.com/stanfordnlp/dspy",
+      "stars": 29000,
+      "language": "Python",
+      "desc": "把提示词和 LM 调用写成可优化的程序，用数据自动调 prompt 和流程；适合做可评测的 AI 应用。",
+      "tags": [
+        "编程",
+        "优化"
+      ]
+    }
+  ],
+  "tips": [
+    {
+      "id": "t01",
+      "title": "长任务先 create_goal，别靠一口气硬撑",
+      "body": "目标会跨轮次保留，自动继续时知道“为什么还在做”；适合多天调研、持续修 bug、定时产出。",
+      "example": "把这个改造立成 goal，做到测试全绿再停",
+      "tags": [
+        "目标",
+        "长任务"
+      ],
+      "links": [
+        {
+          "label": "官方 · 目标",
+          "url": "https://deepseek-harness.github.io/deepseek-harness/en/guide/"
+        },
+        {
+          "label": "GitHub · 设计",
+          "url": "https://github.com/deepseek-ai/deepseek-harness"
+        }
+      ]
+    },
+    {
+      "id": "t02",
+      "title": "多步活先写 todo，别在脑子里排队",
+      "body": "把步骤摊开，做完一条勾一条；长任务最怕的不是难，是做到一半忘了下一步。",
+      "example": "先列 todo：读数据、改模板、构建、验收",
+      "tags": [
+        "计划",
+        "执行"
+      ],
+      "links": [
+        {
+          "label": "AGENTS.md 约定",
+          "url": "https://agents.md/"
+        },
+        {
+          "label": "官方 · 指南",
+          "url": "https://deepseek-harness.github.io/deepseek-harness/en/guide/"
+        }
+      ]
+    },
+    {
+      "id": "t03",
+      "title": "上下文快满时，先 acp_status 再决定",
+      "body": "看清哪些段落已被压缩、哪些还在窗口里；别等模型开始忘事才想起来收拾。",
+      "example": "看下上下文占用，把前面调研压成结论",
+      "tags": [
+        "上下文",
+        "诊断"
+      ],
+      "links": [
+        {
+          "label": "官方 · 上下文",
+          "url": "https://deepseek-harness.github.io/deepseek-harness/en/guide/"
+        },
+        {
+          "label": "GitHub · 讨论",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/discussions"
+        }
+      ]
+    },
+    {
+      "id": "t04",
+      "title": "长对话用 compress，把过程换成结论",
+      "body": "压缩不是删记录，是把已经用过的调研折成摘要；目标、路径、关键数字留住，中间过程可以丢。",
+      "example": "把前面的抓取过程压成 5 条结论，保留 URL",
+      "tags": [
+        "压缩",
+        "长会话"
+      ],
+      "links": [
+        {
+          "label": "官方 · 上下文",
+          "url": "https://deepseek-harness.github.io/deepseek-harness/en/guide/"
+        },
+        {
+          "label": "GitHub · 讨论",
+          "url": "https://github.com/deepseek-ai/deepseek-harness/discussions"
+        }
+      ]
+    },
+    {
+      "id": "t05",
+      "title": "互不依赖的活，拆给 subagent",
+      "body": "查天气、翻仓库、筛新闻可以同时开子代理；各自在独立上下文里跑，回来只带结论，主对话不被过程塞满。",
+      "example": "开三个子代理：一个查天气，一个找仓库，一个筛新闻",
+      "tags": [
+        "子代理",
+        "并行"
+      ],
+      "links": [
+        {
+          "label": "Anthropic · 多 agent",
+          "url": "https://www.anthropic.com/engineering/building-effective-agents"
+        },
+        {
+          "label": "官方 · 指南",
+          "url": "https://deepseek-harness.github.io/deepseek-harness/en/guide/"
+        }
+      ]
+    },
+    {
+      "id": "t06",
+      "title": "先让 agent 读 skill，再让它动手",
+      "body": "技能里写的是流程和坑，不是权限；说“用归藏页面技能做一份简报”，它会先加载手册，再按步骤做。",
+      "example": "用归藏页面技能，把这份 Markdown 排成单页 HTML",
+      "tags": [
+        "技能",
+        "流程"
+      ],
+      "links": [
+        {
+          "label": "MCP · 工具协议",
+          "url": "https://modelcontextprotocol.io/"
+        },
+        {
+          "label": "GitHub · Superpowers",
+          "url": "https://github.com/obra/superpowers"
+        }
+      ]
+    },
+    {
+      "id": "t07",
+      "title": "问 DSH 自己的事，先加载 dsh-doc",
+      "body": "功能、配置、插件、preset 的细节都在本机文档里；先查再改，比凭印象写配置稳。",
+      "example": "先看 dsh-doc 里 schedule 的字段，再改任务",
+      "tags": [
+        "文档",
+        "DSH"
+      ],
+      "links": [
+        {
+          "label": "官方 · 文档",
+          "url": "https://deepseek-harness.github.io/deepseek-harness/en/guide/"
+        },
+        {
+          "label": "GitHub · 源码",
+          "url": "https://github.com/deepseek-ai/deepseek-harness"
+        }
+      ]
+    },
+    {
+      "id": "t08",
+      "title": "交付文件用 present，别只丢路径",
+      "body": "present 会把文件登记成可打开的交付物，Office、HTML、图片都能有预览和打开入口；比在正文里贴路径清楚。",
+      "example": "把这份 HTML 用 present 交付，附一句说明",
+      "tags": [
+        "交付",
+        "文件"
+      ],
+      "links": [
+        {
+          "label": "官方 · 交付",
+          "url": "https://deepseek-harness.github.io/deepseek-harness/en/guide/"
+        },
+        {
+          "label": "GitHub · 示例",
+          "url": "https://github.com/deepseek-ai/deepseek-harness"
+        }
+      ]
+    },
+    {
+      "id": "t09",
+      "title": "看大文件别整份读，先定位行号",
+      "body": "ops_inspect_local_file 支持按行读和十六进制查看；日志、数据文件先看关键段落，比整份塞进上下文省。",
+      "example": "先读 build.mjs 第 1200–1310 行，找模板入口",
+      "tags": [
+        "读文件",
+        "定位"
+      ],
+      "links": [
+        {
+          "label": "官方 · 工具",
+          "url": "https://deepseek-harness.github.io/deepseek-harness/en/guide/"
+        },
+        {
+          "label": "GitHub · 源码",
+          "url": "https://github.com/deepseek-ai/deepseek-harness"
+        }
+      ]
+    },
+    {
+      "id": "t10",
+      "title": "截图读不准，就让模型直接看图",
+      "body": "read_image 会把图片作为图像输入，不是 OCR 文本；排版、颜色、图表趋势这类问题，直接看图比读描述准。",
+      "example": "看这张截图，指出移动端哪个卡片溢出了",
+      "tags": [
+        "看图",
+        "多模态"
+      ],
+      "links": [
+        {
+          "label": "ModLens · 读图",
+          "url": "https://github.com/liustack/modlens"
+        },
+        {
+          "label": "官方 · 指南",
+          "url": "https://deepseek-harness.github.io/deepseek-harness/en/guide/"
+        }
+      ]
+    }
+  ],
+  "dshMore": [
+    {
+      "label": "掘金",
+      "title": "2 万字保姆级教程",
+      "url": "https://juejin.cn/post/7673390412729614390"
+    },
+    {
+      "label": "GitHub",
+      "title": "awesome-dsh-plugin 插件清单",
+      "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin"
+    },
+    {
+      "label": "GitHub Discussions",
+      "title": "MCP 那条长讨论",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/2732"
+    },
+    {
+      "label": "YouTube",
+      "title": "Super Agent 上手视频",
+      "url": "https://www.youtube.com/watch?v=OrcsMi2-IcM"
+    },
+    {
+      "label": "Hacker News",
+      "title": "开发者预览讨论",
+      "url": "https://news.ycombinator.com/item?id=49285244"
+    },
+    {
+      "label": "知乎",
+      "title": "Harness 发布讨论",
+      "url": "https://www.zhihu.com/question/2071331484284220938"
+    }
+  ],
+  "history": [
+    {
+      "id": "h01",
+      "year": "1821",
+      "title": "巴拿马脱离西班牙独立",
+      "body": "巴拿马在 1821 年 11 月 28 日宣布脱离西班牙，随后并入大哥伦比亚；今天的地峡国家仍把这一天当作独立节点。",
+      "tags": [
+        "拉美",
+        "独立"
+      ]
+    },
+    {
+      "id": "h02",
+      "year": "1912",
+      "title": "阿尔巴尼亚宣布独立",
+      "body": "阿尔巴尼亚在 11 月 28 日升起双头鹰旗，宣布脱离奥斯曼帝国；欧洲列强随后才在外交上处理这场独立。",
+      "tags": [
+        "欧洲",
+        "独立"
+      ]
+    },
+    {
+      "id": "h03",
+      "year": "1942",
+      "title": "波士顿椰林夜总会火灾",
+      "body": "波士顿椰林夜总会发生火灾，造成约 492 人死亡；这场灾难后来推动了美国公共场所消防和出口规则的改革。",
+      "tags": [
+        "灾难",
+        "消防"
+      ]
+    },
+    {
+      "id": "h04",
+      "year": "1960",
+      "title": "毛里塔尼亚独立",
+      "body": "毛里塔尼亚在 11 月 28 日宣布独立，结束法国殖民统治；新国家在沙漠与海岸之间开始建国。",
+      "tags": [
+        "非洲",
+        "独立"
+      ]
+    },
+    {
+      "id": "h05",
+      "year": "1975",
+      "title": "东帝汶单方面宣布独立",
+      "body": "东帝汶在 11 月 28 日单方面宣布独立，但几天后就遭到邻国入侵；这段历史后来一直是东帝汶政治记忆的一部分。",
+      "tags": [
+        "东南亚",
+        "历史"
+      ]
+    }
+  ],
+  "travel": {
+    "id": "tr04",
+    "title": "坐高铁去都江堰，灵岩山看银杏，晚上逛灌县古城",
+    "subtitle": "成都 → 都江堰 → 灵岩山 → 灌县古城",
+    "intro": "不用自驾。犀浦坐城际到都江堰，打车到灵岩山脚；下山进古城，吃完晚饭再坐高铁回成都。",
+    "duration": "1 天（往返）",
+    "budget": "往返高铁约 30 元/人 · 灵岩山免费 · 古城免费",
+    "distance": "成都西到都江堰约 60 公里，高铁 30 分钟",
+    "best": "11 月下旬–12 月上旬",
+    "route": [
+      {
+        "time": "08:30",
+        "name": "成都西 / 犀浦出发",
+        "text": "坐城际到都江堰，约 30 分钟；周末票紧，提前一天买。"
+      },
+      {
+        "time": "09:30",
+        "name": "灵岩山 · 银杏步道",
+        "text": "山脚到山顶慢慢走约 2 小时，银杏集中在半山和寺周边；石阶多，穿防滑鞋。"
+      },
+      {
+        "time": "12:00",
+        "name": "都江堰市区 · 午饭",
+        "text": "下山吃渣渣面、葱葱卷或尤兔头；景区门口贵，往市区走两条街更实在。"
+      },
+      {
+        "time": "13:30",
+        "name": "灌县古城 · 南桥",
+        "text": "古城免费，南桥、西街和河边茶馆连成一片；下午光线斜，拍照好看。"
+      },
+      {
+        "time": "16:30",
+        "name": "河边喝茶",
+        "text": "找家临河茶馆坐半小时，看水、看人；晚上河边风大，外套别脱。"
+      },
+      {
+        "time": "18:00",
+        "name": "返程",
+        "text": "回都江堰站坐高铁，半小时到成都；不想赶就吃完晚饭再走。"
+      }
+    ],
+    "tips": [
+      "灵岩山免费，开放时间以景区当天公告为准；山路有石阶，别穿白鞋。",
+      "高铁票提前买，周末下午返程票更紧张；成都西和犀浦都有车。",
+      "灌县古城免费，南桥晚上亮灯；河边风大，带件外套。",
+      "银杏最佳期通常在 11 月下旬到 12 月上旬，落叶高峰在 12 月初。"
+    ],
+    "images": [
+      {
+        "src": "assets/chengdu-ginkgo.jpg",
+        "alt": "成都周边的银杏，资料图",
+        "caption": "成都，银杏黄透的时候。资料图，图 / 刁子豪 · CC BY-SA 3.0"
+      },
+      {
+        "src": "assets/uestc-ginkgo.jpg",
+        "alt": "成都周边的银杏，资料图",
+        "caption": "成都周边银杏，资料图。资料图。图 / MspreilsCN · CC0"
+      }
+    ],
+    "tags": [
+      "都江堰",
+      "银杏",
+      "高铁"
+    ]
+  },
+  "oil": {
+    "id": "oil01",
+    "title": "92 号还是 8.11 元，12 月 10 日窗口再看",
+    "verdict": "已下调 · 按新价加",
+    "effective": "2026-11-26 24:00",
+    "before": {
+      "92": 8.46,
+      "95": 9.04,
+      "0": 8.09
+    },
+    "after": {
+      "92": 8.11,
+      "95": 8.67,
+      "0": 7.73
+    },
+    "delta": {
+      "92": -0.35,
+      "95": -0.37,
+      "0": -0.36
+    },
+    "reason": "这一轮国际原油均价低于上轮，变化率约 -8.37%，汽油每吨下调 440 元、柴油 425 元。年内第七次下调，也是连续第二次跌。",
+    "next": "截至 11 月 28 日 22:30 未收到新的调价通知，现行价仍按 11 月 26 日 24 时执行。下一轮窗口按 10 个工作日推算在 12 月 10 日 24 时。",
+    "note": "成都一价区最高零售价，来源：国家发改委、四川发改委。加油站实际挂牌可能有差异。",
+    "source": "国家发改委 / 四川发改委 / 中国新闻网",
+    "tags": [
+      "油价",
+      "成都",
+      "民生"
+    ],
+    "forecast": {
+      "direction": "上调",
+      "range": "0.08–0.12",
+      "window": "12月10日24时",
+      "prices": {
+        "92": 8.2,
+        "95": 8.76,
+        "0": 7.82
+      },
+      "text": "截至 22:30，维持上一轮判断：下一轮（12 月 10 日 24 时）暂看上调 0.08–0.12 元/升。布油仍在 96 美元附近，原油变化率由负转正；离窗口还有 9 个工作日，幅度会变，先按小幅上调准备。",
+      "note": "预测只作加油参考，最终以发改委调价为准。"
+    }
+  },
+  "skills": [
+    {
+      "id": "sk01",
+      "name": "brooks-review",
+      "title": "brooks-review",
+      "body": "代码审查：把 PR 拆成症状→根因→后果→改法",
+      "tags": [
+        "代码审查 · 质量"
+      ],
+      "source": "社区",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/hyhmrright/brooks-lint"
+        }
+      ]
+    },
+    {
+      "id": "sk02",
+      "name": "guizang-page-skill",
+      "title": "guizang-page-skill",
+      "body": "把 Markdown/文章排成单页 HTML，杂志风和瑞士风两套",
+      "tags": [
+        "设计排版 · 网页"
+      ],
+      "source": "社区",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/op7418/guizang-design"
+        }
+      ]
+    },
+    {
+      "id": "sk03",
+      "name": "superpowers/test-driven-development",
+      "title": "superpowers/test-driven-development",
+      "body": "先写失败测试，再写最小实现，最后重构",
+      "tags": [
+        "测试 · TDD"
+      ],
+      "source": "社区",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/obra/superpowers"
+        }
+      ]
+    },
+    {
+      "id": "sk04",
+      "name": "office-pptx",
+      "title": "office-pptx",
+      "body": "PowerPoint 的创建、读取、编辑和校验",
+      "tags": [
+        "Office · 演示"
+      ],
+      "source": "官方",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/deepseek-ai/deepseek-harness"
+        }
+      ]
+    },
+    {
+      "id": "sk05",
+      "name": "anthropics/skills/pdf",
+      "title": "anthropics/skills/pdf",
+      "body": "PDF 的读取、拆分、合并和表单处理",
+      "tags": [
+        "文档 · PDF"
+      ],
+      "source": "社区",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/anthropics/skills"
+        }
+      ]
+    },
+    {
+      "id": "sk06",
+      "name": "vercel-labs/agent-skills/nextjs",
+      "title": "vercel-labs/agent-skills/nextjs",
+      "body": "Next.js 项目结构、路由和数据获取的 agent 技能",
+      "tags": [
+        "前端 · Next.js"
+      ],
+      "source": "社区",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/vercel-labs/agent-skills"
+        }
+      ]
+    },
+    {
+      "id": "sk07",
+      "name": "microsoft/skills/azure",
+      "title": "microsoft/skills/azure",
+      "body": "Azure 资源、部署和排障的 agent 技能",
+      "tags": [
+        "云 · Azure"
+      ],
+      "source": "社区",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/microsoft/skills"
+        }
+      ]
+    },
+    {
+      "id": "sk08",
+      "name": "cloudflare/skills",
+      "title": "cloudflare/skills",
+      "body": "Cloudflare Workers、R2、D1 的开发和部署",
+      "tags": [
+        "云 · 边缘"
+      ],
+      "source": "社区",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/cloudflare/skills"
+        }
+      ]
+    },
+    {
+      "id": "sk09",
+      "name": "travisvn/awesome-claude-skills",
+      "title": "travisvn/awesome-claude-skills",
+      "body": "社区 skill 清单，按场景挑现成的能力包",
+      "tags": [
+        "清单 · skill"
+      ],
+      "source": "社区",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/travisvn/awesome-claude-skills"
+        }
+      ]
+    },
+    {
+      "id": "sk10",
+      "name": "openai/skills",
+      "title": "openai/skills",
+      "body": "OpenAI 官方 skill 示例和工具调用模式",
+      "tags": [
+        "官方 · skill"
+      ],
+      "source": "官方",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/openai/skills"
+        }
+      ]
+    }
+  ]
+}

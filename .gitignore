@@ -1,0 +1,17 @@
+# macOS / Python / Editor
+.DS_Store
+__pycache__/
+*.pyc
+*.tmp
+
+# Generated static build outputs (rebuilt via `node build.mjs`)
+index.html
+wechat.html
+web.html
+archive.html
+web-assets/
+archive/*.html
+
+# Local preview screenshots & runtime state
+preview*.png
+push-settings.json

@@ -1,0 +1,1008 @@
+{
+  "date": "2026-12-01",
+  "weekday": "星期二",
+  "issue": 18,
+  "updatedAt": "2026-12-01T22:30:00+08:00",
+  "nextUpdates": [
+    "08:30",
+    "22:30"
+  ],
+  "city": {
+    "name": "成都",
+    "province": "四川省",
+    "lat": 30.67,
+    "lon": 104.07,
+    "source": "网络 IP 定位",
+    "note": "中国电信 171.217.181.28，IP 定位可能有偏差"
+  },
+  "weather": {
+    "current": 12.3,
+    "high": 17.6,
+    "low": 8.3,
+    "condition": "晴间多云",
+    "code": 1,
+    "humidity": 85,
+    "feelsLike": 11.7,
+    "wind": 3.8,
+    "rainChance": 0,
+    "uv": 3.8,
+    "sunrise": "07:42",
+    "sunset": "18:01",
+    "aqi": 114,
+    "aqiLabel": "轻度污染",
+    "pm25": 174.2,
+    "pm10": 175.6,
+    "source": "Open-Meteo",
+    "observedAt": "22:30",
+    "advice": "夜里到明早偏凉，外套别急着收；PM2.5 偏高，关窗，敏感人群少在户外久留。"
+  },
+  "news": [
+    {
+      "id": "n01",
+      "category": "财经",
+      "title": "特朗普拟入股英伟达，AI 交易回暖",
+      "summary": "市场把特朗普可能入股英伟达当成 AI 交易的新催化，纳指期货涨幅扩大到 1%，英伟达盘前涨超 4%，黄金和原油同步走强。",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/articles/3787069",
+      "tags": [
+        "英伟达",
+        "AI"
+      ]
+    },
+    {
+      "id": "n02",
+      "category": "财经",
+      "title": "欧元区通胀五个月来首次降温",
+      "summary": "欧元区 11 月通胀回落到 3.7%，五个月来首次降温；欧洲央行仍保留加息可能，市场重新评估利率路径。",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/articles/3787106",
+      "tags": [
+        "欧元区",
+        "通胀"
+      ]
+    },
+    {
+      "id": "n03",
+      "category": "财经",
+      "title": "美股反弹，空头却还在加码",
+      "summary": "美股反弹但空头继续加仓，瑞银提醒年末可能出现轧空；流动性薄，波动会被放大。",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/articles/3787104",
+      "tags": [
+        "美股",
+        "瑞银"
+      ]
+    },
+    {
+      "id": "n04",
+      "category": "财经",
+      "title": "贝莱德转向看多美债",
+      "summary": "贝莱德 2020 年以来首次转向看多美债，认为美联储加息空间可能低于预期，久期配置价值回升。",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/articles/3787102",
+      "tags": [
+        "美债",
+        "贝莱德"
+      ]
+    },
+    {
+      "id": "n05",
+      "category": "财经",
+      "title": "商务部回应美国发布中国商业风险提示",
+      "summary": "商务部就美国发布的中国商业风险提示答问，表示反对泛化国家安全，将采取必要措施维护企业权益。",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/articles/3787097",
+      "tags": [
+        "商务部",
+        "中美"
+      ]
+    },
+    {
+      "id": "n06",
+      "category": "财经",
+      "title": "内外需大分化，上一次是十年前",
+      "summary": "财达证券认为当前内外需分化程度与十年前相似，扩内需政策仍需加码，出口更多靠结构升级。",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/articles/3787094",
+      "tags": [
+        "宏观",
+        "内需"
+      ]
+    },
+    {
+      "id": "n07",
+      "category": "科技",
+      "title": "英伟达 GTC 连发 15 篇公告",
+      "summary": "英伟达在 GTC 连发 15 篇公告，重点推 AI 推理、太空算力和美国本土制造，想把 GPU 生态延伸到新场景。",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/articles/3787083",
+      "tags": [
+        "英伟达",
+        "GTC"
+      ]
+    },
+    {
+      "id": "n08",
+      "category": "科技",
+      "title": "Meta 爆改升级 Scaling Law",
+      "summary": "Meta 据称升级 Scaling Law 的训练方法，重点从堆参数转向数据与推理效率，给大模型竞赛换了一条路线。",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/articles/3787103",
+      "tags": [
+        "Meta",
+        "大模型"
+      ]
+    },
+    {
+      "id": "n09",
+      "category": "科技",
+      "title": "DeepSeek 被曝招聘具身智能人才",
+      "summary": "DeepSeek 被曝招聘具身智能人才，岗位涉及机器人本体；大模型公司开始往硬件和真实世界走。",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/articles/3787100",
+      "tags": [
+        "DeepSeek",
+        "机器人"
+      ]
+    },
+    {
+      "id": "n10",
+      "category": "科技",
+      "title": "DeepSeek 开源生产级昇腾推理代码",
+      "summary": "DeepSeek 开源生产级昇腾推理代码，国产算力适配从 demo 走向可部署，推理成本有望再降。",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/articles/3787099",
+      "tags": [
+        "DeepSeek",
+        "昇腾"
+      ]
+    },
+    {
+      "id": "n11",
+      "category": "科技",
+      "title": "ChatGPT 四岁，没人帮它庆生",
+      "summary": "ChatGPT 四周年，OpenAI 没有公开庆祝；行业更关心下一代模型、商业化与竞争格局。",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/articles/3787101",
+      "tags": [
+        "OpenAI",
+        "ChatGPT"
+      ]
+    },
+    {
+      "id": "n12",
+      "category": "知识",
+      "title": "AI 让漏洞激增，网络安全进入“疫情时刻”",
+      "summary": "SemiAnalysis 认为 AI 让漏洞发现和利用速度同步上升，企业修复能力跟不上，网络安全进入“疫情时刻”。",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/articles/3787064",
+      "tags": [
+        "AI",
+        "网络安全"
+      ]
+    },
+    {
+      "id": "n13",
+      "category": "知识",
+      "title": "轰-6K、直-20F 亮相中国航展",
+      "summary": "中国航展上轰-6K、直-20F 等机型亮相，前者强调远程打击，后者展示反潜能力。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740571.shtml",
+      "tags": [
+        "航展",
+        "军机"
+      ]
+    },
+    {
+      "id": "n14",
+      "category": "汽车",
+      "title": "吉利出海，含金量不只看销量",
+      "summary": "吉利海外销量仍保持百万级，但出口结构、关税和本地化生产决定“含金量”，不只是卖了多少辆。",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/articles/3787109",
+      "tags": [
+        "吉利",
+        "出海"
+      ]
+    },
+    {
+      "id": "n15",
+      "category": "汽车",
+      "title": "月销 3 万辆，在新势力里只能排第八",
+      "summary": "月销 3 万辆在现在的新势力里只能排第八，价格战和产品周期把头部门槛继续抬高。",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/articles/3787108",
+      "tags": [
+        "新势力",
+        "销量"
+      ]
+    },
+    {
+      "id": "n16",
+      "category": "体育",
+      "title": "雄鹿单场 44 记三分，两天连斩强敌",
+      "summary": "雄鹿单场投进 44 记三分，两天内连赢西决级别的对手，外线火力把比赛节奏完全拉开。",
+      "source": "新浪体育",
+      "url": "https://sports.sina.com.cn/l/2026-12-01/doc-inkarhhi2966944.shtml",
+      "tags": [
+        "NBA",
+        "雄鹿"
+      ]
+    },
+    {
+      "id": "n17",
+      "category": "体育",
+      "title": "中国高尔夫排名：周彦含升到第 227 位",
+      "summary": "中国高尔夫排名更新，周彦含升到第 227 位，李昊桐仍在第 100 位附近领跑中国球员。",
+      "source": "新浪体育",
+      "url": "https://sports.sina.com.cn/golf/chinareport/2026-12-01/doc-inkarnqa3012127.shtml",
+      "tags": [
+        "高尔夫",
+        "排名"
+      ]
+    },
+    {
+      "id": "n18",
+      "category": "体育",
+      "title": "第九届吴清源杯总决赛在福州开赛",
+      "summary": "第九届吴清源杯总决赛在福州开赛，网红棋手和顶尖选手同场，赛事关注度明显升温。",
+      "source": "新浪体育",
+      "url": "https://sports.sina.com.cn/go/2026-12-01/doc-inkarsvy7388668.shtml",
+      "tags": [
+        "围棋",
+        "吴清源杯"
+      ]
+    },
+    {
+      "id": "n19",
+      "category": "体育",
+      "title": "半岛城市围棋公开赛在九水收枰",
+      "summary": "半岛城市围棋公开赛在九水收枰，八城棋手两天对弈，业余赛事也做出城市交流的味道。",
+      "source": "新浪体育",
+      "url": "https://sports.sina.com.cn/go/2026-12-01/doc-inkarnqa2967551.shtml",
+      "tags": [
+        "围棋",
+        "城市赛"
+      ]
+    },
+    {
+      "id": "n20",
+      "category": "体育",
+      "title": "青潍少儿围棋赛落子，马晓春到场授棋",
+      "summary": "青潍少儿围棋赛落子，马晓春九段到场授棋，孩子们在仙山脚下下了一盘“慢棋”。",
+      "source": "新浪体育",
+      "url": "https://sports.sina.com.cn/go/2026-12-01/doc-inkarnqh9700331.shtml",
+      "tags": [
+        "围棋",
+        "少儿"
+      ]
+    },
+    {
+      "id": "n21",
+      "category": "文化",
+      "title": "初冬南京：银杏拥抱鼓楼",
+      "summary": "初冬的南京，银杏把古城墙和鼓楼染成金色，游客赶在落叶前拍照。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/tp/hd2011/2026/12-01/1212175.shtml",
+      "tags": [
+        "南京",
+        "银杏"
+      ]
+    },
+    {
+      "id": "n22",
+      "category": "文化",
+      "title": "纪念朱德诞辰 140 周年座谈会在京举行",
+      "summary": "中共中央举行纪念朱德同志诞辰 140 周年座谈会，回顾其军事与建国经历。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740748.shtml",
+      "tags": [
+        "历史",
+        "纪念"
+      ]
+    },
+    {
+      "id": "n23",
+      "category": "社会",
+      "title": "对法德等 49 国免签延长至 2028 年底",
+      "summary": "中方决定将对法国等 49 国单方面免签政策延长至 2028 年 12 月 31 日，入境游和商务往来继续受益。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740655.shtml",
+      "tags": [
+        "免签",
+        "入境游"
+      ]
+    },
+    {
+      "id": "n24",
+      "category": "社会",
+      "title": "法国前总统萨科齐二审被判 5 年",
+      "summary": "法国前总统萨科齐因非法接受竞选资助二审被判 5 年，仍可继续上诉。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-01/10740360.shtml",
+      "tags": [
+        "法国",
+        "司法"
+      ]
+    },
+    {
+      "id": "n25",
+      "category": "美食",
+      "title": "“中餐”列入人类非物质文化遗产",
+      "summary": "“中餐”列入联合国教科文组织人类非物质文化遗产代表作名录，成为中国第 46 个入选项目。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740647.shtml",
+      "tags": [
+        "中餐",
+        "非遗"
+      ]
+    },
+    {
+      "id": "n26",
+      "category": "美食",
+      "title": "中餐申遗成功后，盘点被中餐圈粉的外国政要",
+      "summary": "中餐申遗成功后，媒体盘点被中餐圈粉的外国政要，饮食成了最软的文化输出。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740665.shtml",
+      "tags": [
+        "中餐",
+        "文化"
+      ]
+    }
+  ],
+  "github": [
+    {
+      "id": "g01",
+      "name": "microsoft/DeepSpeed",
+      "url": "https://github.com/microsoft/DeepSpeed",
+      "stars": "4.1 万",
+      "language": "Python",
+      "desc": "微软的分布式训练与推理优化库，ZeRO、DeepSpeed-Inference 都在这里。",
+      "tags": [
+        "训练",
+        "AI"
+      ]
+    },
+    {
+      "id": "g02",
+      "name": "ray-project/ray",
+      "url": "https://github.com/ray-project/ray",
+      "stars": "4.2 万",
+      "language": "Python",
+      "desc": "把训练、推理和数据处理拆成可调度的任务，适合多机多卡的 AI 集群。",
+      "tags": [
+        "分布式",
+        "AI"
+      ]
+    },
+    {
+      "id": "g03",
+      "name": "lobehub/lobe-chat",
+      "url": "https://github.com/lobehub/lobe-chat",
+      "stars": "7.4 万",
+      "language": "TypeScript",
+      "desc": "开源的 AI 聊天工作台，多模型、插件、知识库和本地部署都能接。",
+      "tags": [
+        "聊天",
+        "AI"
+      ]
+    },
+    {
+      "id": "g04",
+      "name": "FlowiseAI/Flowise",
+      "url": "https://github.com/FlowiseAI/Flowise",
+      "stars": "4.3 万",
+      "language": "TypeScript",
+      "desc": "拖拽式搭 LLM 工作流，客服、RAG、自动化任务都能低代码拼出来。",
+      "tags": [
+        "工作流",
+        "AI"
+      ]
+    },
+    {
+      "id": "g05",
+      "name": "Mintplex-Labs/anything-llm",
+      "url": "https://github.com/Mintplex-Labs/anything-llm",
+      "stars": "5.0 万",
+      "language": "JavaScript",
+      "desc": "把文档、网页和笔记变成可对话的知识库，桌面端就能私有部署。",
+      "tags": [
+        "RAG",
+        "AI"
+      ]
+    },
+    {
+      "id": "g06",
+      "name": "karpathy/nanoGPT",
+      "url": "https://github.com/karpathy/nanoGPT",
+      "stars": "3.6 万",
+      "language": "Python",
+      "desc": "用几百行代码复现 GPT 训练，适合想搞懂 transformer 每一行的人。",
+      "tags": [
+        "教学",
+        "AI"
+      ]
+    },
+    {
+      "id": "g07",
+      "name": "OpenInterpreter/open-interpreter",
+      "url": "https://github.com/OpenInterpreter/open-interpreter",
+      "stars": "6.1 万",
+      "language": "Python",
+      "desc": "让模型用自然语言操作本机文件和程序，适合做自动化和原型。",
+      "tags": [
+        "Agent",
+        "AI"
+      ]
+    },
+    {
+      "id": "g08",
+      "name": "infiniflow/ragflow",
+      "url": "https://github.com/infiniflow/ragflow",
+      "stars": "6.8 万",
+      "language": "Python",
+      "desc": "把文档解析、切分、检索和生成串成一条 RAG 流水线，适合企业知识库。",
+      "tags": [
+        "RAG",
+        "AI"
+      ]
+    }
+  ],
+  "tips": [
+    {
+      "id": "t01",
+      "title": "读图先看，再改",
+      "body": "read_image 会把截图、图表和扫描件读成结构化的文字与布局，比让模型猜图可靠。",
+      "example": "先 read_image 看这张报错截图，再改 CSS。",
+      "tags": [
+        "看图",
+        "工具"
+      ],
+      "links": [
+        {
+          "label": "官方 · 读图",
+          "url": "https://deepseek-harness.github.io/docs/tools/read-image"
+        },
+        {
+          "label": "GitHub · 工具集",
+          "url": "https://github.com/deepseek-ai/deepseek-harness"
+        }
+      ]
+    },
+    {
+      "id": "t02",
+      "title": "Office 三件套别手搓",
+      "body": "office 能力可以直接读、改、渲染 Word/Excel/PPT，做完还能导出检查，不用来回换工具。",
+      "example": "把这份周报做成 docx，表格用 xlsx。",
+      "tags": [
+        "Office",
+        "交付"
+      ],
+      "links": [
+        {
+          "label": "官方 · Office",
+          "url": "https://deepseek-harness.github.io/docs/tools/office"
+        },
+        {
+          "label": "GitHub · 工具集",
+          "url": "https://github.com/deepseek-ai/deepseek-harness"
+        }
+      ]
+    },
+    {
+      "id": "t03",
+      "title": "网页先抓再洗",
+      "body": "web_fetch 拿正文，replace_sensitive 把外部文本里不该进上下文的东西清掉，再让模型总结。",
+      "example": "先抓这个页面，清洗后只留正文和数字。",
+      "tags": [
+        "网页",
+        "清洗"
+      ],
+      "links": [
+        {
+          "label": "官方 · 网页",
+          "url": "https://deepseek-harness.github.io/docs/tools/web-fetch"
+        },
+        {
+          "label": "HN · 工具讨论",
+          "url": "https://news.ycombinator.com/"
+        }
+      ]
+    },
+    {
+      "id": "t04",
+      "title": "多源搜索别只开一个",
+      "body": "anysearch 一次并发多个来源，适合同时看官方文档、社区帖和视频，省得来回切。",
+      "example": "同时搜 DSH 定时任务、cron 和 launchd 的教程。",
+      "tags": [
+        "搜索",
+        "多源"
+      ],
+      "links": [
+        {
+          "label": "官方 · 搜索",
+          "url": "https://deepseek-harness.github.io/docs/tools/anysearch"
+        },
+        {
+          "label": "GitHub · 社区",
+          "url": "https://github.com/deepseek-ai/deepseek-harness"
+        }
+      ]
+    },
+    {
+      "id": "t05",
+      "title": "把计划摊在桌面上",
+      "body": "todo_write 不是装饰，它能让长任务每一步都有状态，断点回来也知道做到哪。",
+      "example": "把这个迁移拆成 6 步，写进 todo。",
+      "tags": [
+        "计划",
+        "协作"
+      ],
+      "links": [
+        {
+          "label": "官方 · 计划",
+          "url": "https://deepseek-harness.github.io/docs/tools/todo-write"
+        },
+        {
+          "label": "知乎 · 任务拆解",
+          "url": "https://www.zhihu.com/"
+        }
+      ]
+    },
+    {
+      "id": "t06",
+      "title": "跨天的事，交给 goal",
+      "body": "create_goal 会让任务在多次触发之间继续，不用每次重新交代背景。",
+      "example": "给“每天更新简报”建一个 goal。",
+      "tags": [
+        "目标",
+        "长任务"
+      ],
+      "links": [
+        {
+          "label": "官方 · 目标",
+          "url": "https://deepseek-harness.github.io/docs/tools/goal"
+        },
+        {
+          "label": "GitHub · 示例",
+          "url": "https://github.com/deepseek-ai/deepseek-harness"
+        }
+      ]
+    },
+    {
+      "id": "t07",
+      "title": "长命令丢后台",
+      "body": "job_list / job_output 管后台任务，下载、构建、批量抓取不用一直占着主对话。",
+      "example": "把构建放后台，跑完把最后 20 行给我。",
+      "tags": [
+        "后台",
+        "命令"
+      ],
+      "links": [
+        {
+          "label": "官方 · 后台任务",
+          "url": "https://deepseek-harness.github.io/docs/tools/jobs"
+        },
+        {
+          "label": "HN · 工程实践",
+          "url": "https://news.ycombinator.com/"
+        }
+      ]
+    },
+    {
+      "id": "t08",
+      "title": "等子代理，不要空转",
+      "body": "wait_agent 会让当前回合挂起等消息，子代理跑完再接上，不用反复查状态。",
+      "example": "等这三个子代理都回来，再汇总。",
+      "tags": [
+        "子代理",
+        "等待"
+      ],
+      "links": [
+        {
+          "label": "官方 · 子代理",
+          "url": "https://deepseek-harness.github.io/docs/tools/subagent"
+        },
+        {
+          "label": "YouTube · 演示",
+          "url": "https://www.youtube.com/"
+        }
+      ]
+    },
+    {
+      "id": "t09",
+      "title": "只问关键的那一句",
+      "body": "ask_user_question 适合真正的分叉；能自己查到的就别问，问多了会打断节奏。",
+      "example": "只有发布范围不确定时，才问用户。",
+      "tags": [
+        "交互",
+        "提问"
+      ],
+      "links": [
+        {
+          "label": "官方 · 提问",
+          "url": "https://deepseek-harness.github.io/docs/tools/ask-user"
+        },
+        {
+          "label": "知乎 · 协作",
+          "url": "https://www.zhihu.com/"
+        }
+      ]
+    },
+    {
+      "id": "t10",
+      "title": "旧项目先回忆再动手",
+      "body": "mnemon_recall 能翻出之前的决策和踩坑，改老项目之前先看一眼，少走回头路。",
+      "example": "先回忆这个仓库上次为什么换构建方案。",
+      "tags": [
+        "记忆",
+        "项目"
+      ],
+      "links": [
+        {
+          "label": "官方 · 记忆",
+          "url": "https://deepseek-harness.github.io/docs/memory"
+        },
+        {
+          "label": "GitHub · 记忆",
+          "url": "https://github.com/deepseek-ai/deepseek-harness"
+        }
+      ]
+    }
+  ],
+  "dshMore": [
+    {
+      "label": "掘金",
+      "title": "2 万字保姆级教程",
+      "url": "https://juejin.cn/post/7673390412729614390"
+    },
+    {
+      "label": "GitHub",
+      "title": "awesome-dsh-plugin 插件清单",
+      "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin"
+    },
+    {
+      "label": "GitHub Discussions",
+      "title": "MCP 那条长讨论",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/2732"
+    },
+    {
+      "label": "YouTube",
+      "title": "Super Agent 上手视频",
+      "url": "https://www.youtube.com/watch?v=OrcsMi2-IcM"
+    },
+    {
+      "label": "Hacker News",
+      "title": "开发者预览讨论",
+      "url": "https://news.ycombinator.com/item?id=49285244"
+    },
+    {
+      "label": "知乎",
+      "title": "Harness 发布讨论",
+      "url": "https://www.zhihu.com/question/2071331484284220938"
+    }
+  ],
+  "history": [
+    {
+      "id": "h01",
+      "year": 1822,
+      "title": "佩德罗一世加冕巴西皇帝",
+      "body": "巴西独立后，佩德罗一世在 12 月 1 日加冕，巴西从殖民地转向帝国。",
+      "tags": [
+        "巴西",
+        "帝国"
+      ]
+    },
+    {
+      "id": "h02",
+      "year": 1918,
+      "title": "冰岛成为主权国家",
+      "body": "冰岛在 12 月 1 日与丹麦签署联盟法案，成为拥有独立外交的主权国家。",
+      "tags": [
+        "冰岛",
+        "主权"
+      ]
+    },
+    {
+      "id": "h03",
+      "year": 1934,
+      "title": "基洛夫在列宁格勒斯遇刺",
+      "body": "列宁格勒州委书记基洛夫被刺杀，这起事件成为苏联大清洗的导火索之一。",
+      "tags": [
+        "苏联",
+        "历史"
+      ]
+    },
+    {
+      "id": "h04",
+      "year": 1959,
+      "title": "南极条约开放签署",
+      "body": "12 国在华盛顿签署《南极条约》，把南极留给和平与科学考察。",
+      "tags": [
+        "南极",
+        "条约"
+      ]
+    },
+    {
+      "id": "h05",
+      "year": 1998,
+      "title": "埃克森与美孚宣布合并",
+      "body": "两家美国石油巨头宣布合并，组成当时全球最大的上市能源公司之一。",
+      "tags": [
+        "能源",
+        "并购"
+      ]
+    }
+  ],
+  "travel": {
+    "id": "tr10",
+    "title": "去崇州道明竹艺村，下午逛桤木河湿地",
+    "subtitle": "成都 → 崇州 → 道明竹艺村 → 桤木河湿地",
+    "intro": "自驾一个小时到崇州，上午看竹编和竹林，下午在湿地走一圈；不赶景点，一天刚刚好。",
+    "duration": "1 天",
+    "budget": "竹艺村免费 · 湿地免费 · 午饭人均 40–60 元",
+    "distance": "成都到崇州约 55 公里，自驾 1 小时",
+    "best": "11 月下旬–12 月中旬",
+    "images": [
+      {
+        "src": "assets/chengdu-ginkgo.jpg",
+        "alt": "成都银杏",
+        "caption": "成都，银杏黄透的时候。资料图。图 / 刁子豪 · CC BY-SA 3.0"
+      },
+      {
+        "src": "assets/uestc-ginkgo.jpg",
+        "alt": "成都周边银杏",
+        "caption": "成都周边银杏，资料图。图 / MspreilsCN · CC0"
+      }
+    ],
+    "route": [
+      {
+        "time": "08:30",
+        "name": "成都出发 · 成温邛高速",
+        "text": "走成温邛高速到崇州，再往道明方向；周末早走，避开出城车流。"
+      },
+      {
+        "time": "10:00",
+        "name": "道明竹艺村 · 竹里",
+        "text": "看竹编工坊和竹林，建筑本身也值得绕一圈；慢慢逛 1.5 小时。"
+      },
+      {
+        "time": "12:00",
+        "name": "崇州市区 · 午饭",
+        "text": "吃碗渣渣面或汤麻饼，顺便补给；城区小馆子人均四五十。"
+      },
+      {
+        "time": "14:00",
+        "name": "桤木河湿地 · 栈道",
+        "text": "沿河走木栈道，冬天水杉和芦苇颜色正好；风大，帽子戴稳。"
+      },
+      {
+        "time": "16:30",
+        "name": "河边喝茶",
+        "text": "找家临河茶馆坐半小时，晒太阳；冬天下午光线斜，拍照好看。"
+      },
+      {
+        "time": "18:00",
+        "name": "返程",
+        "text": "回成都约 1 小时；不想赶夜路就吃完晚饭再走。"
+      }
+    ],
+    "tips": [
+      "竹艺村免费，部分体验项目单独收费；提前问价。",
+      "湿地栈道有水，穿防滑鞋；冬天河边风大。",
+      "周末竹艺村人多，上午先去；下午再去湿地。",
+      "自驾可停竹艺村停车场，车位不多，早到。"
+    ],
+    "source": "综合 Trip.com / 崇州文旅公开信息",
+    "tags": [
+      "成都周边",
+      "一日游",
+      "崇州"
+    ]
+  },
+  "oil": {
+    "id": "oil01",
+    "title": "92 号还是 8.11 元，12 月 10 日窗口再看",
+    "verdict": "已下调 · 按新价加",
+    "effective": "2026-11-26 24:00",
+    "before": {
+      "92": 8.46,
+      "95": 9.04,
+      "0": 8.09
+    },
+    "after": {
+      "92": 8.11,
+      "95": 8.67,
+      "0": 7.73
+    },
+    "delta": {
+      "92": -0.35,
+      "95": -0.37,
+      "0": -0.36
+    },
+    "reason": "上一轮国际原油均价低于上轮，变化率约 -8.37%，汽油每吨下调 440 元、柴油 425 元；年内第七次下调，也是连续第二次跌。",
+    "next": "截至 12 月 1 日 22:30 未收到新的调价通知，现行价仍按 11 月 26 日 24 时执行。下一轮窗口按 10 个工作日推算在 12 月 10 日 24 时。",
+    "note": "预测只作加油参考，最终以发改委调价通知为准。",
+    "source": "国家发改委 / 四川发改委 / 中国新闻网",
+    "tags": [
+      "油价",
+      "成都",
+      "民生"
+    ],
+    "forecast": {
+      "direction": "上调",
+      "range": "0.08–0.12",
+      "window": "12 月 10 日 24 时",
+      "prices": {
+        "92": 8.2,
+        "95": 8.76,
+        "0": 7.82
+      },
+      "text": "截至 22:30，预测下一轮（12 月 10 日 24 时）上调 0.08–0.12 元/升。布油仍在 96 美元附近，原油变化率由负转正；离窗口还有 9 个工作日，幅度会变，先按小幅上调准备。",
+      "note": "预测只作加油参考，最终以发改委调价为准。"
+    }
+  },
+  "skills": [
+    {
+      "id": "sk01",
+      "name": "superpowers/systematic-debugging",
+      "body": "先复现，再定位，再改；把调试过程写成可复查的步骤。",
+      "tags": [
+        "调试",
+        "流程"
+      ],
+      "source": "社区",
+      "links": [
+        {
+          "label": "来源 · 技能",
+          "url": "https://github.com/obra/superpowers/tree/main/skills/systematic-debugging"
+        }
+      ]
+    },
+    {
+      "id": "sk02",
+      "name": "superpowers/writing-plans",
+      "body": "把模糊需求拆成可执行计划，标出依赖、风险和验收点。",
+      "tags": [
+        "计划",
+        "写作"
+      ],
+      "source": "社区",
+      "links": [
+        {
+          "label": "来源 · 技能",
+          "url": "https://github.com/obra/superpowers/tree/main/skills/writing-plans"
+        }
+      ]
+    },
+    {
+      "id": "sk03",
+      "name": "superpowers/verification-before-completion",
+      "body": "交付前先自证：跑测试、看输出、检查边界，不靠“应该没问题”。",
+      "tags": [
+        "验收",
+        "质量"
+      ],
+      "source": "社区",
+      "links": [
+        {
+          "label": "来源 · 技能",
+          "url": "https://github.com/obra/superpowers/tree/main/skills/verification-before-completion"
+        }
+      ]
+    },
+    {
+      "id": "sk04",
+      "name": "anthropics/pdf",
+      "body": "读 PDF、抽表格、保留版式；合同、报告和论文都能先结构化再处理。",
+      "tags": [
+        "PDF",
+        "文档"
+      ],
+      "source": "社区",
+      "links": [
+        {
+          "label": "来源 · 技能",
+          "url": "https://github.com/anthropics/skills/tree/main/skills/pdf"
+        }
+      ]
+    },
+    {
+      "id": "sk05",
+      "name": "anthropics/xlsx",
+      "body": "Excel 读写、公式和图表校验，适合周报、预算和批量数据整理。",
+      "tags": [
+        "Excel",
+        "数据"
+      ],
+      "source": "社区",
+      "links": [
+        {
+          "label": "来源 · 技能",
+          "url": "https://github.com/anthropics/skills/tree/main/skills/xlsx"
+        }
+      ]
+    },
+    {
+      "id": "sk06",
+      "name": "vercel-labs/nextjs",
+      "body": "Next.js 页面、路由和数据获取的工程规范，适合快速起一个可部署的前端。",
+      "tags": [
+        "前端",
+        "Next.js"
+      ],
+      "source": "社区",
+      "links": [
+        {
+          "label": "来源 · 技能",
+          "url": "https://github.com/vercel-labs/agent-skills/tree/main/skills/nextjs"
+        }
+      ]
+    },
+    {
+      "id": "sk07",
+      "name": "microsoft/azure-ai",
+      "body": "Azure AI 服务的接入、部署和评测，企业项目里少踩权限和配额坑。",
+      "tags": [
+        "Azure",
+        "云"
+      ],
+      "source": "社区",
+      "links": [
+        {
+          "label": "来源 · 技能",
+          "url": "https://github.com/microsoft/skills/tree/main/azure-ai"
+        }
+      ]
+    },
+    {
+      "id": "sk08",
+      "name": "cloudflare/durable-objects",
+      "body": "用 Durable Objects 做有状态边缘服务，适合计数器、协作和任务队列。",
+      "tags": [
+        "Cloudflare",
+        "边缘"
+      ],
+      "source": "社区",
+      "links": [
+        {
+          "label": "来源 · 技能",
+          "url": "https://github.com/cloudflare/skills/tree/main/durable-objects"
+        }
+      ]
+    },
+    {
+      "id": "sk09",
+      "name": "openai/evals",
+      "body": "给模型输出建评测集和打分器，改 prompt 之前先知道有没有变好。",
+      "tags": [
+        "评测",
+        "模型"
+      ],
+      "source": "社区",
+      "links": [
+        {
+          "label": "来源 · 技能",
+          "url": "https://github.com/openai/skills/tree/main/evals"
+        }
+      ]
+    },
+    {
+      "id": "sk10",
+      "name": "superpowers/brainstorming",
+      "body": "先发散再收敛，逼出多个方案再选一个能验证的，适合需求还模糊的时候。",
+      "tags": [
+        "思考",
+        "方案"
+      ],
+      "source": "社区",
+      "links": [
+        {
+          "label": "来源 · 技能",
+          "url": "https://github.com/obra/superpowers/tree/main/skills/brainstorming"
+        }
+      ]
+    }
+  ],
+  "quote": "把今天过扎实，明天自然有答案。"
+}

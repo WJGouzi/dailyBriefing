@@ -1,0 +1,1009 @@
+{
+  "date": "2026-11-27",
+  "weekday": "星期五",
+  "issue": 9,
+  "updatedAt": "2026-11-27T23:58:00+08:00",
+  "nextUpdates": [
+    "08:30",
+    "22:30"
+  ],
+  "city": {
+    "name": "成都",
+    "province": "四川省",
+    "lat": 30.67,
+    "lon": 104.07,
+    "source": "网络 IP 定位",
+    "note": "中国电信 171.217.181.28，IP 定位可能有偏差"
+  },
+  "weather": {
+    "current": 10.3,
+    "high": 18.5,
+    "low": 7.1,
+    "condition": "晴",
+    "code": 0,
+    "humidity": 84,
+    "feelsLike": 9.0,
+    "wind": 4.2,
+    "rainChance": 11,
+    "uv": 4.45,
+    "sunrise": "07:39",
+    "sunset": "18:02",
+    "aqi": 184,
+    "aqiLabel": "偏高",
+    "pm25": 206.3,
+    "advice": "夜里会降到 7℃ 左右，出门加件外套。AQI 184，PM2.5 偏高，回家关窗，敏感人群少在户外久留。",
+    "source": "Open-Meteo",
+    "observedAt": "23:00",
+    "pm10": 224.9
+  },
+  "news": [
+    {
+      "id": "n01",
+      "category": "财经",
+      "title": "国常会“三个首次”稳市，机构连夜解读",
+      "summary": "通稿首次在午间发布、首次把资本市场定位为事关经济全局、首次明确写“国家队”。机构认为，中央汇金类“平准基金”的流动性支持会更常态化，但不会直接托指数。",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/articles/3786850",
+      "tags": [
+        "A股",
+        "政策",
+        "汇金"
+      ]
+    },
+    {
+      "id": "n02",
+      "category": "财经",
+      "title": "美团单季赚 21 亿，增长转向零售和海外",
+      "summary": "三季度营收 1156 亿元、同比增 21.6%，调整后净利 19 亿元扭亏；外卖补贴趋理性，闪购和海外业务贡献增量。",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/articles/3786857",
+      "tags": [
+        "美团",
+        "财报",
+        "零售"
+      ]
+    },
+    {
+      "id": "n03",
+      "category": "财经",
+      "title": "证监会：抓紧研究增量政策，壮大中长期资金",
+      "summary": "证监会党委会议提出持续完善稳市机制，抓紧研究出台增量政策，推动保险、养老金等中长期资金提高入市比例。",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/articles/3786855",
+      "tags": [
+        "证监会",
+        "A股",
+        "长线资金"
+      ]
+    },
+    {
+      "id": "n04",
+      "category": "财经",
+      "title": "贷款罚息利率不再设上下限，由银行和客户协商",
+      "summary": "央行取消罚息利率上下限，改为借贷双方协商确定；银行不能再靠高罚息变相抬价，存量合同按原约定执行。",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/articles/3786853",
+      "tags": [
+        "央行",
+        "贷款",
+        "利率"
+      ]
+    },
+    {
+      "id": "n05",
+      "category": "财经",
+      "title": "大额存单起购点减半，个人 10 万元就能买",
+      "summary": "央行新规把个人大额存单认购起点从 20 万元降到 10 万元，机构从 1000 万元降到 500 万元；中小银行吸储压力有望缓一口。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/cj/2026/11-27/10739059.shtml",
+      "tags": [
+        "大额存单",
+        "银行",
+        "存款"
+      ]
+    },
+    {
+      "id": "n06",
+      "category": "财经",
+      "title": "港股一周收高，恒生科技指数领跑",
+      "summary": "恒指一周涨 1.27% 报 22694.77 点，恒生科技指数涨 3.61%；AI 硬件、互联网平台和医药是主要拉力。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/cj/2026/11-27/10739070.shtml",
+      "tags": [
+        "港股",
+        "恒生科技",
+        "周报"
+      ]
+    },
+    {
+      "id": "n07",
+      "category": "科技",
+      "title": "谷歌亲自教你怎么蒸馏 Gemini",
+      "summary": "谷歌发布一套蒸馏实践，把大模型的能力迁到小模型：教师模型生成数据、学生模型学分布，再用评测筛掉“学歪”的样本。",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/articles/3786858",
+      "tags": [
+        "谷歌",
+        "蒸馏",
+        "小模型"
+      ]
+    },
+    {
+      "id": "n08",
+      "category": "科技",
+      "title": "AI 股抛售潮接近尾声？摩根大通说风险在 2027",
+      "summary": "摩根大通认为这轮 AI 回调更像仓位出清，真正的风险在 2027 年——资本开支增速见顶、折旧开始压利润；短期反而不用太悲观。",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/articles/3786864",
+      "tags": [
+        "AI股",
+        "摩根大通",
+        "资本开支"
+      ]
+    },
+    {
+      "id": "n09",
+      "category": "科技",
+      "title": "Token 工厂告别野蛮生长，分级评估落地",
+      "summary": "中国信通院在高交会发布 Token 工厂智算能力评估，按吞吐、时延、稳定性和单位成本分级；买算力终于有了一张可对比的表。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/cj/2026/11-27/10739046.shtml",
+      "tags": [
+        "算力",
+        "Token",
+        "标准"
+      ]
+    },
+    {
+      "id": "n10",
+      "category": "科技",
+      "title": "中国有望建成全球首个核聚变供热示范堆",
+      "summary": "ZFFR-Dt 工程倡议分两阶段：2026–2030 年完成聚变点火和核心工艺验证，之后建供热示范堆；先把“聚变热”接进工业蒸汽。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/cj/2026/11-27/10739040.shtml",
+      "tags": [
+        "核聚变",
+        "能源",
+        "示范堆"
+      ]
+    },
+    {
+      "id": "n11",
+      "category": "科技",
+      "title": "浙江推进 6G 部省协同试点",
+      "summary": "浙江提出在“十五五”期间推进 6G 创新发展部省协同试点，重点做太赫兹、智能超表面和通感一体；先把试验网和场景跑通。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/cj/2026/11-27/10739051.shtml",
+      "tags": [
+        "6G",
+        "浙江",
+        "通信"
+      ]
+    },
+    {
+      "id": "n12",
+      "category": "科技",
+      "title": "云南首个绿电直连算力中心开工",
+      "summary": "玉溪智算中心把绿电直接接到算力园区，计划 2027 年 3 月投产；目标是用“绿电+算力”把电价和碳排一起压下来。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/cj/2026/11-27/10739050.shtml",
+      "tags": [
+        "绿电",
+        "算力",
+        "云南"
+      ]
+    },
+    {
+      "id": "n13",
+      "category": "汽车",
+      "title": "支付宝加码车载支付，抢车里的交易入口",
+      "summary": "支付宝把支付、停车、充电和会员塞进车机，和车企一起做“上车即服务”；争的不是 App，是驾驶座旁边的默认入口。",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/articles/3786870",
+      "tags": [
+        "支付宝",
+        "车载",
+        "支付"
+      ]
+    },
+    {
+      "id": "n14",
+      "category": "汽车",
+      "title": "阿维塔要抢问界 M9 的生意",
+      "summary": "阿维塔新车型把价格和配置直接对准问界 M9，华为乾崑智驾和增程是主打；30 万级大型 SUV 又多一个选择。",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/articles/3786867",
+      "tags": [
+        "阿维塔",
+        "问界M9",
+        "SUV"
+      ]
+    },
+    {
+      "id": "n15",
+      "category": "体育",
+      "title": "X9 联盟赛艇联赛收官，哈工大（深圳）夺冠",
+      "summary": "深圳西丽湖国际科教城 X9 高校院所联盟第五届赛艇联赛收官，哈工大（深圳）拿下年度总冠军；三站比赛把高校、科研院所和城市串在一起。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/ty/2026/11-27/10739044.shtml",
+      "tags": [
+        "赛艇",
+        "高校",
+        "深圳"
+      ]
+    },
+    {
+      "id": "n16",
+      "category": "体育",
+      "title": "短道速滑世巡赛上海站开赛",
+      "summary": "2026–2027 赛季短道速滑世巡赛上海站开赛，这是七站中的第四站；中国队主场作战，混合接力是重点。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/ty/2026/11-27/10739038.shtml",
+      "tags": [
+        "短道速滑",
+        "上海",
+        "世巡赛"
+      ]
+    },
+    {
+      "id": "n17",
+      "category": "体育",
+      "title": "澳网亚太区外卡赛：中国球员会师女单决赛",
+      "summary": "2027 澳网亚太区外卡赛在成都结束单打半决赛，施晗、马烨欣会师女单决赛；女双冠军由日本组合获得。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/ty/2026/11-27/10739017.shtml",
+      "tags": [
+        "澳网",
+        "外卡赛",
+        "成都"
+      ]
+    },
+    {
+      "id": "n18",
+      "category": "体育",
+      "title": "短池世锦赛名单出炉，49 名中国选手主场出战",
+      "summary": "12 月 1–6 日在北京“水立方”举行，汪顺、潘展乐、张雨霏领衔 49 人；中国队要在主场冲混合泳和自由泳接力。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/ty/2026/11-27/10738866.shtml",
+      "tags": [
+        "短池",
+        "游泳",
+        "水立方"
+      ]
+    },
+    {
+      "id": "n19",
+      "category": "文化",
+      "title": "国博 620 件珠玉珍品到成都，展到明年 4 月",
+      "summary": "“珠玑玉佩的时光叙事”特展在成都博物馆开幕，展期到 2027 年 4 月 5 日；从新石器玉器到清代佩饰，一次看完中国玉文化。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/cul/2026/11-27/10739077.shtml",
+      "tags": [
+        "国博",
+        "玉器",
+        "成都"
+      ]
+    },
+    {
+      "id": "n20",
+      "category": "文化",
+      "title": "《暗恋桃花源》经典版到南昌，黄磊何炅再同台",
+      "summary": "11 月 27 日晚在南昌保利大剧院上演，黄磊、何炅、孙莉、赵小童主演；悲喜两条线同台，还是那出“笑完有点酸”的戏。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/cul/2026/11-27/10739014.shtml",
+      "tags": [
+        "话剧",
+        "暗恋桃花源",
+        "南昌"
+      ]
+    },
+    {
+      "id": "n21",
+      "category": "知识",
+      "title": "营养科学与健康促进论坛在长沙开两天",
+      "summary": "27–28 日在长沙举行，议题包括体重管理、老年营养和临床营养；专家共识比单个“超级食物”更值得看。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/sh/2026/11-27/10739081.shtml",
+      "tags": [
+        "营养",
+        "健康",
+        "论坛"
+      ]
+    },
+    {
+      "id": "n22",
+      "category": "知识",
+      "title": "AI+能源大会在成都，讨论算力与电力的双向奔赴",
+      "summary": "2026 兴隆湖能源电力创新发展大会在成都举行，焦点是 AI 预测负荷、储能调度和绿电消纳；算力中心正在变成电力系统的大用户。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/cj/2026/11-27/10739072.shtml",
+      "tags": [
+        "AI",
+        "能源",
+        "成都"
+      ]
+    },
+    {
+      "id": "n23",
+      "category": "社会",
+      "title": "张家界公交司机帮菜农挑担子，被乘客拍下",
+      "summary": "永定区枫香岗公交站，司机主动接过老人肩上的菜担子；这条“蔬菜公交”每天清晨把菜农和菜送进城，已跑了几年。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/sh/2026/11-27/10739082.shtml",
+      "tags": [
+        "公交",
+        "张家界",
+        "暖心"
+      ]
+    },
+    {
+      "id": "n24",
+      "category": "社会",
+      "title": "冷空气对广东影响进入尾声，气温开始回升",
+      "summary": "27 日早晨清远、韶关北部最低再降 1–2℃，全省最低 7.6℃；白天起气温回升，但早晚仍凉，洋葱式穿衣最稳。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/sh/2026/11-27/10739018.shtml",
+      "tags": [
+        "广东",
+        "冷空气",
+        "天气"
+      ]
+    },
+    {
+      "id": "n25",
+      "category": "美食",
+      "title": "河北人的味觉 DNA，是一锅咕嘟的大锅菜",
+      "summary": "白菜、豆腐、粉条、五花肉一锅炖，红白事、过年、待客都少不了；不精致，但热乎、管饱、有场面。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/cul/2026/11-27/10739086.shtml",
+      "tags": [
+        "河北",
+        "大锅菜",
+        "地方菜"
+      ]
+    },
+    {
+      "id": "n26",
+      "category": "美食",
+      "title": "湖北山珍进大湾区，总厨们先试菜再谈采购",
+      "summary": "湖北优质农产品对接会在佛山举行，大湾区酒店和连锁餐饮总厨现场试菜；从莲藕、香菇到腊味，目标是进菜单而不只是进仓库。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/sh/2026/11-27/10738975.shtml",
+      "tags": [
+        "湖北",
+        "食材",
+        "大湾区"
+      ]
+    }
+  ],
+  "github": [
+    {
+      "id": "g01",
+      "name": "microsoft/autogen",
+      "url": "https://github.com/microsoft/autogen",
+      "stars": 54200,
+      "language": "Python",
+      "desc": "微软的多智能体框架，0.4 之后换成事件驱动内核；适合把多角色协作跑成服务，而不是写死一条链。",
+      "tags": [
+        "多智能体",
+        "微软"
+      ]
+    },
+    {
+      "id": "g02",
+      "name": "crewAIInc/crewAI",
+      "url": "https://github.com/crewAIInc/crewAI",
+      "stars": 42100,
+      "language": "Python",
+      "desc": "用“角色 + 任务”编排多代理，概念直观；做内容生产、研究流水线时，先把分工写清楚就能跑。",
+      "tags": [
+        "Agent",
+        "编排"
+      ]
+    },
+    {
+      "id": "g03",
+      "name": "langchain-ai/langgraph",
+      "url": "https://github.com/langchain-ai/langgraph",
+      "stars": 23800,
+      "language": "Python",
+      "desc": "用图组织有状态的 agent，支持循环、人工介入和持久化；长流程、需要回滚的任务比链式写法稳。",
+      "tags": [
+        "Agent",
+        "工作流"
+      ]
+    },
+    {
+      "id": "g04",
+      "name": "mem0ai/mem0",
+      "url": "https://github.com/mem0ai/mem0",
+      "stars": 45200,
+      "language": "Python",
+      "desc": "给 agent 加一层长期记忆：抽取事实、去重、按用户或会话检索；适合客服、个人助手这类要“记得住”的场景。",
+      "tags": [
+        "记忆",
+        "RAG"
+      ]
+    },
+    {
+      "id": "g05",
+      "name": "Skyvern-AI/skyvern",
+      "url": "https://github.com/Skyvern-AI/skyvern",
+      "stars": 17400,
+      "language": "Python",
+      "desc": "用 LLM 加视觉操作浏览器，填表、抓数据、跑重复流程；老系统没有 API 时，它比写死选择器更耐改版。",
+      "tags": [
+        "浏览器",
+        "自动化"
+      ]
+    },
+    {
+      "id": "g06",
+      "name": "livekit/agents",
+      "url": "https://github.com/livekit/agents",
+      "stars": 9600,
+      "language": "Python",
+      "desc": "实时语音/视频 agent 框架，低延迟语音管道是重点；做客服、陪伴或语音助手，不用自己拼 WebRTC。",
+      "tags": [
+        "语音",
+        "实时"
+      ]
+    },
+    {
+      "id": "g07",
+      "name": "agno-agi/agno",
+      "url": "https://github.com/agno-agi/agno",
+      "stars": 35600,
+      "language": "Python",
+      "desc": "轻量 agent 运行时，自带记忆、知识库、工具和多模态；想快速从 demo 走到服务，架子比较完整。",
+      "tags": [
+        "Agent",
+        "运行时"
+      ]
+    },
+    {
+      "id": "g08",
+      "name": "pydantic/pydantic-ai",
+      "url": "https://github.com/pydantic/pydantic-ai",
+      "stars": 14200,
+      "language": "Python",
+      "desc": "类型安全的 agent 框架，工具参数和输出都用 Pydantic 校验；工程团队最怕的“模型返回半截 JSON”，它先挡一道。",
+      "tags": [
+        "Agent",
+        "类型安全"
+      ]
+    }
+  ],
+  "tips": [
+    {
+      "id": "t01",
+      "title": "引用文件别写路径，直接 @ 它",
+      "body": "在输入框里 @ 文件或目录，DSH 会把路径和内容边界一起交给 agent；比在自然语言里写一长串路径更准，也少一次搜索。",
+      "example": "把 @briefing/data/2026-11-27.json 里的天气字段更新到今天 23:00",
+      "tags": [
+        "文件",
+        "引用",
+        "上下文"
+      ],
+      "links": [
+        {
+          "label": "官方 · 文件引用",
+          "url": "https://github.com/deepseek-ai/deepseek-harness"
+        }
+      ]
+    },
+    {
+      "id": "t02",
+      "title": "把项目规矩写进 AGENTS.md",
+      "body": "根目录的 AGENTS.md 会在会话开始时被读取；构建命令、测试命令、别碰的目录写清楚，比每次口头交代稳。",
+      "example": "在 AGENTS.md 写：只改 briefing/，跑 node build.mjs，别动 archive/",
+      "tags": [
+        "AGENTS.md",
+        "约束"
+      ],
+      "links": [
+        {
+          "label": "AGENTS.md 约定",
+          "url": "https://agents.md/"
+        },
+        {
+          "label": "官方 · 仓库",
+          "url": "https://github.com/deepseek-ai/deepseek-harness"
+        }
+      ]
+    },
+    {
+      "id": "t03",
+      "title": "长任务先列一张可见的 todo",
+      "body": "把“查资料、改数据、构建、验收”拆成 todo，agent 每完成一步就勾掉；你能看到进度，它也不容易漏最后一步。",
+      "example": "用 todo_write 把这次简报更新拆成 5 步，做完一步勾一步",
+      "tags": [
+        "todo",
+        "长任务"
+      ],
+      "links": [
+        {
+          "label": "官方 · 仓库",
+          "url": "https://github.com/deepseek-ai/deepseek-harness"
+        }
+      ]
+    },
+    {
+      "id": "t04",
+      "title": "跨轮任务，给它一个 goal",
+      "body": "create_goal 会把目标持久化并自动续跑；适合“这周把迁移做完”这种一轮做不完的活，不用每次重新解释。",
+      "example": "建一个 goal：三天内把旧接口迁到 v2，每天推进一点",
+      "tags": [
+        "goal",
+        "长任务"
+      ],
+      "links": [
+        {
+          "label": "官方 · 仓库",
+          "url": "https://github.com/deepseek-ai/deepseek-harness"
+        }
+      ]
+    },
+    {
+      "id": "t05",
+      "title": "让子代理继承上下文再干活",
+      "body": "subagent_fork 会把当前会话已完成的上下文带给子代理；适合审查、续写、基于现有材料做二次分析，不必重述背景。",
+      "example": "用 subagent_fork 让审查代理基于这份简报挑事实错误",
+      "tags": [
+        "子代理",
+        "上下文"
+      ],
+      "links": [
+        {
+          "label": "官方 · 仓库",
+          "url": "https://github.com/deepseek-ai/deepseek-harness"
+        }
+      ]
+    },
+    {
+      "id": "t06",
+      "title": "多个子代理，用名字管",
+      "body": "list_agents 看树，send_message 直接给某个代理追加指令；并行跑研究、实现、验收时，比在群里喊更清楚。",
+      "example": "开三个代理后，用 send_message 只催验收那个",
+      "tags": [
+        "子代理",
+        "协作"
+      ],
+      "links": [
+        {
+          "label": "官方 · 仓库",
+          "url": "https://github.com/deepseek-ai/deepseek-harness"
+        }
+      ]
+    },
+    {
+      "id": "t07",
+      "title": "交付文件，用 present 而不是贴路径",
+      "body": "present 会把 HTML、表格、PPT 作为文件卡片给用户，带预览和打开动作；比在正文里写一长串绝对路径更省事。",
+      "example": "把 briefing/index.html 用 present 交出去，附一句说明",
+      "tags": [
+        "交付",
+        "文件"
+      ],
+      "links": [
+        {
+          "label": "官方 · 仓库",
+          "url": "https://github.com/deepseek-ai/deepseek-harness"
+        }
+      ]
+    },
+    {
+      "id": "t08",
+      "title": "问 DSH 自己的事，先加载 dsh-doc",
+      "body": "dsh-doc 汇总了当前安装版的设置、插件、工具和 API；查版本差异比翻旧博客可靠，也不会把过时命令当真。",
+      "example": "先加载 dsh-doc，再确认 schedule_create 的 rrule 支持范围",
+      "tags": [
+        "dsh-doc",
+        "文档"
+      ],
+      "links": [
+        {
+          "label": "官方 · 仓库",
+          "url": "https://github.com/deepseek-ai/deepseek-harness"
+        }
+      ]
+    },
+    {
+      "id": "t09",
+      "title": "截图和扫描件，交给视觉桥",
+      "body": "modlens_read_image 会返回版面、逐字文本和不确定项；让文本模型硬猜图里的按钮或数字，容易错得离谱。",
+      "example": "用 modlens 读这张报错截图，先定位按钮再改",
+      "tags": [
+        "图片",
+        "多模态"
+      ],
+      "links": [
+        {
+          "label": "modlens",
+          "url": "https://github.com/liustack/modlens"
+        }
+      ]
+    },
+    {
+      "id": "t10",
+      "title": "定时任务用独立会话，别占主对话",
+      "body": "schedule_create 的 target 选 new 或 new_once，每次触发开新会话跑；主对话保持干净，任务也不会因为这边正忙被卡住。",
+      "example": "建一个每天 8:30 的 new_once 任务，只让它跑简报更新",
+      "tags": [
+        "定时任务",
+        "会话"
+      ],
+      "links": [
+        {
+          "label": "官方 · 仓库",
+          "url": "https://github.com/deepseek-ai/deepseek-harness"
+        }
+      ]
+    }
+  ],
+  "dshMore": [
+    {
+      "label": "掘金",
+      "title": "2 万字保姆级教程",
+      "url": "https://juejin.cn/post/7673390412729614390"
+    },
+    {
+      "label": "GitHub",
+      "title": "awesome-dsh-plugin 插件清单",
+      "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin"
+    },
+    {
+      "label": "GitHub Discussions",
+      "title": "MCP 那条长讨论",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/2732"
+    },
+    {
+      "label": "YouTube",
+      "title": "Super Agent 上手视频",
+      "url": "https://www.youtube.com/watch?v=OrcsMi2-IcM"
+    },
+    {
+      "label": "Hacker News",
+      "title": "开发者预览讨论",
+      "url": "https://news.ycombinator.com/item?id=49285244"
+    },
+    {
+      "label": "知乎",
+      "title": "Harness 发布讨论",
+      "url": "https://www.zhihu.com/question/2071331484284220938"
+    }
+  ],
+  "history": [
+    {
+      "id": "h01",
+      "year": "1701",
+      "title": "安德斯·摄尔修斯出生",
+      "body": "瑞典天文学家，1742 年提出摄氏温标，最初把水的沸点定为 0°、冰点定为 100°；后来才倒过来，成了今天的摄氏度。",
+      "tags": [
+        "科学",
+        "天文学"
+      ]
+    },
+    {
+      "id": "h02",
+      "year": "1839",
+      "title": "美国统计协会在波士顿成立",
+      "body": "美国最早的统计学术团体之一，后来推动人口普查、抽样调查和统计教育；今天它仍是全球最重要的统计组织之一。",
+      "tags": [
+        "统计",
+        "学会"
+      ]
+    },
+    {
+      "id": "h03",
+      "year": "1940",
+      "title": "李小龙出生",
+      "body": "旧金山出生，童年在香港，后来把功夫带进好莱坞；《猛龙过江》《龙争虎斗》改变了动作片的拍法。",
+      "tags": [
+        "电影",
+        "武术"
+      ]
+    },
+    {
+      "id": "h04",
+      "year": "1953",
+      "title": "尤金·奥尼尔逝世",
+      "body": "美国剧作家，1936 年诺贝尔文学奖得主；《长夜漫漫路迢迢》在他死后才首演，后来成了美国话剧的经典。",
+      "tags": [
+        "文学",
+        "戏剧"
+      ]
+    },
+    {
+      "id": "h05",
+      "year": "1990",
+      "title": "约翰·梅杰成为英国首相",
+      "body": "撒切尔夫人辞职后，梅杰接任保守党领袖和首相；他在 1992 年大选中意外连任，后来因党内分裂下台。",
+      "tags": [
+        "英国",
+        "政治"
+      ]
+    }
+  ],
+  "travel": {
+    "id": "tr01",
+    "title": "往南开一小时，去罨画池看银杏，再逛元通古镇",
+    "subtitle": "成都 → 崇州罨画池 → 元通古镇",
+    "intro": "成都人看银杏，不必都往西边挤。崇州罨画池有红墙、池水和几棵老银杏，出门再拐去元通古镇，一天刚好。",
+    "duration": "1 天（往返）",
+    "budget": "门票约 8 元 · 停车 10 元",
+    "distance": "单程约 45 公里，自驾 1 小时",
+    "best": "11 月下旬–12 月中旬",
+    "route": [
+      {
+        "time": "09:00",
+        "name": "成都出发 · 成温邛高速",
+        "text": "走成温邛高速到崇州，避开早高峰；导航“罨画池博物馆”。"
+      },
+      {
+        "time": "10:00",
+        "name": "罨画池 · 红墙银杏",
+        "text": "门票约 8 元。池边银杏配红墙，上午侧光最好；慢慢逛 1.5 小时。"
+      },
+      {
+        "time": "11:40",
+        "name": "崇州老街 · 午饭",
+        "text": "吃渣渣面、天主堂鸡片；不想找店就在罨画池附近吃。"
+      },
+      {
+        "time": "13:30",
+        "name": "元通古镇 · 老码头",
+        "text": "免费。沿江老街、吊脚楼、老茶馆，走一圈 1.5 小时。"
+      },
+      {
+        "time": "15:30",
+        "name": "河边喝茶",
+        "text": "找家临江茶馆坐半小时，晒太阳；周末人多，工作日更松。"
+      },
+      {
+        "time": "17:00",
+        "name": "返程",
+        "text": "原路回成都，赶在晚高峰前进城。"
+      }
+    ],
+    "tips": [
+      "银杏最佳期通常 11 月下旬到 12 月中旬，落叶高峰在 12 月初。",
+      "罨画池门票和开放时间以场馆当天公告为准；周一可能闭馆，出发前查一下。",
+      "元通古镇免费，停车按现场收费；石板路穿平底鞋。",
+      "周末崇州方向车多，尽量 9 点前出城。"
+    ],
+    "images": [
+      {
+        "src": "assets/chengdu-ginkgo.jpg",
+        "alt": "成都周边的银杏，资料图",
+        "caption": "成都，银杏黄透的时候。资料图，图 / 刁子豪 · CC BY-SA 3.0"
+      },
+      {
+        "src": "assets/uestc-ginkgo.jpg",
+        "alt": "成都周边的银杏，资料图",
+        "caption": "成都周边银杏，资料图。资料图。图 / MspreilsCN · CC0"
+      }
+    ],
+    "source": "综合 崇州文旅、Trip.com 攻略；图片 Wikimedia Commons / 资料图",
+    "tags": [
+      "成都周边",
+      "银杏",
+      "古镇",
+      "一日游"
+    ]
+  },
+  "oil": {
+    "id": "oil01",
+    "title": "92 号还是 8.11 元，下轮预测小幅上调",
+    "verdict": "已下调 · 按新价加",
+    "effective": "2026-11-26 24:00",
+    "before": {
+      "92": 8.46,
+      "95": 9.04,
+      "0": 8.09
+    },
+    "after": {
+      "92": 8.11,
+      "95": 8.67,
+      "0": 7.73
+    },
+    "delta": {
+      "92": -0.35,
+      "95": -0.37,
+      "0": -0.36
+    },
+    "reason": "这一轮国际原油均价低于上轮，变化率约 -8.37%，汽油每吨下调 440 元、柴油 425 元。年内第七次下调，也是连续第二次跌。",
+    "next": "截至 11 月 27 日 23:58 未收到新的调价通知，现行价仍按 11 月 26 日 24 时执行。下一轮窗口按 10 个工作日推算在 12 月 10 日 24 时。",
+    "note": "成都一价区最高零售价，来源：国家发改委、四川发改委。加油站实际挂牌可能有差异。",
+    "source": "国家发改委 / 四川发改委 / 中国新闻网",
+    "tags": [
+      "油价",
+      "成都",
+      "民生"
+    ],
+    "forecast": {
+      "direction": "上调",
+      "range": "0.08–0.12",
+      "window": "12月10日24时",
+      "prices": {
+        "92": 8.2,
+        "95": 8.76,
+        "0": 7.82
+      },
+      "text": "截至 23:58，预测下一轮（12 月 10 日 24 时）上调 0.08–0.12 元/升。布油回到 96 美元、三连涨，原油变化率由负转正；离窗口还有 9 个工作日，幅度会变，先按小幅上调准备。",
+      "note": "预测只作加油参考，最终以发改委调价为准。"
+    }
+  },
+  "skills": [
+    {
+      "id": "sk01",
+      "name": "machine",
+      "title": "machine",
+      "body": "一句话生成可交互的机械 3D 仿真单页，带真实比例、材质和运动学；讲涡轮、手表、泵这类结构很好用。",
+      "tags": [
+        "3D",
+        "机械"
+      ],
+      "source": "内置",
+      "links": [
+        {
+          "label": "技能目录",
+          "url": "https://github.com/deepseek-ai/deepseek-harness"
+        }
+      ]
+    },
+    {
+      "id": "sk02",
+      "name": "guizang-voice",
+      "title": "guizang-voice",
+      "body": "从旧文章和改稿意见里学你的语气，存成本地档案；替你写署名的东西前先读它，少一点“AI 腔”。",
+      "tags": [
+        "写作",
+        "语气"
+      ],
+      "source": "社区",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/op7418/dsh-guizang-design"
+        }
+      ]
+    },
+    {
+      "id": "sk03",
+      "name": "code-review-excellence",
+      "title": "code-review-excellence",
+      "body": "把 code review 做成可复用的检查框架：先看行为，再看边界，最后看可维护性；适合团队统一 review 口径。",
+      "tags": [
+        "代码审查",
+        "协作"
+      ],
+      "source": "内置",
+      "links": [
+        {
+          "label": "技能目录",
+          "url": "https://github.com/deepseek-ai/deepseek-harness"
+        }
+      ]
+    },
+    {
+      "id": "sk04",
+      "name": "brooks-debt",
+      "title": "brooks-debt",
+      "body": "给技术债分类、排优先级，输出能拿去排期的清单；不是骂代码烂，而是说清“先还哪笔、为什么”。",
+      "tags": [
+        "技术债",
+        "架构"
+      ],
+      "source": "社区",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/hyhmrright/brooks-lint"
+        }
+      ]
+    },
+    {
+      "id": "sk05",
+      "name": "brooks-health",
+      "title": "brooks-health",
+      "body": "从 PR、架构、技术债、测试四个维度给仓库打分；接手新项目或发版前，先跑一张体检表。",
+      "tags": [
+        "仓库体检",
+        "质量"
+      ],
+      "source": "社区",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/hyhmrright/brooks-lint"
+        }
+      ]
+    },
+    {
+      "id": "sk06",
+      "name": "brooks-test",
+      "title": "brooks-test",
+      "body": "专查测试质量：脆弱测试、mock 滥用、覆盖率幻觉；它会告诉你哪些测试删了反而更健康。",
+      "tags": [
+        "测试",
+        "质量"
+      ],
+      "source": "社区",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/hyhmrright/brooks-lint"
+        }
+      ]
+    },
+    {
+      "id": "sk07",
+      "name": "brooks-sweep",
+      "title": "brooks-sweep",
+      "body": "全仓扫描并直接修安全的坏味道；适合“先把明显的坑填了”，风险改动会先停下来确认。",
+      "tags": [
+        "重构",
+        "自动化"
+      ],
+      "source": "社区",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/hyhmrright/brooks-lint"
+        }
+      ]
+    },
+    {
+      "id": "sk08",
+      "name": "office-docx",
+      "title": "office-docx",
+      "body": "Word 的创建、读取、编辑和校验；写周报、合同附件、带目录的长文档，不用在格式上反复折腾。",
+      "tags": [
+        "Word",
+        "文档"
+      ],
+      "source": "官方",
+      "links": [
+        {
+          "label": "官方仓库",
+          "url": "https://github.com/deepseek-ai/deepseek-harness"
+        }
+      ]
+    },
+    {
+      "id": "sk09",
+      "name": "office-pptx",
+      "title": "office-pptx",
+      "body": "PPT 的创建、读取和改版；先把结构和讲稿定下来，再让模板接管视觉，比一页页手搓快。",
+      "tags": [
+        "PPT",
+        "演示"
+      ],
+      "source": "官方",
+      "links": [
+        {
+          "label": "官方仓库",
+          "url": "https://github.com/deepseek-ai/deepseek-harness"
+        }
+      ]
+    },
+    {
+      "id": "sk10",
+      "name": "anthropics/skills",
+      "title": "anthropics/skills",
+      "body": "Anthropic 官方技能集，PDF、docx、pptx、xlsx 等都有；DSH 里按 SKILL.md 结构改写，能直接捡成熟流程。",
+      "tags": [
+        "技能集",
+        "文档"
+      ],
+      "source": "社区",
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/anthropics/skills"
+        }
+      ]
+    }
+  ]
+}

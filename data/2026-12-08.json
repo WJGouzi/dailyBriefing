@@ -1,0 +1,1218 @@
+{
+  "issue": 27,
+  "date": "2026-12-08",
+  "weekday": "星期二",
+  "updatedAt": "2026-12-08T08:30:00+08:00",
+  "nextUpdates": [
+    "08:30"
+  ],
+  "quote": "慢一点没关系，方向对就好。",
+  "weather": {
+    "city": "成都",
+    "region": "四川省",
+    "temp": "9.0",
+    "feels": "6.6",
+    "condition": "阴",
+    "icon": "cloud",
+    "high": "11.7",
+    "low": "8.4",
+    "humidity": "57",
+    "wind": "3.1",
+    "rainChance": "53",
+    "uv": "0.45",
+    "aqi": "134",
+    "aqiLevel": "轻度污染",
+    "pm25": "51.6",
+    "pm10": "55.6",
+    "sunrise": "07:48",
+    "sunset": "18:02",
+    "observedAt": "08:30",
+    "source": "Open-Meteo",
+    "advice": "早上 9℃、体感 6.6℃，午后 11℃ 左右，阴冷；降水概率 53%，带伞，外套别薄。",
+    "current": "9.0",
+    "feelsLike": "6.6",
+    "aqiLabel": "轻度污染",
+    "precip": "53",
+    "code": 3
+  },
+  "oil": {
+    "id": "oil01",
+    "title": "92 号还是 8.11 元，下一轮窗口或再降",
+    "verdict": "已下调 · 按新价加",
+    "effective": "2026-11-26 24:00",
+    "before": {
+      "0": 8.09,
+      "92": 8.46,
+      "95": 9.04
+    },
+    "after": {
+      "0": 7.73,
+      "92": 8.11,
+      "95": 8.67
+    },
+    "delta": {
+      "0": -0.36,
+      "92": -0.35,
+      "95": -0.37
+    },
+    "reason": "上一轮国际原油均价低于上轮，变化率约 -8.37%，汽油每吨下调 440 元、柴油 425 元；年内第七次下调，也是连续第二次跌。",
+    "next": "截至 2026/12/8 09:14:57 跟踪，现行价仍按 2026-11-26 24:00 执行；下一轮窗口 2026-12-10 24 时。",
+    "note": "预测只作加油参考，最终以发改委调价通知为准。",
+    "source": "国家发改委 / 四川发改委 / 中国新闻网",
+    "tags": [
+      "油价",
+      "成都",
+      "民生"
+    ],
+    "forecast": {
+      "direction": "下调",
+      "range": "0.30–0.36",
+      "window": "12 月 10 日 24 时",
+      "prices": {
+        "0": 7.4,
+        "92": 7.78,
+        "95": 8.34
+      },
+      "text": "按 2026-11-27 至 2026-12-10 的 10 个工作日机制跟踪：布伦特从 99.91 美元降至 89.52 美元，累计变化 -10.4%，折汽油约 -509 元/吨，已越过 50 元/吨门槛。2026-12-10 24 时窗口预计下调 0.30–0.36 元/升；还剩 2 个工作日，原油反弹会收窄幅度。",
+      "inputs": {
+        "brentStart": 99.91,
+        "brentNow": 89.52,
+        "changePct": -10.4,
+        "usdCny": 6.68,
+        "rmbPerTon": -509,
+        "pumpMid": -0.332
+      },
+      "method": "方法：布伦特期货日变动累加 → 7.33 桶/吨 → 人民币 6.68 → 汽油 1,380 升/吨，按 90% 传导并对照发改委 50 元/吨门槛；未计炼厂检修与地区价差。",
+      "note": "预测只作加油参考，最终以发改委调价通知为准。"
+    },
+    "cycle": {
+      "start": "2026-11-27",
+      "end": "2026-12-10",
+      "workingDays": 10,
+      "elapsed": 8,
+      "remain": 2,
+      "daily": [
+        {
+          "date": "2026-11-27",
+          "brent": 99.91
+        },
+        {
+          "date": "2026-11-30",
+          "brent": 99.13
+        },
+        {
+          "date": "2026-12-01",
+          "brent": 98.28
+        },
+        {
+          "date": "2026-12-08",
+          "brent": 89.52,
+          "source": "TradingEconomics"
+        }
+      ]
+    }
+  },
+  "news": [
+    {
+      "title": "光源资本郑烜乐：拥抱全新生产力与产业加速融合的聚变黎明",
+      "summary": "2026年的商业世界，正从「判断趋势」转向「回答问题」。11月26日至28日，36氪以「请以我的名字呼唤我」为主题。",
+      "source": "36氪",
+      "url": "https://36kr.com/p/4094707034489346",
+      "category": "财经",
+      "tags": [
+        "财经"
+      ],
+      "id": "n01"
+    },
+    {
+      "title": "多条航线出现“抢运”，集运旺季提前启动",
+      "summary": "距离2027年春节还有约2个月的时间，集装箱航运市场的旺季已提前到来，地中海航线、北美航线及东南亚航线均出现集中“抢。",
+      "source": "36氪",
+      "url": "https://36kr.com/newsflashes/4102779509589513",
+      "category": "财经",
+      "tags": [
+        "财经"
+      ],
+      "id": "n02"
+    },
+    {
+      "title": "“虚拟电厂”为何能快速生长？如何保障用电？",
+      "summary": "虚拟电厂聚合分散资源，参与调峰和电力交易，市场关注后续变化，后续看政策落地和市场反应。。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744617.shtml",
+      "category": "财经",
+      "tags": [
+        "财经"
+      ],
+      "id": "n03"
+    },
+    {
+      "title": "中国银行双币种债券在卢森堡证交所挂牌上市",
+      "summary": "中行在卢森堡发行双币种债券，欧洲投资者认购，市场关注后续变化，后续看政策落地和市场反应。。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744594.shtml",
+      "category": "财经",
+      "tags": [
+        "财经"
+      ],
+      "id": "n04"
+    },
+    {
+      "title": "美股延长交易时间，亚洲市场如何应对？",
+      "summary": "美股交易时段延长，亚洲交易所讨论衔接，市场关注后续变化，后续看政策落地和市场反应。。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744569.shtml",
+      "category": "财经",
+      "tags": [
+        "财经"
+      ],
+      "id": "n05"
+    },
+    {
+      "title": "央行开展3045亿元隔夜逆回购",
+      "summary": "央行逆回购投放流动性，资金面保持平稳，市场关注后续变化，后续看政策落地和市场反应。。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744003.shtml",
+      "category": "财经",
+      "tags": [
+        "财经"
+      ],
+      "id": "n06"
+    },
+    {
+      "title": "定调2027年经济，中央政治局会议释放哪些信号",
+      "summary": "把实施扩大内需战略和就业优先战略摆在突出位置，会议部署明年经济工作，强调扩大内需。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744409.shtml",
+      "category": "财经",
+      "tags": [
+        "财经"
+      ],
+      "id": "n07"
+    },
+    {
+      "title": "两部门公布全国社会保障基金境内投资管理办法",
+      "summary": "社保基金境内投资规则更新，拉长考核周期，市场关注后续变化，后续看政策落地和市场反应。。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744521.shtml",
+      "category": "财经",
+      "tags": [
+        "财经"
+      ],
+      "id": "n08"
+    },
+    {
+      "title": "交通银行：做科创企业的长期同行者",
+      "summary": "交行加码科技金融，覆盖企业全生命周期，市场关注后续变化，后续看政策落地和市场反应。。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744067.shtml",
+      "category": "财经",
+      "tags": [
+        "财经"
+      ],
+      "id": "n09"
+    },
+    {
+      "title": "广东首笔茶产业数据知识产权质押融资落地",
+      "summary": "茶企用数据知识产权质押获得贷款，市场关注后续变化，后续看政策落地和市场反应。值得继续关注。。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744544.shtml",
+      "category": "财经",
+      "tags": [
+        "财经"
+      ],
+      "id": "n10"
+    },
+    {
+      "title": "全国电商质标委年会在杭州召开",
+      "summary": "电商标准化聚焦 AI 应用和平台治理，市场关注后续变化，后续看政策落地和市场反应。。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744525.shtml",
+      "category": "财经",
+      "tags": [
+        "财经"
+      ],
+      "id": "n11"
+    },
+    {
+      "title": "香港与阿曼签订避免双重课税协定",
+      "summary": "香港与阿曼签税收协定，覆盖海合会国家，市场关注后续变化，后续看政策落地和市场反应。。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/dwq/2026/12-07/10744553.shtml",
+      "category": "财经",
+      "tags": [
+        "财经"
+      ],
+      "id": "n12"
+    },
+    {
+      "title": "海南陵水携手陕西西安共谋产业合作",
+      "summary": "两地围绕文旅、科技和农业对接资源，市场关注后续变化，后续看政策落地和市场反应。值得继续关注。。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744101.shtml",
+      "category": "财经",
+      "tags": [
+        "财经"
+      ],
+      "id": "n13"
+    },
+    {
+      "title": "12月7日人民币对美元中间价报6.70",
+      "summary": "人民币中间价小幅调整，市场关注美元走势，市场关注后续变化，后续看政策落地和市场反应。。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-07/10743998.shtml",
+      "category": "财经",
+      "tags": [
+        "财经"
+      ],
+      "id": "n14"
+    },
+    {
+      "title": "8点1氪丨优衣库回应VOGUE穿搭挑战争议；袁记云饺在港交所挂牌上市；全球亿万富豪人数首次突破3000人",
+      "summary": "子将在CES2027前推出AI电视 Claude多个模型出现错误率上升，Anthropic：正在调查 比特币暴涨超8%。",
+      "source": "36氪",
+      "url": "https://36kr.com/p/4102817147684361",
+      "category": "科技",
+      "tags": [
+        "科技"
+      ],
+      "id": "n15"
+    },
+    {
+      "title": "最前线丨IFA CEO莱夫·林德纳：中国科技出海，欧洲消费者只为“看得见的收益”买单",
+      "summary": "IFA Management CEO莱夫·林德纳（Leif Lindner）与中国媒体进行了一场小范围交流。",
+      "source": "36氪",
+      "url": "https://36kr.com/p/4102042111640840",
+      "category": "科技",
+      "tags": [
+        "科技"
+      ],
+      "id": "n16"
+    },
+    {
+      "title": "AI接住大众服务：深夜的猫、晚高峰的充电桩和换不掉的私教",
+      "summary": "遍搜索引擎越查越慌，但附近的诊所早已下班；晚上八点，你在小区车棚扫码充电，插座没有反应，客服电话占线。",
+      "source": "36氪",
+      "url": "https://36kr.com/p/4101869747831810",
+      "category": "科技",
+      "tags": [
+        "科技"
+      ],
+      "id": "n17"
+    },
+    {
+      "title": "深圳头部机器人关节公司完成数亿元融资，三年营收复合增长率超100%｜硬氪首发",
+      "summary": "云控」近日完成数亿元C++++轮融资，投资方包括鲁信创投、海汇投资、国元创新、唐兴资本。资金将重点投向核心技术研发。",
+      "source": "36氪",
+      "url": "https://36kr.com/p/4085007142038147",
+      "category": "科技",
+      "tags": [
+        "科技"
+      ],
+      "id": "n18"
+    },
+    {
+      "title": "从M3到M4，MiniMax如何重构自身",
+      "summary": "iniMax开放日上，MiniMax创始人主盐谈起了过去一年的研发失利。 从年初推出智能体模型。",
+      "source": "36氪",
+      "url": "https://36kr.com/p/4100965048698121",
+      "category": "科技",
+      "tags": [
+        "科技"
+      ],
+      "id": "n19"
+    },
+    {
+      "title": "8点1氪丨法拉第未来被纳斯达克通知退市；VOGUE回应“求职大学生被挂”；摩尔线程交付2万卡全功能GPU刷新单体纪录",
+      "summary": "今日热点导览 AI有望辅助肾癌早期筛查 比尔·盖茨炮轰马斯克：你的团队造成“数十万”死亡 国内首款口服GLP-1减肥。",
+      "source": "36氪",
+      "url": "https://36kr.com/p/4101394815992833",
+      "category": "科技",
+      "tags": [
+        "科技"
+      ],
+      "id": "n20"
+    },
+    {
+      "title": "国产头部eVTOL齐聚珠海航展，赛道进入适航取证与商业化落地决胜阶段",
+      "summary": "第十六届中国国际航空航天博览会（珠海航展）12月7日在珠海开幕，国内多数头部eVTOL（电动垂直起降飞行器）厂商悉数。",
+      "source": "36氪",
+      "url": "https://36kr.com/newsflashes/4102780016133896",
+      "category": "科技",
+      "tags": [
+        "科技"
+      ],
+      "id": "n21"
+    },
+    {
+      "title": "中国外骨骼机器人加速走进康养",
+      "summary": "外骨骼从康复训练扩展到居家养老场景，技术细节值得继续看，后续看实际落地和用户反馈。。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744612.shtml",
+      "category": "科技",
+      "tags": [
+        "科技"
+      ],
+      "id": "n22"
+    },
+    {
+      "title": "警惕涉密信息泄露风险！这些事AI大模型不能做",
+      "summary": "使用AI处理涉密信息要守住边界，技术细节值得继续看，后续看实际落地和用户反馈。值得继续关注。。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744608.shtml",
+      "category": "科技",
+      "tags": [
+        "科技"
+      ],
+      "id": "n23"
+    },
+    {
+      "title": "最低一百元，AI仿冒名人带货视频可批量定制",
+      "summary": "AI换脸带货灰色产业链被调查，技术细节值得继续看，后续看实际落地和用户反馈。值得继续关注。。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744606.shtml",
+      "category": "科技",
+      "tags": [
+        "科技"
+      ],
+      "id": "n24"
+    },
+    {
+      "title": "中国物理学家黄燕萍入选《自然》年度十大科学人物",
+      "summary": "黄燕萍因量子材料研究入选，技术细节值得继续看，后续看实际落地和用户反馈。值得继续关注。。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744587.shtml",
+      "category": "科技",
+      "tags": [
+        "科技"
+      ],
+      "id": "n25"
+    },
+    {
+      "title": "澳门高校开发双重识别荧光探针",
+      "summary": "荧光探针可更准确辨识癌细胞，技术细节值得继续看，后续看实际落地和用户反馈。值得继续关注。。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/dwq/2026/12-07/10744568.shtml",
+      "category": "科技",
+      "tags": [
+        "科技"
+      ],
+      "id": "n26"
+    },
+    {
+      "title": "中企打造的印尼首座垃圾焚烧发电项目投运",
+      "summary": "项目把城市垃圾转为电力，缓解填埋压力，技术细节值得继续看，后续看实际落地和用户反馈。。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744554.shtml",
+      "category": "科技",
+      "tags": [
+        "科技"
+      ],
+      "id": "n27"
+    },
+    {
+      "title": "中印尼探索人工智能赋能国际中文教育",
+      "summary": "AI 用于中文教学和教师培训，技术细节值得继续看，后续看实际落地和用户反馈。值得继续关注。。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744545.shtml",
+      "category": "科技",
+      "tags": [
+        "科技"
+      ],
+      "id": "n28"
+    },
+    {
+      "title": "“年降”惯例遭挑战 汽车供应商叫板车企要“涨价”",
+      "summary": "年降惯例被挑战，供应商开始向车企要涨价，成本压力沿供应链传导，汽车市场，车市竞争仍在继续。",
+      "source": "Sohu",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONUhSdG5EdDR5QzJsWkZSS3lVWXNjTlc0enNWaXhrVU43QUhzbzFKWVhhcTkyeGxzVlZqTWpadEdqZGVBNEtlVDBNQ1VmYzZrc3pycTJYckVva09Qc0JKOWRfVThxdGNQMmZ4WVl2cDVoamFycUt2N2IyajVJNGx5aUVZdVY4ek8x?oc=5",
+      "category": "汽车",
+      "tags": [
+        "汽车"
+      ],
+      "id": "n29"
+    },
+    {
+      "title": "中国汽车流通协会罗磊：汽车流通业的重构与共生",
+      "summary": "流通协会谈汽车流通业重构，渠道、库存和售后都在重新分工，汽车市场，车市竞争仍在继续。",
+      "source": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE04NkxKVUIyRjlMOXYtWmxTR1JxSlp2aXVjMGM2R3RrTEMwWmF5d1pCV2NoU1l1SzRHWWpmdlNUeDdBOUJDV1FzVEpsN3c4Z2hCVzlFemIxRWhiSFZra2FrX2E4TTJVY2RMdHd3SDV1OXkzZjBLNVVKQnVJRTQ?oc=5",
+      "category": "汽车",
+      "tags": [
+        "汽车"
+      ],
+      "id": "n30"
+    },
+    {
+      "title": "吉利将在泰国本地组装汽车， 已与当地企业签署协议",
+      "summary": "吉利将在泰国本地组装汽车，已与当地企业签署协议，汽车市场，车市竞争仍在继续，后续看交付和价格策略。。",
+      "source": "盖世汽车",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9QRnFFZzJvT2xFZGdobU91T0RpZmJZUS1fckZKZFBUWnh5NmRsNV95MUwtQ2JqaFhsZmd5SUx2MnlJQXVwRUV4dEtDeEQ5dE1L?oc=5",
+      "category": "汽车",
+      "tags": [
+        "汽车"
+      ],
+      "id": "n31"
+    },
+    {
+      "title": "《机动车出厂合格证》等7项汽车国家标准正式发布",
+      "summary": "机动车出厂合格证等7项国家标准发布，生产一致性要求更细，汽车市场，车市竞争仍在继续。",
+      "source": "观察者网",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBqU0RYS3hrWVBTb1VNX19XNE0wbVQ3eUJZaWV4bDlmd1FfSG5TR0RlOUFFcEE2RElCRVBzdDFzNms5dlhwSnB2YjgzMk9aOTVkNHlVanhPT2JUdFhZLWVxZkZR?oc=5",
+      "category": "汽车",
+      "tags": [
+        "汽车"
+      ],
+      "id": "n32"
+    },
+    {
+      "title": "科氪|科技深马，敢想敢不同，2026荣耀深圳马拉松今日开跑",
+      "summary": "12月6日， 2026荣耀深圳马拉松正式开赛，城市赛道再次迎来全球3万名跑者，科技与体育在奔跑中同频共振。",
+      "source": "36氪",
+      "url": "https://36kr.com/p/4100561681679361",
+      "category": "体育",
+      "tags": [
+        "体育"
+      ],
+      "id": "n33"
+    },
+    {
+      "title": "CBA：山西终结北京九连胜",
+      "summary": "山西在主场击败北京，送给对手赛季首败，赛场细节值得回看，后续赛程和状态值得继续看。。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-08/10744588.shtml",
+      "category": "体育",
+      "tags": [
+        "体育"
+      ],
+      "id": "n34"
+    },
+    {
+      "title": "中国网球巡回赛职业级总决赛澳门落幕",
+      "summary": "年终总决赛收官，年轻球员表现抢眼，赛场细节值得回看，后续赛程和状态值得继续看。值得继续关注。。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-07/10744529.shtml",
+      "category": "体育",
+      "tags": [
+        "体育"
+      ],
+      "id": "n35"
+    },
+    {
+      "title": "全球首条莫比乌斯环立体冰雪赛道亮相呼伦贝尔",
+      "summary": "冰雪赛道用立体结构增加弯道难度，赛场细节值得回看，后续赛程和状态值得继续看。值得继续关注。。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-07/10744566.shtml",
+      "category": "体育",
+      "tags": [
+        "体育"
+      ],
+      "id": "n36"
+    },
+    {
+      "title": "一群“精神病”的狼人杀，你能坚持到第几关？| 玩点好的",
+      "summary": "文丨句号 编辑丨果脯 口碑炸了，团队却快散了——这是国产推理独游《异病侦探》魔幻的现状。",
+      "source": "36氪",
+      "url": "https://36kr.com/p/4101714003411970",
+      "category": "文化",
+      "tags": [
+        "文化"
+      ],
+      "id": "n37"
+    },
+    {
+      "title": "巴黎圣母院六扇现代彩色玻璃花窗亮相",
+      "summary": "新花窗由当代艺术家设计，与古建筑对话，活动安排以官方为准，具体安排以官方发布为准。。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744595.shtml",
+      "category": "文化",
+      "tags": [
+        "文化"
+      ],
+      "id": "n38"
+    },
+    {
+      "title": "北京文博创意设计大赛年度总决赛举办",
+      "summary": "大赛把文物元素转成可落地的文创产品，活动安排以官方为准，具体安排以官方发布为准。。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-07/10744559.shtml",
+      "category": "文化",
+      "tags": [
+        "文化"
+      ],
+      "id": "n39"
+    },
+    {
+      "title": "陕西芦山峁遗址发现大型墓葬",
+      "summary": "遗址发现带殉人的高等级墓葬，年代较早，活动安排以官方为准，具体安排以官方发布为准。。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-07/10744555.shtml",
+      "category": "文化",
+      "tags": [
+        "文化"
+      ],
+      "id": "n40"
+    },
+    {
+      "title": "中国航展三十而立：从看世界到被世界看",
+      "summary": "航展三十年，展品从引进走向自主，相关进展值得继续关注，后续进展还要继续观察。值得继续关注。。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744549.shtml",
+      "category": "知识",
+      "tags": [
+        "知识"
+      ],
+      "id": "n41"
+    },
+    {
+      "title": "AG600“鲲龙”亮相中国航展并投水演示",
+      "summary": "AG600 进行投水表演，展示灭火能力，相关进展值得继续关注，后续进展还要继续观察。。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744548.shtml",
+      "category": "知识",
+      "tags": [
+        "知识"
+      ],
+      "id": "n42"
+    },
+    {
+      "title": "全球在研商载最大货运无人机亮相",
+      "summary": "大型货运无人机瞄准支线物流市场，相关进展值得继续关注，后续进展还要继续观察。值得继续关注。。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744565.shtml",
+      "category": "知识",
+      "tags": [
+        "知识"
+      ],
+      "id": "n43"
+    },
+    {
+      "title": "中科院发布“中国天眼”有偿参观调查结果",
+      "summary": "中科院回应天眼基地参观传言，相关进展值得继续关注，后续进展还要继续观察。值得继续关注。。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744550.shtml",
+      "category": "知识",
+      "tags": [
+        "知识"
+      ],
+      "id": "n44"
+    },
+    {
+      "title": "中央气象台发布暴雪、寒潮蓝色预警",
+      "summary": "大范围雨雪降温，多地启动应急响应，后续安排以官方通知为准，后续处置以官方通报为准。。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744610.shtml",
+      "category": "社会",
+      "tags": [
+        "社会"
+      ],
+      "id": "n45"
+    },
+    {
+      "title": "MCN批量打造“单身离异带娃”人设骗打赏",
+      "summary": "公安网安查处主播及机构，封禁相关账号，后续安排以官方通知为准，后续处置以官方通报为准。。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744613.shtml",
+      "category": "社会",
+      "tags": [
+        "社会"
+      ],
+      "id": "n46"
+    },
+    {
+      "title": "3.8万余份孕妇血样被非法走私出境",
+      "summary": "国家安全部披露样本走私链条并提示风险，后续安排以官方通知为准，后续处置以官方通报为准。。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744603.shtml",
+      "category": "社会",
+      "tags": [
+        "社会"
+      ],
+      "id": "n47"
+    },
+    {
+      "title": "浙江12月最高气温纪录连续三天改写",
+      "summary": "暖湿气流推高气温，随后寒潮降温，后续安排以官方通知为准，后续处置以官方通报为准。。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744561.shtml",
+      "category": "社会",
+      "tags": [
+        "社会"
+      ],
+      "id": "n48"
+    },
+    {
+      "title": "4773 家饺子店背后，藏着一家供应链公司",
+      "summary": "12月7日，袁记食品在港交所主板挂牌。 成为2026年港股市场第一家成功上市的餐饮企业。",
+      "source": "36氪",
+      "url": "https://36kr.com/p/4101873354900742",
+      "category": "美食",
+      "tags": [
+        "美食"
+      ],
+      "id": "n49"
+    },
+    {
+      "title": "第四届海峡两岸美食嘉年华在沙县启动",
+      "summary": "两岸小吃和厨师在沙县同台，具体价格以门店为准，实际体验还要看门店。值得继续关注。。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744572.shtml",
+      "category": "美食",
+      "tags": [
+        "美食"
+      ],
+      "id": "n50"
+    },
+    {
+      "title": "去永州赴一场与柳宗元的山水相逢",
+      "summary": "永州把柳宗元文化和地方菜串成线路，永州把柳宗元文化和地方菜串成线路，具体价格以门店为准。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-07/10744598.shtml",
+      "category": "美食",
+      "tags": [
+        "美食"
+      ],
+      "id": "n51"
+    },
+    {
+      "title": "柬埔寨大米年出口量首次突破百万吨",
+      "summary": "柬埔寨香米出口创新高，中国是主要市场，柬埔寨香米出口创新高，中国是主要市场，具体价格以门店为准。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744592.shtml",
+      "category": "美食",
+      "tags": [
+        "美食"
+      ],
+      "id": "n52"
+    }
+  ],
+  "github": [
+    {
+      "name": "langchain-ai/langchain",
+      "stars": "13.2 万",
+      "language": "Python",
+      "tags": [
+        "框架",
+        "Agent"
+      ],
+      "desc": "LLM 应用开发框架，链、工具、记忆和检索都有现成积木；搭第一个 agent 时常用。",
+      "url": "https://github.com/langchain-ai/langchain"
+    },
+    {
+      "name": "BerriAI/litellm",
+      "stars": "3.0 万",
+      "language": "Python",
+      "tags": [
+        "网关",
+        "多模型"
+      ],
+      "desc": "把 100 多家模型 API 统一成 OpenAI 格式，带成本追踪和限流；多模型路由时省事。",
+      "url": "https://github.com/BerriAI/litellm"
+    },
+    {
+      "name": "chroma-core/chroma",
+      "stars": "2.4 万",
+      "language": "Python",
+      "tags": [
+        "向量库",
+        "RAG"
+      ],
+      "desc": "轻量向量数据库，几行代码就能做检索；本地原型和小型 RAG 项目够用。",
+      "url": "https://github.com/chroma-core/chroma"
+    },
+    {
+      "name": "qdrant/qdrant",
+      "stars": "2.7 万",
+      "language": "Rust",
+      "tags": [
+        "向量库",
+        "检索"
+      ],
+      "desc": "高性能向量搜索引擎，支持过滤和混合检索；数据量大、要上生产时看它。",
+      "url": "https://github.com/qdrant/qdrant"
+    },
+    {
+      "name": "microsoft/semantic-kernel",
+      "stars": "2.7 万",
+      "language": "C#",
+      "tags": [
+        "Agent",
+        "企业"
+      ],
+      "desc": "微软的 agent 编排 SDK，C#/Python 都能用，插件和规划器齐全；企业集成时稳。",
+      "url": "https://github.com/microsoft/semantic-kernel"
+    },
+    {
+      "name": "openai/openai-agents-python",
+      "stars": "1.2 万",
+      "language": "Python",
+      "tags": [
+        "Agent",
+        "工具"
+      ],
+      "desc": "OpenAI 官方 agent SDK，轻量、少抽象，工具调用和 handoff 都直接；适合快速起原型。",
+      "url": "https://github.com/openai/openai-agents-python"
+    },
+    {
+      "name": "modelcontextprotocol/servers",
+      "stars": "7.5 万",
+      "language": "TypeScript",
+      "tags": [
+        "MCP",
+        "工具"
+      ],
+      "desc": "MCP 官方服务器合集，文件、Git、数据库都有参考实现；接工具前先翻一遍。",
+      "url": "https://github.com/modelcontextprotocol/servers"
+    },
+    {
+      "name": "stanfordnlp/dspy",
+      "stars": "2.9 万",
+      "language": "Python",
+      "tags": [
+        "提示优化",
+        "研究"
+      ],
+      "desc": "用编译思路优化提示和流程，把评估指标写清楚就能自动调；做实验很合适。",
+      "url": "https://github.com/stanfordnlp/dspy"
+    }
+  ],
+  "tips": [
+    {
+      "id": "t01",
+      "title": "先看远端回执，再决定要不要重试",
+      "body": "remote_get_operation 能按 operationId 查创建、发送、中断的回执；结果不确定时先查，别换新 id 重发。",
+      "example": "先查一下这个 operationId 到底成没成，再决定重发",
+      "tags": [
+        "远程",
+        "回执"
+      ],
+      "links": [
+        {
+          "label": "官方 · 远程",
+          "url": "https://github.com/deepseek-ai/DeepSeek-Harness"
+        }
+      ]
+    },
+    {
+      "id": "t02",
+      "title": "装插件前先列清单",
+      "body": "plugin_manager 能列插件和 bundle，也能看版本要求；先 list 再 enable/install，别凭记忆操作。",
+      "example": "先列一下已装插件，确认版本再升级",
+      "tags": [
+        "插件",
+        "管理"
+      ],
+      "links": [
+        {
+          "label": "官方 · 插件",
+          "url": "https://github.com/deepseek-ai/DeepSeek-Harness"
+        }
+      ]
+    },
+    {
+      "id": "t03",
+      "title": "记忆空间先看目录，再决定写哪",
+      "body": "mnemon_memory_bodies 能看空间 id、用途和健康状态；先选窄空间，再 remember，别把东西塞错地方。",
+      "example": "先看记忆空间目录，再选项目空间写入",
+      "tags": [
+        "记忆",
+        "空间"
+      ],
+      "links": [
+        {
+          "label": "官方 · 记忆",
+          "url": "https://github.com/deepseek-ai/DeepSeek-Harness"
+        }
+      ]
+    },
+    {
+      "id": "t04",
+      "title": "两条记忆相关，就建一条边",
+      "body": "mnemon_link 支持 temporal/semantic/causal/entity 关系；把前因后果连起来，之后 recall 才找得到。",
+      "example": "把这条决策和上次排障记录用 causal 连起来",
+      "tags": [
+        "记忆",
+        "关系"
+      ],
+      "links": [
+        {
+          "label": "官方 · 记忆",
+          "url": "https://github.com/deepseek-ai/DeepSeek-Harness"
+        }
+      ]
+    },
+    {
+      "id": "t05",
+      "title": "过时记忆，用 forget 清掉",
+      "body": "确认某条 insight 已过时或错误时，mnemon_forget 按 id 删除；别让旧结论一直污染召回。",
+      "example": "这条旧规则已经作废，按 id forget 掉",
+      "tags": [
+        "记忆",
+        "清理"
+      ],
+      "links": [
+        {
+          "label": "官方 · 记忆",
+          "url": "https://github.com/deepseek-ai/DeepSeek-Harness"
+        }
+      ]
+    },
+    {
+      "id": "t06",
+      "title": "复杂概念，画进认知图",
+      "body": "cg 的 write/route 适合把概念、条件和关系写成节点；问题跨多个主题时，比线性笔记更好查。",
+      "example": "把这套发布流程写成认知图节点",
+      "tags": [
+        "认知图",
+        "知识"
+      ],
+      "links": [
+        {
+          "label": "官方 · 认知图",
+          "url": "https://github.com/deepseek-ai/DeepSeek-Harness"
+        }
+      ]
+    },
+    {
+      "id": "t07",
+      "title": "带时间的关系，用时空图查",
+      "body": "stg 的 relation/timeline 能按时间和主体查状态变化；排查“什么时候变成这样”时很直接。",
+      "example": "查一下这个配置最近三次变更的时间线",
+      "tags": [
+        "时空图",
+        "排查"
+      ],
+      "links": [
+        {
+          "label": "官方 · 时空图",
+          "url": "https://github.com/deepseek-ai/DeepSeek-Harness"
+        }
+      ]
+    },
+    {
+      "id": "t08",
+      "title": "外部文本先洗，再进上下文",
+      "body": "replace_sensitive 按屏蔽表替换敏感词；抓网页、贴第三方内容前先过一遍，少踩内容风控。",
+      "example": "先把抓到的正文清洗，再总结",
+      "tags": [
+        "安全",
+        "文本"
+      ],
+      "links": [
+        {
+          "label": "官方 · 安全",
+          "url": "https://github.com/deepseek-ai/DeepSeek-Harness"
+        }
+      ]
+    },
+    {
+      "id": "t09",
+      "title": "清洗有没有生效，看状态",
+      "body": "sensitive_replace_status 只返回规则数、替换次数和开关，不暴露词表；怀疑没洗时先看计数。",
+      "example": "看一下今天进上下文清洗了几次",
+      "tags": [
+        "安全",
+        "诊断"
+      ],
+      "links": [
+        {
+          "label": "官方 · 安全",
+          "url": "https://github.com/deepseek-ai/DeepSeek-Harness"
+        }
+      ]
+    },
+    {
+      "id": "t10",
+      "title": "压缩划不划算，看缓存账本",
+      "body": "acp_cache 给出命中率、未命中拆分和每次折叠的盈亏；上下文贵的时候，用数据决定压不压。",
+      "example": "看一下这轮压缩的缓存回报",
+      "tags": [
+        "上下文",
+        "缓存"
+      ],
+      "links": [
+        {
+          "label": "官方 · 上下文",
+          "url": "https://github.com/deepseek-ai/DeepSeek-Harness"
+        }
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "name": "brooks-verify",
+      "source": "社区",
+      "desc": "把断言写成可验证的规格，覆盖顺序、失败和边界；逻辑改动前先跑。",
+      "tags": [
+        "验证",
+        "质量"
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/hyhmrright/brooks-lint"
+        }
+      ]
+    },
+    {
+      "name": "code-review-excellence",
+      "source": "社区",
+      "desc": "按严重度整理代码审查意见，覆盖可读性、边界和测试；提交 PR 前过一遍。",
+      "tags": [
+        "审查",
+        "质量"
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/deepseek-ai/deepseek-harness"
+        }
+      ]
+    },
+    {
+      "name": "dsh-doc",
+      "source": "官方",
+      "desc": "查 DSH 的功能、插件、Preset 和 Cordis API；改配置或写插件前先读。",
+      "tags": [
+        "DSH",
+        "文档"
+      ],
+      "links": [
+        {
+          "label": "官方仓库",
+          "url": "https://github.com/deepseek-ai/DeepSeek-Harness"
+        }
+      ]
+    },
+    {
+      "name": "humanizer-zh",
+      "source": "社区",
+      "desc": "删空话、拆长句，保留事实和语气；润色中文稿、周报和演讲稿时用。",
+      "tags": [
+        "写作",
+        "中文"
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/deepseek-ai/deepseek-harness"
+        }
+      ]
+    },
+    {
+      "name": "guizang-voice",
+      "source": "社区",
+      "desc": "从旧文和改稿里学你的句式与用词，写成语气档案；代笔前先读它。",
+      "tags": [
+        "写作",
+        "语气"
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/op7418/dsh-guizang-design"
+        }
+      ]
+    },
+    {
+      "name": "guizang-social-card-skill",
+      "source": "社区",
+      "desc": "把文章或照片排成小红书图文、封面和拼图；做内容分发图时直接用。",
+      "tags": [
+        "设计",
+        "卡片"
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/op7418/dsh-guizang-design"
+        }
+      ]
+    },
+    {
+      "name": "machine",
+      "source": "社区",
+      "desc": "把一句机器描述做成可交互 3D 仿真和短片；做原理演示和科普时用。",
+      "tags": [
+        "3D",
+        "仿真"
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/deepseek-ai/deepseek-harness"
+        }
+      ]
+    },
+    {
+      "name": "office",
+      "source": "官方",
+      "desc": "统一入口处理 Word、Excel、PPT 和 PDF；批量转格式、渲染和校验时用。",
+      "tags": [
+        "Office",
+        "文档"
+      ],
+      "links": [
+        {
+          "label": "官方仓库",
+          "url": "https://github.com/deepseek-ai/DeepSeek-Harness"
+        }
+      ]
+    },
+    {
+      "name": "brooks-audit",
+      "source": "社区",
+      "desc": "梳理模块依赖、分层和循环引用，标出结构腐化；接手陌生代码库时先跑。",
+      "tags": [
+        "架构",
+        "审计"
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/hyhmrright/brooks-lint"
+        }
+      ]
+    },
+    {
+      "name": "brooks-health",
+      "source": "社区",
+      "desc": "一次给出 PR、架构、技术债和测试四个维度的健康分；发布前做体检时用。",
+      "tags": [
+        "质量",
+        "体检"
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/hyhmrright/brooks-lint"
+        }
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": "1965",
+      "title": "第二次梵蒂冈大公会议闭幕",
+      "body": "会议推动天主教礼仪现代化，影响此后数十年的教会改革。",
+      "cat": "宗教 · 改革",
+      "id": "h01",
+      "tags": [
+        "宗教 · 改革"
+      ]
+    },
+    {
+      "year": "1974",
+      "title": "希腊公投废除君主制",
+      "body": "希腊选民多数支持共和制，君主制随后被正式废除。",
+      "cat": "欧洲 · 政治",
+      "id": "h02",
+      "tags": [
+        "欧洲 · 政治"
+      ]
+    },
+    {
+      "year": "1980",
+      "title": "约翰·列侬在纽约遇刺",
+      "body": "披头士成员列侬在达科他公寓外被枪击，次日去世。",
+      "cat": "音乐 · 美国",
+      "id": "h03",
+      "tags": [
+        "音乐 · 美国"
+      ]
+    },
+    {
+      "year": "1987",
+      "title": "美苏签署《中导条约》",
+      "body": "两国同意销毁中程和中短程导弹，冷战军控迈出关键一步。",
+      "cat": "冷战 · 军控",
+      "id": "h04",
+      "tags": [
+        "冷战 · 军控"
+      ]
+    },
+    {
+      "year": "1991",
+      "title": "俄白乌签署别洛韦日协议",
+      "body": "三国宣布苏联不再存在，随后成立独联体，苏联解体进入倒计时。",
+      "cat": "苏联 · 历史",
+      "id": "h05",
+      "tags": [
+        "苏联 · 历史"
+      ]
+    }
+  ],
+  "travel": {
+    "id": "tr17",
+    "title": "去安仁古镇看公馆，下午逛建川博物馆",
+    "subtitle": "成都 → 大邑 → 安仁古镇 → 建川博物馆",
+    "intro": "自驾一个多小时到大邑，上午在老街和公馆群之间慢慢走，下午去建川博物馆看展；一天不赶。",
+    "duration": "1 天",
+    "budget": "安仁古镇免费 · 建川博物馆通票约 100 元 · 午饭人均 40–60 元",
+    "distance": "成都到安仁约 50 公里，自驾 1 小时",
+    "best": "全年，工作日人少",
+    "images": [
+      {
+        "src": "assets/anren.jpg",
+        "alt": "安仁古镇老街",
+        "caption": "安仁古镇刘氏庄园门楼。图 / Tyg728 · CC BY-SA 4.0"
+      },
+      {
+        "src": "assets/jianchuan.jpg",
+        "alt": "建川博物馆",
+        "caption": "建川博物馆聚落里的坦克。图 / bbbdddaaa · CC BY 4.0"
+      }
+    ],
+    "route": [
+      {
+        "time": "08:30",
+        "name": "成都出发 · 成温邛高速",
+        "text": "走成温邛高速到大邑，再往安仁方向；周末早走，避开出城车流。"
+      },
+      {
+        "time": "09:30",
+        "name": "安仁古镇 · 老街",
+        "text": "青石板街和公馆群连成一片，慢慢走 1.5 小时，拍照不用赶。"
+      },
+      {
+        "time": "12:00",
+        "name": "安仁 · 午饭",
+        "text": "吃肥肠血旺、地主排骨或家常菜，镇上的小馆子人均四五十。"
+      },
+      {
+        "time": "13:30",
+        "name": "建川博物馆 · 主展馆",
+        "text": "挑两三个馆细看，抗战、民俗和地震主题都值得留时间。"
+      },
+      {
+        "time": "16:30",
+        "name": "古镇喝茶",
+        "text": "找临街茶馆坐半小时，晒太阳；冬天风大，外套别脱太快。"
+      },
+      {
+        "time": "18:00",
+        "name": "返程",
+        "text": "回成都约 1 小时；不想赶就吃完晚饭再走。"
+      }
+    ],
+    "tips": [
+      "安仁古镇免费，部分公馆单独收费；建川博物馆通票以现场为准。",
+      "博物馆展馆多，先挑重点，别一次走完；周一部分场馆闭馆。",
+      "古镇周末人多，上午先逛老街，下午再进博物馆。",
+      "自驾走成温邛高速，回程避开晚高峰；也可坐大巴到大邑再换公交。"
+    ],
+    "credit": "综合 Trip.com / 安仁古镇与建川博物馆公开信息",
+    "tags": [
+      "成都",
+      "古镇"
+    ]
+  },
+  "city": {
+    "name": "成都",
+    "province": "四川省",
+    "lat": 30.67,
+    "lon": 104.07,
+    "note": "IP 定位，可能有偏差",
+    "source": "网络 IP 定位"
+  }
+}

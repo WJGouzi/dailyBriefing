@@ -1,0 +1,1007 @@
+{
+  "date": "2026-11-30",
+  "weekday": "星期一",
+  "issue": 16,
+  "updatedAt": "2026-11-30T22:30:00+08:00",
+  "nextUpdates": [
+    "08:30",
+    "22:30"
+  ],
+  "city": {
+    "name": "成都",
+    "province": "四川省",
+    "lat": 30.67,
+    "lon": 104.07,
+    "source": "网络 IP 定位",
+    "note": "中国电信 171.217.181.28，IP 定位可能有偏差"
+  },
+  "weather": {
+    "current": 11.9,
+    "high": 16.9,
+    "low": 7.8,
+    "condition": "晴",
+    "code": 0,
+    "humidity": 84,
+    "feelsLike": 11.0,
+    "wind": 4.2,
+    "rainChance": 0,
+    "uv": 4.5,
+    "sunrise": "07:42",
+    "sunset": "18:02",
+    "aqi": 213,
+    "aqiLabel": "偏高",
+    "pm25": 158.8,
+    "pm10": 160.2,
+    "source": "Open-Meteo",
+    "observedAt": "22:30",
+    "advice": "夜里 11℃ 上下，风比白天大；明早 8℃ 左右，外套和围巾带上。AQI 偏高，关窗，敏感人群少在路边久留。"
+  },
+  "news": [
+    {
+      "id": "n01",
+      "category": "财经",
+      "title": "通胀压力消退，市场却开始担心美联储“为了信誉”硬加息",
+      "summary": "降息预期和“信誉加息”两种声音同时存在，债市先动，股市等本周数据给方向。",
+      "source": "华尔街见闻",
+      "tags": [
+        "美联储",
+        "宏观"
+      ],
+      "url": "https://wallstreetcn.com/articles/3786925"
+    },
+    {
+      "id": "n02",
+      "category": "财经",
+      "title": "美银“撕报告”后总结：基本面还重要吗？叙事为先",
+      "summary": "美银认为当前定价更多由叙事和仓位驱动，基本面让位于资金流；对普通投资者，别把故事当估值。",
+      "source": "华尔街见闻",
+      "tags": [
+        "美股",
+        "策略"
+      ],
+      "url": "https://wallstreetcn.com/articles/3786928"
+    },
+    {
+      "id": "n03",
+      "category": "财经",
+      "title": "中信证券：历史最快调整之后，怎么应对",
+      "summary": "中信把本轮调整和历史上几次急跌对比，认为先看政策底和成交量，别在第一天抢反弹。",
+      "source": "华尔街见闻",
+      "tags": [
+        "A股",
+        "券商"
+      ],
+      "url": "https://wallstreetcn.com/articles/3786938"
+    },
+    {
+      "id": "n04",
+      "category": "财经",
+      "title": "“10 元快剪”走红，小生意为什么越做越大",
+      "summary": "不洗头、不办卡、十分钟一个，快剪把理发拆成标准化服务；房租和人工压到最低，靠客流赚钱。",
+      "source": "中国新闻网",
+      "tags": [
+        "消费",
+        "小店"
+      ],
+      "url": "https://www.chinanews.com.cn/sh/2026/11-30/10739810.shtml"
+    },
+    {
+      "id": "n05",
+      "category": "科技",
+      "title": "神舟二十三号返回舱着陆，首次中外航天员联合飞行完成",
+      "summary": "三名航天员安全出舱，任务验证了长期驻留和联合飞行流程；后续空间站任务会继续用这套流程。",
+      "source": "中国新闻网",
+      "tags": [
+        "航天",
+        "神舟"
+      ],
+      "url": "https://www.chinanews.com.cn/gn/2026/11-30/10739808.shtml"
+    },
+    {
+      "id": "n06",
+      "category": "科技",
+      "title": "更新：神舟二十三号三名航天员全部顺利出舱",
+      "summary": "张志远、黎家盈、齐尚·阿里状态良好；从着陆到出舱的流程比上一次更顺，医疗保障和重力适应是重点。",
+      "source": "中国新闻网",
+      "tags": [
+        "航天",
+        "更新"
+      ],
+      "url": "https://www.chinanews.com.cn/gn/2026/11-30/10739801.shtml"
+    },
+    {
+      "id": "n07",
+      "category": "科技",
+      "title": "“天宫”的神秘礼物揭晓",
+      "summary": "返回舱带回的包裹里有一批太空实验样品和纪念物；对科研团队来说，样品比礼物更重要。",
+      "source": "中国新闻网",
+      "tags": [
+        "航天",
+        "实验"
+      ],
+      "url": "https://www.chinanews.com.cn/gn/2026/11-30/10739798.shtml"
+    },
+    {
+      "id": "n08",
+      "category": "科技",
+      "title": "高交会观察：AI 技术成果迭代升级，加速场景落地",
+      "summary": "从模型到硬件，展商更愿意讲“已经落地”的案例；能不能算清投入产出，成了客户第一句要问的。",
+      "source": "中国新闻网",
+      "tags": [
+        "高交会",
+        "AI"
+      ],
+      "url": "https://www.chinanews.com.cn/cj/2026/11-28/10739440.shtml"
+    },
+    {
+      "id": "n09",
+      "category": "科技",
+      "title": "2026 中关村量子大会发布多项成果与应用场景",
+      "summary": "量子计算、测量和通信都有新展品；从实验室到场景验证仍是难点，但设备和软件工具链在变完整。",
+      "source": "中国新闻网",
+      "tags": [
+        "量子",
+        "中关村"
+      ],
+      "url": "https://www.chinanews.com.cn/cj/2026/11-28/10739354.shtml"
+    },
+    {
+      "id": "n10",
+      "category": "汽车",
+      "title": "“马斯克帝国”成型：特斯拉与 SpaceX 接近年底前合并",
+      "summary": "两家公司股权和业务整合的细节在流出；如果成行，马斯克的资源会进一步向太空和 AI 集中。",
+      "source": "华尔街见闻",
+      "tags": [
+        "特斯拉",
+        "SpaceX"
+      ],
+      "url": "https://wallstreetcn.com/articles/3786945"
+    },
+    {
+      "id": "n11",
+      "category": "汽车",
+      "title": "下周重磅日程：特斯拉股东大会、英伟达 GTC、美国非农",
+      "summary": "特斯拉股东会要表决薪酬和迁册，英伟达 GTC 给 AI 路线图，非农决定降息节奏；三条线都会影响汽车和 AI 板块。",
+      "source": "华尔街见闻",
+      "tags": [
+        "特斯拉",
+        "日程"
+      ],
+      "url": "https://wallstreetcn.com/articles/3786937"
+    },
+    {
+      "id": "n12",
+      "category": "体育",
+      "title": "《中国户外运动产业发展报告》发布，超 5 亿人爱上户外",
+      "summary": "徒步、骑行、露营是增长最快的三类；报告也提醒，救援、保险和营地规范还没跟上。",
+      "source": "中国新闻网",
+      "tags": [
+        "户外",
+        "产业"
+      ],
+      "url": "https://www.chinanews.com.cn/ty/2026/11-30/10739814.shtml"
+    },
+    {
+      "id": "n13",
+      "category": "体育",
+      "title": "短道速滑世巡赛上海站收官，荷兰队 5 金成最大赢家",
+      "summary": "中国队主场拿到多枚奖牌，荷兰在长距离和接力上优势明显；年轻选手得到实战检验。",
+      "source": "中国新闻网",
+      "tags": [
+        "短道",
+        "上海"
+      ],
+      "url": "https://www.chinanews.com.cn/ty/2026/11-29/10739765.shtml"
+    },
+    {
+      "id": "n14",
+      "category": "体育",
+      "title": "粤港澳大湾区匹克球公开赛广州站开赛",
+      "summary": "匹克球继续下沉，广州站吸引大湾区多支俱乐部；低门槛、场地小，是它扩张快的原因。",
+      "source": "中国新闻网",
+      "tags": [
+        "匹克球",
+        "大湾区"
+      ],
+      "url": "https://www.chinanews.com.cn/ty/2026/11-29/10739746.shtml"
+    },
+    {
+      "id": "n15",
+      "category": "体育",
+      "title": "中国·余姚四明山越野赛收官，千名跑者穿行山林",
+      "summary": "赛道把古道、茶园和村落串起来，爬升不小；赛事也给当地民宿和农家乐带来周末客流。",
+      "source": "中国新闻网",
+      "tags": [
+        "越野",
+        "余姚"
+      ],
+      "url": "https://www.chinanews.com.cn/ty/2026/11-29/10739720.shtml"
+    },
+    {
+      "id": "n16",
+      "category": "体育",
+      "title": "广西大新县半马开跑，边关赛道串联山水",
+      "summary": "半马路线沿明仕田园和边境公路展开，跑者一边比赛一边看喀斯特山水，赛事主打“体育+旅游”。",
+      "source": "中国新闻网",
+      "tags": [
+        "半马",
+        "广西"
+      ],
+      "url": "https://www.chinanews.com.cn/ty/2026/11-29/10739702.shtml"
+    },
+    {
+      "id": "n17",
+      "category": "体育",
+      "title": "国际乒联混团世界杯成都开赛，中国队一日双赛晋级",
+      "summary": "主场作战的中国队轮换阵容，混团赛制让双打和单打权重更平均；年轻组合得到上场机会。",
+      "source": "中国新闻网",
+      "tags": [
+        "乒乓",
+        "成都"
+      ],
+      "url": "https://www.chinanews.com.cn/ty/2026/11-29/10739773.shtml"
+    },
+    {
+      "id": "n18",
+      "category": "体育",
+      "title": "全国大众冰雪季启动，湖南百万人上冰",
+      "summary": "南方省份把商场冰场、校园冰场和雪场串起来；冰雪消费从“去北方”变成“家门口体验”。",
+      "source": "中国新闻网",
+      "tags": [
+        "冰雪",
+        "大众"
+      ],
+      "url": "https://www.chinanews.com.cn/ty/2026/11-29/10739604.shtml"
+    },
+    {
+      "id": "n19",
+      "category": "文化",
+      "title": "《思想的闪电：马克思的预言》新书研讨会在京举行",
+      "summary": "学者围绕马克思对技术、劳动和全球化的判断展开讨论；书里把经典文本和当代问题放在一起读。",
+      "source": "中国新闻网",
+      "tags": [
+        "新书",
+        "思想"
+      ],
+      "url": "https://www.chinanews.com.cn/cul/2026/11-29/10739736.shtml"
+    },
+    {
+      "id": "n20",
+      "category": "文化",
+      "title": "军旅舞剧《我是一个兵》南昌首演",
+      "summary": "舞剧用训练、救灾和边防三段故事串起普通士兵的日常；舞台调度和群舞是最大看点。",
+      "source": "中国新闻网",
+      "tags": [
+        "舞剧",
+        "军旅"
+      ],
+      "url": "https://www.chinanews.com.cn/cul/2026/11-29/10739517.shtml"
+    },
+    {
+      "id": "n21",
+      "category": "知识",
+      "title": "多地中小学探索推迟到校、取消早读，让孩子多睡一会儿",
+      "summary": "部分学校把到校时间往后调 20–30 分钟，家长接送和课时安排要跟着改；效果还要看睡眠监测。",
+      "source": "中国新闻网",
+      "tags": [
+        "教育",
+        "睡眠"
+      ],
+      "url": "https://www.chinanews.com.cn/sh/2026/11-30/10739795.shtml"
+    },
+    {
+      "id": "n22",
+      "category": "知识",
+      "title": "更新：个税专项附加扣除今天开始确认，几个易错点要注意",
+      "summary": "子女教育、赡养老人、住房贷款等扣除项要按实际情况更新；信息填错，汇算时还得返工。",
+      "source": "中国新闻网",
+      "tags": [
+        "个税",
+        "办事"
+      ],
+      "url": "https://www.chinanews.com.cn/sh/2026/11-30/10739793.shtml"
+    },
+    {
+      "id": "n23",
+      "category": "社会",
+      "title": "恶意差评成了“黑手”：商家被勒索，平台也在改规则",
+      "summary": "有人专门刷差评再谈“删评费”，小商家最容易被盯上；平台开始用异常评价识别和申诉通道。",
+      "source": "中国新闻网",
+      "tags": [
+        "消费",
+        "平台"
+      ],
+      "url": "https://www.chinanews.com.cn/sh/2026/11-30/10739817.shtml"
+    },
+    {
+      "id": "n24",
+      "category": "社会",
+      "title": "斯诺夫妇的故事为什么还在被提起",
+      "summary": "纪念活动重提斯诺夫妇在中美民间交流中的角色；历史档案和后人讲述让这段记忆更具体。",
+      "source": "中国新闻网",
+      "tags": [
+        "中美",
+        "民间"
+      ],
+      "url": "https://www.chinanews.com.cn/dxw/2026/11-29/10739713.shtml"
+    },
+    {
+      "id": "n25",
+      "category": "美食",
+      "title": "咖啡香里藏善意：重庆社区招募“微光合伙人”",
+      "summary": "社区把咖啡馆变成公益据点，居民一杯咖啡的钱部分进入帮扶基金；小店也获得稳定客流。",
+      "source": "中国新闻网",
+      "tags": [
+        "咖啡",
+        "社区"
+      ],
+      "url": "https://www.chinanews.com.cn/sh/2026/11-28/10739386.shtml"
+    },
+    {
+      "id": "n26",
+      "category": "美食",
+      "title": "冬季 5 种应季花果，吃法对了更养人",
+      "summary": "柚子、山楂、甘蔗、金桔、罗汉果各有适合的吃法；胃酸多、血糖高的人要控制量。",
+      "source": "中国新闻网",
+      "tags": [
+        "应季",
+        "饮食"
+      ],
+      "url": "https://www.chinanews.com.cn/life/2026/11-28/10739212.shtml"
+    }
+  ],
+  "github": [
+    {
+      "id": "g01",
+      "name": "openai/swarm",
+      "url": "https://github.com/openai/swarm",
+      "stars": "12.8k",
+      "language": "Python",
+      "desc": "OpenAI 的轻量多 Agent 教学框架，handoff 和例程写得很直白，适合先理解再改。",
+      "tags": [
+        "Agent",
+        "教学"
+      ]
+    },
+    {
+      "id": "g02",
+      "name": "huggingface/smolagents",
+      "url": "https://github.com/huggingface/smolagents",
+      "stars": "14.2k",
+      "language": "Python",
+      "desc": "Hugging Face 的小型 Agent 库，代码生成、检索和工具调用都能拼，依赖少。",
+      "tags": [
+        "Agent",
+        "轻量"
+      ]
+    },
+    {
+      "id": "g03",
+      "name": "letta-ai/letta",
+      "url": "https://github.com/letta-ai/letta",
+      "stars": "19.6k",
+      "language": "Python",
+      "desc": "带长期记忆的 Agent 服务，把记忆块、工具和会话状态分开管，适合做个人助理。",
+      "tags": [
+        "记忆",
+        "Agent"
+      ]
+    },
+    {
+      "id": "g04",
+      "name": "weaviate/weaviate",
+      "url": "https://github.com/weaviate/weaviate",
+      "stars": "14.9k",
+      "language": "Go",
+      "desc": "开源向量数据库，支持混合检索和模块化向量化，适合自建知识库。",
+      "tags": [
+        "向量库",
+        "RAG"
+      ]
+    },
+    {
+      "id": "g05",
+      "name": "pgvector/pgvector",
+      "url": "https://github.com/pgvector/pgvector",
+      "stars": "17.3k",
+      "language": "C",
+      "desc": "把向量检索装进 Postgres，事务和 SQL 都还在，适合不想再引入一套数据库的团队。",
+      "tags": [
+        "Postgres",
+        "向量"
+      ]
+    },
+    {
+      "id": "g06",
+      "name": "dair-ai/Prompt-Engineering-Guide",
+      "url": "https://github.com/dair-ai/Prompt-Engineering-Guide",
+      "stars": "63.1k",
+      "language": "MDX",
+      "desc": "提示工程指南，从基础技巧到 RAG、Agent 和评估都有章节，适合当索引。",
+      "tags": [
+        "提示词",
+        "教程"
+      ]
+    },
+    {
+      "id": "g07",
+      "name": "microsoft/generative-ai-for-beginners",
+      "url": "https://github.com/microsoft/generative-ai-for-beginners",
+      "stars": "78.4k",
+      "language": "Jupyter Notebook",
+      "desc": "微软的生成式 AI 入门课，21 节课从模型到应用，配代码和中文翻译。",
+      "tags": [
+        "课程",
+        "入门"
+      ]
+    },
+    {
+      "id": "g08",
+      "name": "anthropics/anthropic-cookbook",
+      "url": "https://github.com/anthropics/anthropic-cookbook",
+      "stars": "18.2k",
+      "language": "Jupyter Notebook",
+      "desc": "Anthropic 的示例菜谱，工具调用、RAG、视觉和评估都有可跑 notebook。",
+      "tags": [
+        "Claude",
+        "示例"
+      ]
+    }
+  ],
+  "tips": [
+    {
+      "id": "t01",
+      "title": "先搜再抓，用 web_search",
+      "body": "别一上来就盲抓网页；先搜一轮，确认哪几个来源值得读，再决定抓哪篇。",
+      "example": "先搜“成都 11 月 30 日 天气”，再抓 Open-Meteo",
+      "tags": [
+        "检索",
+        "来源"
+      ],
+      "links": [
+        {
+          "label": "官方 · 搜索",
+          "url": "https://deepseek-harness.github.io/deepseek-harness/en/guide/"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/deepseek-ai/deepseek-harness"
+        }
+      ]
+    },
+    {
+      "id": "t02",
+      "title": "抓正文用 web_fetch",
+      "body": "搜索给的是入口，正文还要抓；抓完先看标题和日期，别把旧闻当今天。",
+      "example": "抓这篇文章，确认发布时间是 11 月 30 日",
+      "tags": [
+        "抓取",
+        "正文"
+      ],
+      "links": [
+        {
+          "label": "官方 · 抓取",
+          "url": "https://deepseek-harness.github.io/deepseek-harness/en/guide/"
+        },
+        {
+          "label": "HN · 抓取讨论",
+          "url": "https://news.ycombinator.com/"
+        }
+      ]
+    },
+    {
+      "id": "t03",
+      "title": "缺信息就问，用 ask_user_question",
+      "body": "别猜用户的城市和偏好；把选项摆出来，让对方点一下，比返工便宜。",
+      "example": "问用户：定位用成都，还是手动输入城市？",
+      "tags": [
+        "沟通",
+        "确认"
+      ],
+      "links": [
+        {
+          "label": "官方 · 提问",
+          "url": "https://deepseek-harness.github.io/deepseek-harness/en/guide/"
+        },
+        {
+          "label": "知乎 · 交互",
+          "url": "https://www.zhihu.com/search?type=content&q=AI%20%E4%BA%A4%E4%BA%92"
+        }
+      ]
+    },
+    {
+      "id": "t04",
+      "title": "先看谁在干活，用 list_agents",
+      "body": "多代理任务里，先列一遍树，确认谁在跑、谁空闲，再决定把活派给谁。",
+      "example": "列一下子代理，看看哪个还在跑",
+      "tags": [
+        "多代理",
+        "协作"
+      ],
+      "links": [
+        {
+          "label": "官方 · 代理",
+          "url": "https://deepseek-harness.github.io/deepseek-harness/en/guide/"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/deepseek-ai/deepseek-harness"
+        }
+      ]
+    },
+    {
+      "id": "t05",
+      "title": "给代理发消息，用 send_message",
+      "body": "子代理跑到一半要改方向，直接发消息；别等它交完再推翻。",
+      "example": "告诉子代理：先别抓体育，先补财经",
+      "tags": [
+        "多代理",
+        "消息"
+      ],
+      "links": [
+        {
+          "label": "官方 · 代理",
+          "url": "https://deepseek-harness.github.io/deepseek-harness/en/guide/"
+        },
+        {
+          "label": "YouTube · 多代理",
+          "url": "https://www.youtube.com/results?search_query=DeepSeek+Harness+subagent"
+        }
+      ]
+    },
+    {
+      "id": "t06",
+      "title": "等结果用 wait_agent",
+      "body": "需要子代理结果才能继续时，wait 一下；不要用 sleep 轮询，浪费上下文。",
+      "example": "等子代理返回，再合并结果",
+      "tags": [
+        "多代理",
+        "等待"
+      ],
+      "links": [
+        {
+          "label": "官方 · 代理",
+          "url": "https://deepseek-harness.github.io/deepseek-harness/en/guide/"
+        },
+        {
+          "label": "HN · 多代理",
+          "url": "https://news.ycombinator.com/"
+        }
+      ]
+    },
+    {
+      "id": "t07",
+      "title": "后台任务先列出来，用 job_list",
+      "body": "长任务别占着主对话；起后台 job，隔一会儿 list 一下，知道谁还在跑。",
+      "example": "把这个构建放到后台，列一下 job",
+      "tags": [
+        "后台",
+        "任务"
+      ],
+      "links": [
+        {
+          "label": "官方 · 后台",
+          "url": "https://deepseek-harness.github.io/deepseek-harness/en/guide/"
+        },
+        {
+          "label": "知乎 · 后台任务",
+          "url": "https://www.zhihu.com/search?type=content&q=AI%20%E5%90%8E%E5%8F%B0%E4%BB%BB%E5%8A%A1"
+        }
+      ]
+    },
+    {
+      "id": "t08",
+      "title": "读后台输出，用 job_output",
+      "body": "job 跑完再读输出；只读新增部分，别把整段日志倒回上下文。",
+      "example": "读一下后台 job 的最后 50 行",
+      "tags": [
+        "后台",
+        "日志"
+      ],
+      "links": [
+        {
+          "label": "官方 · 后台",
+          "url": "https://deepseek-harness.github.io/deepseek-harness/en/guide/"
+        },
+        {
+          "label": "YouTube · 后台",
+          "url": "https://www.youtube.com/results?search_query=DeepSeek+Harness+job"
+        }
+      ]
+    },
+    {
+      "id": "t09",
+      "title": "跑偏了就停，用 job_kill",
+      "body": "后台任务方向错了就 kill，别让它继续烧 token；先停，再决定要不要重跑。",
+      "example": "停掉那个抓体育的后台任务",
+      "tags": [
+        "后台",
+        "止损"
+      ],
+      "links": [
+        {
+          "label": "官方 · 后台",
+          "url": "https://deepseek-harness.github.io/deepseek-harness/en/guide/"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/deepseek-ai/deepseek-harness"
+        }
+      ]
+    },
+    {
+      "id": "t10",
+      "title": "多步编排用 workflow",
+      "body": "需要批量 fan-out 时，用 workflow 写脚本；每一步的输入输出都留在结构化结果里。",
+      "example": "把这 20 个来源写成 workflow，跑完汇总",
+      "tags": [
+        "编排",
+        "批量"
+      ],
+      "links": [
+        {
+          "label": "官方 · 工作流",
+          "url": "https://deepseek-harness.github.io/deepseek-harness/en/guide/"
+        },
+        {
+          "label": "知乎 · 工作流",
+          "url": "https://www.zhihu.com/search?type=content&q=AI%20%E5%B7%A5%E4%BD%9C%E6%B5%81"
+        }
+      ]
+    }
+  ],
+  "dshMore": [
+    {
+      "label": "掘金",
+      "title": "2 万字保姆级教程",
+      "url": "https://juejin.cn/post/7673390412729614390"
+    },
+    {
+      "label": "GitHub",
+      "title": "awesome-dsh-plugin 插件清单",
+      "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin"
+    },
+    {
+      "label": "GitHub Discussions",
+      "title": "MCP 那条长讨论",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/2732"
+    },
+    {
+      "label": "YouTube",
+      "title": "Super Agent 上手视频",
+      "url": "https://www.youtube.com/watch?v=OrcsMi2-IcM"
+    },
+    {
+      "label": "Hacker News",
+      "title": "开发者预览讨论",
+      "url": "https://news.ycombinator.com/item?id=49285244"
+    },
+    {
+      "label": "知乎",
+      "title": "Harness 发布讨论",
+      "url": "https://www.zhihu.com/question/2071331484284220938"
+    }
+  ],
+  "history": [
+    {
+      "id": "h01",
+      "year": "1956",
+      "title": "弗洛伊德·帕特森成为最年轻重量级拳王",
+      "body": "21 岁的帕特森击倒阿奇·摩尔，拿下世界重量级冠军；这个纪录后来保持了三十多年。",
+      "tags": [
+        "拳击",
+        "体育"
+      ]
+    },
+    {
+      "id": "h02",
+      "year": "1962",
+      "title": "吴丹正式当选联合国秘书长",
+      "body": "缅甸外交官吴丹从代理转为正式秘书长，任内经历了古巴导弹危机和联合国维和行动扩张。",
+      "tags": [
+        "联合国",
+        "外交"
+      ]
+    },
+    {
+      "id": "h03",
+      "year": "2006",
+      "title": "南非《民事结合法》生效",
+      "body": "南非成为非洲首个在全国范围承认同性婚姻的国家；法案同时保留宗教团体拒绝主持的权利。",
+      "tags": [
+        "社会",
+        "法律"
+      ]
+    },
+    {
+      "id": "h04",
+      "year": "2018",
+      "title": "美国前总统乔治·H·W·布什去世",
+      "body": "他曾任中央情报局局长、副总统和总统，任内经历海湾战争和冷战结束。",
+      "tags": [
+        "美国",
+        "政治"
+      ]
+    },
+    {
+      "id": "h05",
+      "year": "2021",
+      "title": "巴巴多斯改为共和国",
+      "body": "巴巴多斯取消英国君主为国家元首，成为共和国；桑德拉·梅森就任首任总统。",
+      "tags": [
+        "加勒比",
+        "共和"
+      ]
+    }
+  ],
+  "travel": {
+    "id": "tr08",
+    "title": "去崇州鸡冠山看彩林，下午逛街子古镇",
+    "subtitle": "成都 → 崇州 → 鸡冠山 → 街子古镇",
+    "intro": "自驾一个半小时到鸡冠山，山路不陡，彩林和水杉正好；下午下山去街子古镇，吃碗汤麻饼再回成都。",
+    "duration": "1 天",
+    "budget": "鸡冠山门票约 20 元 · 街子古镇免费 · 停车 10 元",
+    "distance": "成都到崇州约 60 公里，自驾 1.5 小时",
+    "best": "11 月下旬–12 月上旬",
+    "route": [
+      {
+        "time": "08:30",
+        "name": "成都出发 · 成温邛高速",
+        "text": "走成温邛高速到崇州，再往鸡冠山方向；周末早走，山路会车慢一点。"
+      },
+      {
+        "time": "10:00",
+        "name": "鸡冠山 · 彩林步道",
+        "text": "沿步道上山，水杉和银杏夹在路边；不用登顶，走到第一个观景台就够看。"
+      },
+      {
+        "time": "12:30",
+        "name": "崇州城区 · 午饭",
+        "text": "查渣面、汤麻饼、天主堂鸡片都可以；老城区小馆子多，人均三四十。"
+      },
+      {
+        "time": "14:00",
+        "name": "街子古镇 · 老街",
+        "text": "古镇免费，青石板路和木结构老宅连成片；下午光线斜，拍檐口和灯笼正好。"
+      },
+      {
+        "time": "16:30",
+        "name": "河边喝茶",
+        "text": "找家临河茶馆坐半小时；山里比城里低两三度，外套别脱太快。"
+      },
+      {
+        "time": "18:00",
+        "name": "返程",
+        "text": "回成都约 1.5 小时；不想赶夜路就吃完晚饭再走。"
+      }
+    ],
+    "tips": [
+      "鸡冠山门票和开放时间以景区当天公告为准；山路有落石，雨天慢开。",
+      "街子古镇免费，部分小景点单独收票；现场看公告。",
+      "周末古镇人多，上午先去鸡冠山，下午再逛古镇，避开人流。",
+      "山里信号一般，提前存离线地图；带件防风外套。"
+    ],
+    "images": [
+      {
+        "src": "assets/chengdu-ginkgo.jpg",
+        "alt": "成都银杏",
+        "caption": "成都，银杏黄透的时候。资料图。图 / 刁子豪 · CC BY-SA 3.0"
+      },
+      {
+        "src": "assets/uestc-ginkgo.jpg",
+        "alt": "成都周边银杏",
+        "caption": "成都周边银杏，资料图。图 / MspreilsCN · CC0"
+      }
+    ],
+    "source": "综合 Trip.com / 携程的崇州攻略与公开交通信息；图片来自 Wikimedia Commons（资料图）",
+    "tags": [
+      "崇州",
+      "一日往返",
+      "古镇"
+    ]
+  },
+  "oil": {
+    "id": "oil01",
+    "title": "92 号还是 8.11 元，12 月 10 日窗口再看",
+    "verdict": "已下调 · 按新价加",
+    "effective": "2026-11-26 24:00",
+    "before": {
+      "92": 8.46,
+      "95": 9.04,
+      "0": 8.09
+    },
+    "after": {
+      "92": 8.11,
+      "95": 8.67,
+      "0": 7.73
+    },
+    "delta": {
+      "92": -0.35,
+      "95": -0.37,
+      "0": -0.36
+    },
+    "reason": "上一轮国际原油均价低于上轮，变化率约 -8.37%，汽油每吨下调 440 元、柴油 425 元；年内第七次下调，也是连续第二次跌。",
+    "next": "截至 11 月 29 日 22:30 未收到新的调价通知，现行价仍按 11 月 26 日 24 时执行。下一轮窗口按 10 个工作日推算在 12 月 10 日 24 时。",
+    "note": "预测只作加油参考，最终以发改委调价通知为准。",
+    "source": "国家发改委 / 四川发改委 / 中国新闻网",
+    "tags": [
+      "油价",
+      "成都",
+      "民生"
+    ],
+    "forecast": {
+      "direction": "上调",
+      "range": "0.08–0.12",
+      "window": "12 月 10 日 24 时",
+      "prices": {
+        "92": 8.2,
+        "95": 8.76,
+        "0": 7.82
+      },
+      "text": "截至 22:30，预测下一轮（12 月 10 日 24 时）上调 0.08–0.12 元/升。布油回到 96 美元、三连涨，原油变化率由负转正；离窗口还有 10 个工作日，幅度会变，先按小幅上调准备。",
+      "note": "预测只作加油参考，最终以发改委调价为准。"
+    }
+  },
+  "skills": [
+    {
+      "id": "sk01",
+      "name": "superpowers/receiving-code-review",
+      "body": "收到 review 意见先分类：必须改、可以讨论、纯风格；别一条条照改，先对齐目标。",
+      "tags": [
+        "代码审查",
+        "协作"
+      ],
+      "source": "社区",
+      "links": [
+        {
+          "label": "来源",
+          "url": "https://github.com/obra/superpowers"
+        }
+      ]
+    },
+    {
+      "id": "sk02",
+      "name": "superpowers/using-git-worktrees",
+      "body": "给实验性改动开 worktree，主分支不被弄乱；失败了直接删，成功再合并。",
+      "tags": [
+        "Git",
+        "隔离"
+      ],
+      "source": "社区",
+      "links": [
+        {
+          "label": "来源",
+          "url": "https://github.com/obra/superpowers"
+        }
+      ]
+    },
+    {
+      "id": "sk03",
+      "name": "superpowers/dispatching-parallel-agents",
+      "body": "把互不依赖的子任务拆给多个代理，主线只做汇总和验收。",
+      "tags": [
+        "多代理",
+        "并行"
+      ],
+      "source": "社区",
+      "links": [
+        {
+          "label": "来源",
+          "url": "https://github.com/obra/superpowers"
+        }
+      ]
+    },
+    {
+      "id": "sk04",
+      "name": "superpowers/root-cause-tracing",
+      "body": "从报错往上追，找到第一个错误点，而不是在最后一行打补丁。",
+      "tags": [
+        "调试",
+        "根因"
+      ],
+      "source": "社区",
+      "links": [
+        {
+          "label": "来源",
+          "url": "https://github.com/obra/superpowers"
+        }
+      ]
+    },
+    {
+      "id": "sk05",
+      "name": "superpowers/condition-based-waiting",
+      "body": "等条件满足再继续，不要固定 sleep；测试和部署都更稳。",
+      "tags": [
+        "测试",
+        "等待"
+      ],
+      "source": "社区",
+      "links": [
+        {
+          "label": "来源",
+          "url": "https://github.com/obra/superpowers"
+        }
+      ]
+    },
+    {
+      "id": "sk06",
+      "name": "anthropics/skills/frontend-design",
+      "body": "给 Agent 一套前端视觉约束：字体、间距、颜色和响应式，生成页面不容易土。",
+      "tags": [
+        "前端",
+        "设计"
+      ],
+      "source": "官方",
+      "links": [
+        {
+          "label": "来源",
+          "url": "https://github.com/anthropics/skills"
+        }
+      ]
+    },
+    {
+      "id": "sk07",
+      "name": "vercel-labs/agent-skills/vue",
+      "body": "Vue 项目的结构、路由和组件写法约束，适合让 Agent 接手现成前端。",
+      "tags": [
+        "前端",
+        "Vue"
+      ],
+      "source": "社区",
+      "links": [
+        {
+          "label": "来源",
+          "url": "https://github.com/vercel-labs/agent-skills"
+        }
+      ]
+    },
+    {
+      "id": "sk08",
+      "name": "microsoft/skills/python",
+      "body": "Python 项目的依赖、测试和打包规范，减少“能跑但装不上”的问题。",
+      "tags": [
+        "Python",
+        "工程"
+      ],
+      "source": "官方",
+      "links": [
+        {
+          "label": "来源",
+          "url": "https://github.com/microsoft/skills"
+        }
+      ]
+    },
+    {
+      "id": "sk09",
+      "name": "cloudflare/skills/agents",
+      "body": "在 Cloudflare Workers 上跑有状态 Agent，会话和工具调用都放边缘。",
+      "tags": [
+        "边缘",
+        "Agent"
+      ],
+      "source": "官方",
+      "links": [
+        {
+          "label": "来源",
+          "url": "https://github.com/cloudflare/skills"
+        }
+      ]
+    },
+    {
+      "id": "sk10",
+      "name": "openai/skills/voice",
+      "body": "语音输入、转写和播报的整套流程，适合做语音助手和会议记录。",
+      "tags": [
+        "语音",
+        "助手"
+      ],
+      "source": "官方",
+      "links": [
+        {
+          "label": "来源",
+          "url": "https://github.com/openai/skills"
+        }
+      ]
+    }
+  ]
+}

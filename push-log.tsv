@@ -1,0 +1,7 @@
+date	lastInbound	result	error
+2026-12-04	2026-12-03 08:40:53	ok	-14 session timeout at 08:49, 10:00 用户入站后恢复，10:04 补投成功
+2026-12-05	2026-12-04 10:03:36	fail	HTTP Error 401: Unauthorized
+2026-12-05	2026-12-04 10:03:36	fail	ret=-2 prepare failed
+2026-12-06	2026-12-04 10:03:36	fail	HTTP Error 401: Unauthorized
+2026-12-07	2026-12-04 10:03:03	fail	ret=-14 session timeout
+2026-12-08	2026-12-04 10:03:03	fail	ret=-14 session timeout

@@ -1,0 +1,1319 @@
+{
+  "date": "2026-12-04",
+  "weekday": "星期五",
+  "issue": 23,
+  "updatedAt": "2026-12-04T08:30:00+08:00",
+  "nextUpdates": [
+    "08:30"
+  ],
+  "city": {
+    "name": "成都",
+    "province": "四川省",
+    "lat": 30.67,
+    "lon": 104.07,
+    "source": "网络 IP 定位",
+    "note": "中国电信 171.217.181.28，IP 定位可能有偏差"
+  },
+  "weather": {
+    "current": 12.9,
+    "high": 16.9,
+    "low": 11.7,
+    "condition": "阴",
+    "code": 3,
+    "humidity": 90,
+    "feelsLike": 12.8,
+    "wind": 2.9,
+    "rainChance": 4,
+    "uv": 3.5,
+    "sunrise": "07:45",
+    "sunset": "18:01",
+    "aqi": 218,
+    "aqiLabel": "重度污染",
+    "pm25": 170.4,
+    "pm10": 170.4,
+    "source": "Open-Meteo",
+    "observedAt": "08:30",
+    "advice": "阴天，湿度高，午后升到 17℃ 左右，外套别太薄；AQI 218，敏感人群少在户外久留。"
+  },
+  "news": [
+    {
+      "id": "n01",
+      "category": "财经",
+      "title": "“密码安全”惊魂，比特币一度暴跌 14%，网安与黄金大涨",
+      "summary": "市场担心现有加密标准被攻破，比特币盘中急跌；网络安全、量子计算和黄金反而走强，科技股领涨纳指。",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/articles/3787263",
+      "tags": [
+        "比特币",
+        "网络安全"
+      ]
+    },
+    {
+      "id": "n02",
+      "category": "财经",
+      "title": "华尔街见闻早餐：12 月 4 日，今天要看的几件事",
+      "summary": "隔夜美股、商品、汇率和当天重要数据压成一份清单，开盘前扫一眼。",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/articles/3787325",
+      "tags": [
+        "美股",
+        "早餐"
+      ]
+    },
+    {
+      "id": "n03",
+      "category": "财经",
+      "title": "特朗普称沃什来电称赞美国经济，美联储独立性再被审视",
+      "summary": "沃什与白宫频繁沟通，市场担心下一任美联储主席的独立性；降息路径又多一层不确定性。",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/articles/3787328",
+      "tags": [
+        "美联储",
+        "沃什"
+      ]
+    },
+    {
+      "id": "n04",
+      "category": "财经",
+      "title": "应对网络安全风险，银行要“砸大钱”",
+      "summary": "银行开始把抗量子加密、身份验证和灾备预算一起加码；安全投入从成本项变成基础设施。",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/articles/3787330",
+      "tags": [
+        "银行",
+        "网络安全"
+      ]
+    },
+    {
+      "id": "n05",
+      "category": "财经",
+      "title": "美股回购创纪录：科技巨头收缩，银行与能源加码",
+      "summary": "AI 资本开支改变企业现金分配，回购结构从科技巨头转向银行和能源，市场托底力量也在换人。",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/articles/3787320",
+      "tags": [
+        "回购",
+        "美股"
+      ]
+    },
+    {
+      "id": "n06",
+      "category": "财经",
+      "title": "获逾百亿美元认购，CoreWeave 下调 43 亿美元贷款成本",
+      "summary": "AI 算力公司融资需求仍旺，CoreWeave 借新贷款压利率；高杠杆扩张的账还要继续算。",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/articles/3787321",
+      "tags": [
+        "AI算力",
+        "融资"
+      ]
+    },
+    {
+      "id": "n07",
+      "category": "财经",
+      "title": "Nscale 据报将 IPO 推迟至 2027 年，Anthropic 合同需筹资 300 亿美元",
+      "summary": "AI 数据中心扩张带来的资金压力浮出水面，IPO 窗口和客户合同被一起重新评估。",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/articles/3787315",
+      "tags": [
+        "AI数据中心",
+        "IPO"
+      ]
+    },
+    {
+      "id": "n08",
+      "category": "财经",
+      "title": "今年前 11 个月全国新开国际航空货运航线 156 条",
+      "summary": "跨境电商和高端制造带动航空货运需求，航线加密后，生鲜、芯片和医药的时效更稳。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742428.shtml",
+      "tags": [
+        "航空货运",
+        "外贸"
+      ]
+    },
+    {
+      "id": "n09",
+      "category": "财经",
+      "title": "大额存单上新了，多家银行官宣开售",
+      "summary": "年末揽储开始，部分银行提高大额存单额度；利率仍在下行通道，长期锁定要看流动性。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742409.shtml",
+      "tags": [
+        "存款",
+        "银行"
+      ]
+    },
+    {
+      "id": "n10",
+      "category": "财经",
+      "title": "理财产品被强制赎回损失近 7 万元，银行该担责吗？法院判了",
+      "summary": "投资者与银行的责任边界被摆上台面；买理财别只看业绩比较基准，赎回条款也要读。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742400.shtml",
+      "tags": [
+        "理财",
+        "维权"
+      ]
+    },
+    {
+      "id": "n11",
+      "category": "财经",
+      "title": "2026 年中国智能康复辅具产业规模突破 7300 亿元",
+      "summary": "老龄化与康复需求把辅具市场推大，外骨骼、智能轮椅和居家康复设备是增长最快的几条线。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742372.shtml",
+      "tags": [
+        "康复辅具",
+        "产业"
+      ]
+    },
+    {
+      "id": "n12",
+      "category": "财经",
+      "title": "中哈粮食交易示范推进会在新疆举行",
+      "summary": "两国把粮食贸易、仓储和物流放在一张桌上谈；陆路口岸的效率决定下一阶段的量。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742367.shtml",
+      "tags": [
+        "粮食",
+        "中亚"
+      ]
+    },
+    {
+      "id": "n13",
+      "category": "财经",
+      "title": "货值超千万元，成都“温江造”智能食品装备发往尼泊尔",
+      "summary": "四川食品装备企业拿到南亚订单，背后是本地制造和跨境电商一起出海。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742356.shtml",
+      "tags": [
+        "成都",
+        "出海"
+      ]
+    },
+    {
+      "id": "n14",
+      "category": "财经",
+      "title": "广西桂林打造面向东盟的光模块出口基地",
+      "summary": "光模块产能向西部布局，桂林想接住东盟数据中心和通信建设的订单。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/aseaninfo/2026/12-03/10742344.shtml",
+      "tags": [
+        "光模块",
+        "东盟"
+      ]
+    },
+    {
+      "id": "n15",
+      "category": "科技",
+      "title": "消息称 AI“尚未攻破”加密标准 RSA-2048，网络安全担忧缓解",
+      "summary": "研究团队否认已破解 RSA-2048，比特币短线拉升；但抗量子迁移的讨论没有停下。",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/articles/3787322",
+      "tags": [
+        "RSA",
+        "量子计算"
+      ]
+    },
+    {
+      "id": "n16",
+      "category": "科技",
+      "title": "黄仁勋国会听证：不知特朗普等高官投资英伟达，自曝特朗普两次致电支持复职",
+      "summary": "黄仁勋在参议院回应投资与出口管制问题，英伟达的政策风险被摆到台前。",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/articles/3787316",
+      "tags": [
+        "英伟达",
+        "听证会"
+      ]
+    },
+    {
+      "id": "n17",
+      "category": "科技",
+      "title": "极限拷问！黄仁勋 3 小时连答 200 余问，都谈了什么",
+      "summary": "从 AI 芯片需求到对华销售，黄仁勋把英伟达下一年的增长和风险一次讲完。",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/articles/3787332",
+      "tags": [
+        "英伟达",
+        "AI芯片"
+      ]
+    },
+    {
+      "id": "n18",
+      "category": "科技",
+      "title": "Salesforce 财报拖累美股软件集体承压，AI 变现焦虑加剧",
+      "summary": "软件公司都在讲 AI，但收入和续费率没跟上；市场开始区分“有 AI”和“靠 AI 赚钱”。",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/articles/3787324",
+      "tags": [
+        "SaaS",
+        "AI变现"
+      ]
+    },
+    {
+      "id": "n19",
+      "category": "科技",
+      "title": "量子加密取得突破，Quantum X 收涨 109%",
+      "summary": "借助 IBM、IonQ 技术验证抗量子攻击方案，量子安全从论文走向小规模商用。",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/articles/3787304",
+      "tags": [
+        "量子加密",
+        "IBM"
+      ]
+    },
+    {
+      "id": "n20",
+      "category": "科技",
+      "title": "Meta 或面临巨额罚款：欧盟指控其未能有效打击诈骗广告",
+      "summary": "欧盟把平台广告审核纳入执法重点，Meta 的合规成本还要往上走。",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/articles/3787319",
+      "tags": [
+        "Meta",
+        "欧盟"
+      ]
+    },
+    {
+      "id": "n21",
+      "category": "科技",
+      "title": "黄仁勋国会听证称不知 SEC 调查细节，否认白宫承诺“保护”英伟达",
+      "summary": "英伟达同时面对出口管制、证券调查和白宫关系三道题，黄仁勋选择逐条切割。",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/articles/3787318",
+      "tags": [
+        "英伟达",
+        "SEC"
+      ]
+    },
+    {
+      "id": "n22",
+      "category": "科技",
+      "title": "全球半导体产业链超 800 位专业人士聚首香港",
+      "summary": "设备、材料、封测和芯片设计坐在同一个会场，大家最关心的还是先进制程和供应链韧性。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/dwq/2026/12-03/10742348.shtml",
+      "tags": [
+        "半导体",
+        "香港"
+      ]
+    },
+    {
+      "id": "n23",
+      "category": "科技",
+      "title": "9 部门联合部署“人工智能+城市治理”行动",
+      "summary": "“城市治理智能体”要来了，重点不是做一个大模型，而是把交通、应急和政务数据接起来。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-03/10742342.shtml",
+      "tags": [
+        "AI治理",
+        "城市"
+      ]
+    },
+    {
+      "id": "n24",
+      "category": "科技",
+      "title": "高校给师生发“Token”，会改变什么",
+      "summary": "学校把大模型调用额度做成公共服务，教学、科研和行政都在试；账单和滥用怎么管是下一题。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742422.shtml",
+      "tags": [
+        "高校",
+        "大模型"
+      ]
+    },
+    {
+      "id": "n25",
+      "category": "科技",
+      "title": "英国将禁止公共部门支付勒索软件赎金",
+      "summary": "政策从“不建议付”变成“禁止付”，医院和市政网络的安全责任被往前推了一步。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-04/10742415.shtml",
+      "tags": [
+        "勒索软件",
+        "英国"
+      ]
+    },
+    {
+      "id": "n26",
+      "category": "科技",
+      "title": "如何让“AI 时代”成为“人的时代”？2026 S 大会寻找“解法”",
+      "summary": "大会把 AI 伦理、就业和教育放在一起讨论，技术之外的制度设计成了主线。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742387.shtml",
+      "tags": [
+        "AI伦理",
+        "大会"
+      ]
+    },
+    {
+      "id": "n27",
+      "category": "科技",
+      "title": "重庆市空天信息产业协会揭牌成立",
+      "summary": "卫星、遥感、导航和低空经济被装进同一个产业盘子里，重庆想补上应用端。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742369.shtml",
+      "tags": [
+        "空天信息",
+        "重庆"
+      ]
+    },
+    {
+      "id": "n28",
+      "category": "科技",
+      "title": "探访第八届浙江交博会：新技术勾勒智慧交通新图景",
+      "summary": "车路协同、数字孪生和智慧高速集中亮相，交通新基建从演示走向路段。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742390.shtml",
+      "tags": [
+        "智慧交通",
+        "浙江"
+      ]
+    },
+    {
+      "id": "n29",
+      "category": "汽车",
+      "title": "特斯拉股东支持马斯克薪酬，董事会主席获连任",
+      "summary": "股东会给出信任票，但董事会同时承认不能保证与 SpaceX 达成合并；治理争议没完。",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/articles/3787323",
+      "tags": [
+        "特斯拉",
+        "马斯克"
+      ]
+    },
+    {
+      "id": "n30",
+      "category": "汽车",
+      "title": "SpaceX 与特斯拉力争圣诞节前敲定合并，极端估值落差引发“买贵”担忧",
+      "summary": "两家公司把合并时间表往前赶，估值、股东结构和监管审批是三座山。",
+      "source": "华尔街见闻",
+      "url": "https://wallstreetcn.com/articles/3787317",
+      "tags": [
+        "SpaceX",
+        "特斯拉"
+      ]
+    },
+    {
+      "id": "n31",
+      "category": "汽车",
+      "title": "仰望 U9X 刷新纽北量产电动车圈速",
+      "summary": "比亚迪把易四方和云辇-X 推到极限，圈速之外，量产车能不能落地更值得看。",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/035/816.htm",
+      "tags": [
+        "比亚迪",
+        "纽北"
+      ]
+    },
+    {
+      "id": "n32",
+      "category": "汽车",
+      "title": "比亚迪发文悼念巴菲特：没有他，就没有今天的比亚迪",
+      "summary": "巴菲特清仓后，比亚迪仍公开致谢；一段 18 年的投资关系正式翻篇。",
+      "source": "IT之家",
+      "url": "https://www.ithome.com/1/035/782.htm",
+      "tags": [
+        "比亚迪",
+        "巴菲特"
+      ]
+    },
+    {
+      "id": "n33",
+      "category": "体育",
+      "title": "北京短池世锦赛：唐钱婷、张展硕各摘一金",
+      "summary": "唐钱婷拿下女子 100 米蛙泳，张展硕赢男子 400 米自由泳；中国队在中长距离继续涨球。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-04/10742417.shtml",
+      "tags": [
+        "游泳",
+        "世锦赛"
+      ]
+    },
+    {
+      "id": "n34",
+      "category": "体育",
+      "title": "成都混团世界杯：中国队拿下八连胜，王楚钦称尚未到真正硬仗",
+      "summary": "混团赛制考验排兵布阵，国乒主力轮换上场，淘汰赛才是压力测试。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-03/10742394.shtml",
+      "tags": [
+        "乒乓球",
+        "成都"
+      ]
+    },
+    {
+      "id": "n35",
+      "category": "体育",
+      "title": "李方慧：伤病不是阻碍，是磨炼心态的过程",
+      "summary": "自由式滑雪小将把伤病期当成调整期，新赛季目标是把动作稳定性提上来。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-03/10742397.shtml",
+      "tags": [
+        "滑雪",
+        "李方慧"
+      ]
+    },
+    {
+      "id": "n36",
+      "category": "体育",
+      "title": "滑雪大跳台世界杯北京站：中国队刘梦婷等 3 人晋级决赛",
+      "summary": "首钢大跳台再次开赛，中国选手在主场拿到决赛席位，动作难度和落地是胜负手。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-03/10742337.shtml",
+      "tags": [
+        "滑雪",
+        "北京"
+      ]
+    },
+    {
+      "id": "n37",
+      "category": "文化",
+      "title": "清唱剧《我家就在岸上住》唱响冰城",
+      "summary": "作品把哈尔滨的江边生活写进合唱，地方故事用清唱剧的方式讲，反而更有现场感。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742389.shtml",
+      "tags": [
+        "清唱剧",
+        "哈尔滨"
+      ]
+    },
+    {
+      "id": "n38",
+      "category": "文化",
+      "title": "黎紫书再谈《流俗地》：我接近百分之百地完成了它",
+      "summary": "马华作家聊写作中的方言、结构和普通人的命运，这本书的余温还在扩散。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-03/10742388.shtml",
+      "tags": [
+        "文学",
+        "马华"
+      ]
+    },
+    {
+      "id": "n39",
+      "category": "文化",
+      "title": "《路德维希二世：国王归来》音乐剧版音乐会献演申城",
+      "summary": "把音乐剧做成音乐会版，成本更低、巡演更轻，经典 IP 找到另一种落地方式。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-03/10742380.shtml",
+      "tags": [
+        "音乐剧",
+        "上海"
+      ]
+    },
+    {
+      "id": "n40",
+      "category": "文化",
+      "title": "瑞士艺术家在重庆驻留，呈现中西交融创作",
+      "summary": "驻留项目把山城的地形和市井生活变成素材，作品里有很直接的在地观察。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742358.shtml",
+      "tags": [
+        "艺术",
+        "重庆"
+      ]
+    },
+    {
+      "id": "n41",
+      "category": "知识",
+      "title": "AI“找”新材料，会取代科学家吗",
+      "summary": "模型把文献、实验和模拟连起来，候选材料出得更快；但验证和机理仍要靠实验台。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742407.shtml",
+      "tags": [
+        "AI科研",
+        "材料"
+      ]
+    },
+    {
+      "id": "n42",
+      "category": "知识",
+      "title": "五位农业农村领域代表共话科技兴农强农",
+      "summary": "从育种到农机，再到冷链和电商，科技在农业里的落点比想象中更具体。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-03/10742377.shtml",
+      "tags": [
+        "农业",
+        "科技"
+      ]
+    },
+    {
+      "id": "n43",
+      "category": "知识",
+      "title": "雨林深处这些“隐藏高手”藏不住了",
+      "summary": "西双版纳的昆虫、两栖和附生植物被重新记录，雨林监测比拍纪录片更重要。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742370.shtml",
+      "tags": [
+        "雨林",
+        "生物多样性"
+      ]
+    },
+    {
+      "id": "n44",
+      "category": "知识",
+      "title": "学者谈西藏阿里考古：拓宽中华文明探源研究视野",
+      "summary": "阿里地区的遗址把高原与周边文明的联系往前推，考古现场还在持续出材料。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-03/10742347.shtml",
+      "tags": [
+        "考古",
+        "西藏"
+      ]
+    },
+    {
+      "id": "n45",
+      "category": "社会",
+      "title": "大雾黄色预警继续：江西、重庆、广西部分地区有浓雾",
+      "summary": "早晨能见度低，开车降速、开雾灯；重庆部分路段可能短时管制。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742430.shtml",
+      "tags": [
+        "天气",
+        "大雾"
+      ]
+    },
+    {
+      "id": "n46",
+      "category": "社会",
+      "title": "中东部将有大范围雨雪天气，赣渝桂等地有大雾",
+      "summary": "冷空气和暖湿气流交汇，出行看临近预报；山区道路要防结冰。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742433.shtml",
+      "tags": [
+        "天气",
+        "雨雪"
+      ]
+    },
+    {
+      "id": "n47",
+      "category": "社会",
+      "title": "21 岁，坐着轮椅的他，想蹦极，想给爸妈买个大房子",
+      "summary": "脊髓损伤后的康复和就业是现实题，他把愿望说得很具体，也把日子过得很具体。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742392.shtml",
+      "tags": [
+        "残障",
+        "生活"
+      ]
+    },
+    {
+      "id": "n48",
+      "category": "社会",
+      "title": "温建飞任浙江义乌市委书记，张锡锋任义乌市代市长",
+      "summary": "义乌班子调整，市场和外贸仍是这座城市的下一道考题。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-03/10742391.shtml",
+      "tags": [
+        "人事",
+        "义乌"
+      ]
+    },
+    {
+      "id": "n49",
+      "category": "美食",
+      "title": "蒸是粗粮，烤是甜品？红薯这样吃更健康",
+      "summary": "蒸煮保留更多水分和饱腹感，烤制糖分浓缩、升糖更快；搭配蛋白质和蔬菜更稳。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/jk/2026/12-04/10742427.shtml",
+      "tags": [
+        "红薯",
+        "健康"
+      ]
+    },
+    {
+      "id": "n50",
+      "category": "美食",
+      "title": "中餐申遗成功，欧洲记者用“胃”写菜",
+      "summary": "一顿饭背后的知识、创造力和人情味被写进报道，中餐出海又多了一个叙事入口。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-03/10742340.shtml",
+      "tags": [
+        "中餐",
+        "申遗"
+      ]
+    },
+    {
+      "id": "n51",
+      "category": "美食",
+      "title": "奶茶大战，又要来了？",
+      "summary": "品牌在价格、联名和门店密度上继续卷，消费者得到便宜，加盟商承担压力。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742212.shtml",
+      "tags": [
+        "奶茶",
+        "消费"
+      ]
+    },
+    {
+      "id": "n52",
+      "category": "美食",
+      "title": "本味、人情味、文化味，外国人士眼里的中国味道",
+      "summary": "从街边小吃到宴席，外国人记住的往往不是名菜，而是做饭的人和一起吃的人。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-03/10742198.shtml",
+      "tags": [
+        "中餐",
+        "文化"
+      ]
+    }
+  ],
+  "github": [
+    {
+      "id": "g01",
+      "name": "langchain-ai/open_deep_research",
+      "url": "https://github.com/langchain-ai/open_deep_research",
+      "stars": 109,
+      "language": "Python",
+      "desc": "把深度研究拆成搜索、读页、写报告的多代理流程，适合拿来做行业调研底稿。",
+      "tags": [
+        "Agent",
+        "研究"
+      ]
+    },
+    {
+      "id": "g02",
+      "name": "microsoft/autogen",
+      "url": "https://github.com/microsoft/autogen",
+      "stars": 56,
+      "language": "Python",
+      "desc": "微软的多代理框架，事件驱动、可扩展，适合把复杂任务拆成一组可观测的 agent。",
+      "tags": [
+        "Agent",
+        "编排"
+      ]
+    },
+    {
+      "id": "g03",
+      "name": "run-llama/llama_index",
+      "url": "https://github.com/run-llama/llama_index",
+      "stars": 49,
+      "language": "Python",
+      "desc": "RAG 老牌框架，文档解析、索引、检索和 agent 工作流都能接，生态最全的一档。",
+      "tags": [
+        "RAG",
+        "检索"
+      ]
+    },
+    {
+      "id": "g04",
+      "name": "mem0ai/mem0",
+      "url": "https://github.com/mem0ai/mem0",
+      "stars": 47,
+      "language": "Python",
+      "desc": "给 agent 加长期记忆，用户偏好、历史对话和事实可以分层存，不必每次重喂上下文。",
+      "tags": [
+        "记忆",
+        "Agent"
+      ]
+    },
+    {
+      "id": "g05",
+      "name": "browserbase/stagehand",
+      "url": "https://github.com/browserbase/stagehand",
+      "stars": 21,
+      "language": "TypeScript",
+      "desc": "让模型用自然语言操作浏览器，点击、填表、翻页都能编排，适合做网页自动化。",
+      "tags": [
+        "浏览器",
+        "自动化"
+      ]
+    },
+    {
+      "id": "g06",
+      "name": "sgl-project/sglang",
+      "url": "https://github.com/sgl-project/sglang",
+      "stars": 25,
+      "language": "Python",
+      "desc": "高性能大模型推理和服务框架，连续批处理、前缀缓存和结构化输出都是强项。",
+      "tags": [
+        "推理",
+        "服务"
+      ]
+    },
+    {
+      "id": "g07",
+      "name": "huggingface/smolagents",
+      "url": "https://github.com/huggingface/smolagents",
+      "stars": 25,
+      "language": "Python",
+      "desc": "轻量 agent 库，代码短、概念少，适合先跑通再逐步加工具和记忆。",
+      "tags": [
+        "Agent",
+        "轻量"
+      ]
+    },
+    {
+      "id": "g08",
+      "name": "livekit/agents",
+      "url": "https://github.com/livekit/agents",
+      "stars": 10,
+      "language": "Python",
+      "desc": "做实时语音/视频 agent 的框架，延迟低，接电话、客服和语音助手都合适。",
+      "tags": [
+        "语音",
+        "实时"
+      ]
+    }
+  ],
+  "tips": [
+    {
+      "id": "t01",
+      "title": "先写一张任务清单，再动手",
+      "body": "长任务先拆成几步，做完一项就勾掉；比在脑子里排队稳，也方便中断后接着做。",
+      "code": "试试这样说 先列一个 5 步计划，再按顺序做",
+      "links": [
+        {
+          "label": "官方 · 任务清单",
+          "url": "https://deepseek-harness.github.io/docs/tools/todo_write"
+        },
+        {
+          "label": "社区 · 长任务实践",
+          "url": "https://github.com/topics/ai-agent"
+        }
+      ],
+      "tags": [
+        "DSH",
+        "技巧"
+      ]
+    },
+    {
+      "id": "t02",
+      "title": "截图别靠猜，让模型真的看",
+      "body": "报错、版式、图表都可以直接丢图；模型会先读布局和文字，再告诉你哪里不对。",
+      "code": "试试这样说 看这张截图，指出按钮为什么被挡住",
+      "links": [
+        {
+          "label": "官方 · 看图",
+          "url": "https://deepseek-harness.github.io/docs/tools/read_image"
+        },
+        {
+          "label": "社区 · 多模态实践",
+          "url": "https://github.com/topics/multimodal"
+        }
+      ],
+      "tags": [
+        "DSH",
+        "技巧"
+      ]
+    },
+    {
+      "id": "t03",
+      "title": "抓网页先清洗，再进上下文",
+      "body": "外部页面可能带敏感词或脏数据，先抓取、再清洗、最后总结；别把整页原样塞给模型。",
+      "code": "试试这样说 抓这个页面，清洗后只留事实和数字",
+      "links": [
+        {
+          "label": "官方 · 网页抓取",
+          "url": "https://deepseek-harness.github.io/docs/tools/web_fetch"
+        },
+        {
+          "label": "官方 · 敏感词清洗",
+          "url": "https://deepseek-harness.github.io/docs/tools/replace_sensitive"
+        }
+      ],
+      "tags": [
+        "DSH",
+        "技巧"
+      ]
+    },
+    {
+      "id": "t04",
+      "title": "很多独立任务，用脚本一次编排",
+      "body": "十几份文件、几十个页面这种活，写成 workflow 脚本并发跑；比一条条发指令省时间。",
+      "code": "试试这样说 用 workflow 并发检查这 20 个文件",
+      "links": [
+        {
+          "label": "官方 · 工作流",
+          "url": "https://deepseek-harness.github.io/docs/tools/workflow"
+        },
+        {
+          "label": "社区 · 编排案例",
+          "url": "https://github.com/topics/workflow-orchestration"
+        }
+      ],
+      "tags": [
+        "DSH",
+        "技巧"
+      ]
+    },
+    {
+      "id": "t05",
+      "title": "带上下文开分支，适合复审和续写",
+      "body": "subagent_fork 会继承当前对话，让它专门挑毛病或接着写，比重新解释背景省事。",
+      "code": "试试这样说 开一个 fork，专门审这份方案的风险",
+      "links": [
+        {
+          "label": "官方 · 子代理",
+          "url": "https://deepseek-harness.github.io/docs/tools/subagent"
+        },
+        {
+          "label": "社区 · 评审实践",
+          "url": "https://github.com/topics/code-review"
+        }
+      ],
+      "tags": [
+        "DSH",
+        "技巧"
+      ]
+    },
+    {
+      "id": "t06",
+      "title": "后台任务找不到了？先列出来",
+      "body": "job_list 能看到所有后台任务和状态；job_output 只取结果，job_kill 收尾，别靠记忆。",
+      "code": "试试这样说 列出后台任务，把跑完的结果取回来",
+      "links": [
+        {
+          "label": "官方 · 后台任务",
+          "url": "https://deepseek-harness.github.io/docs/tools/job_list"
+        },
+        {
+          "label": "社区 · 长任务",
+          "url": "https://github.com/topics/background-jobs"
+        }
+      ],
+      "tags": [
+        "DSH",
+        "技巧"
+      ]
+    },
+    {
+      "id": "t07",
+      "title": "改定时任务前，先看它现在什么样",
+      "body": "schedule_view 能看到下次触发、目标和提示词；先确认现状，再改时间或内容，避免改错任务。",
+      "code": "试试这样说 先看这个定时任务的配置，再把时间改到 8:30",
+      "links": [
+        {
+          "label": "官方 · 定时任务",
+          "url": "https://deepseek-harness.github.io/docs/tools/schedule_view"
+        },
+        {
+          "label": "社区 · 自动化",
+          "url": "https://github.com/topics/scheduler"
+        }
+      ],
+      "tags": [
+        "DSH",
+        "技巧"
+      ]
+    },
+    {
+      "id": "t08",
+      "title": "长目标跨轮跑，用 goal 盯住",
+      "body": "需要多轮才能完成的事，建一个 goal 记录目标和进度；每轮接着做，不用反复复述。",
+      "code": "试试这样说 建一个 goal：把这份简报连续更新一周",
+      "links": [
+        {
+          "label": "官方 · 目标",
+          "url": "https://deepseek-harness.github.io/docs/tools/create_goal"
+        },
+        {
+          "label": "社区 · 长任务",
+          "url": "https://github.com/topics/ai-agent"
+        }
+      ],
+      "tags": [
+        "DSH",
+        "技巧"
+      ]
+    },
+    {
+      "id": "t09",
+      "title": "群聊里的旧文件，按时间翻回来",
+      "body": "dsh_im_group_history 能按时间和关键词查群消息与文件，旧附件不用再让人重发。",
+      "code": "试试这样说 查一下上周群里发的那个 PDF",
+      "links": [
+        {
+          "label": "官方 · 群聊归档",
+          "url": "https://deepseek-harness.github.io/docs/tools/dsh_im_group_history"
+        },
+        {
+          "label": "社区 · IM 集成",
+          "url": "https://github.com/topics/instant-messaging"
+        }
+      ],
+      "tags": [
+        "DSH",
+        "技巧"
+      ]
+    },
+    {
+      "id": "t10",
+      "title": "工具没生效，先看发布诊断",
+      "body": "ops_status 会告诉你当前作用域发布了哪些工具；排查“为什么没有这个工具”比反复重试快。",
+      "code": "试试这样说 看下当前会话的工具发布状态",
+      "links": [
+        {
+          "label": "官方 · 状态诊断",
+          "url": "https://deepseek-harness.github.io/docs/tools/ops_status"
+        },
+        {
+          "label": "社区 · 排障",
+          "url": "https://github.com/topics/debugging"
+        }
+      ],
+      "tags": [
+        "DSH",
+        "技巧"
+      ]
+    }
+  ],
+  "dshMore": [
+    {
+      "label": "掘金",
+      "title": "2 万字保姆级教程",
+      "url": "https://juejin.cn/post/7673390412729614390"
+    },
+    {
+      "label": "GitHub",
+      "title": "awesome-dsh-plugin 插件清单",
+      "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin"
+    },
+    {
+      "label": "GitHub Discussions",
+      "title": "MCP 那条长讨论",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/2732"
+    },
+    {
+      "label": "YouTube",
+      "title": "Super Agent 上手视频",
+      "url": "https://www.youtube.com/watch?v=OrcsMi2-IcM"
+    },
+    {
+      "label": "Hacker News",
+      "title": "开发者预览讨论",
+      "url": "https://news.ycombinator.com/item?id=49285244"
+    },
+    {
+      "label": "知乎",
+      "title": "Harness 发布讨论",
+      "url": "https://www.zhihu.com/question/2071331484284220938"
+    }
+  ],
+  "history": [
+    {
+      "id": "h01",
+      "year": "1639",
+      "title": "霍罗克斯首次成功预测并观测金星凌日",
+      "body": "英国天文学家杰雷米亚·霍罗克斯用开普勒模型算出金星会掠过日面，并在观测中确认；这是人类第一次用计算“预言”天象。",
+      "tags": [
+        "天文",
+        "英国"
+      ]
+    },
+    {
+      "id": "h02",
+      "year": "1872",
+      "title": "“玛丽·赛勒斯特号”被发现无人漂流",
+      "body": "这艘双桅帆船在直布罗陀海峡附近被发现时船体完好、货物还在，但船员全部失踪；原因至今没有定论。",
+      "tags": [
+        "航海",
+        "谜案"
+      ]
+    },
+    {
+      "id": "h03",
+      "year": "1931",
+      "title": "巴金完成小说《家》",
+      "body": "《家》把成都一个大家庭的衰败写透，觉慧、觉民和鸣凤成为几代读者的青春记忆。",
+      "tags": [
+        "文学",
+        "巴金"
+      ]
+    },
+    {
+      "id": "h04",
+      "year": "1965",
+      "title": "美国发射“双子座 7 号”飞船",
+      "body": "双子座 7 号载着博尔曼和洛弗尔在轨飞行近 14 天，为后来的阿波罗登月验证了长时间太空飞行。",
+      "tags": [
+        "航天",
+        "美国"
+      ]
+    },
+    {
+      "id": "h05",
+      "year": "1991",
+      "title": "泛美航空宣布破产",
+      "body": "受洛克比空难、油价和竞争拖累，曾经象征美国航空业的泛美航空停飞；一个时代就此结束。",
+      "tags": [
+        "航空",
+        "美国"
+      ]
+    }
+  ],
+  "travel": {
+    "id": "tr14",
+    "title": "去雅安上里古镇，下午逛碧峰峡",
+    "subtitle": "成都 → 雅安 → 上里古镇 → 碧峰峡",
+    "intro": "自驾两个小时到雅安，上午在上里古镇喝茶、看木结构老屋，下午去碧峰峡走峡谷；不赶景点，一天刚好。",
+    "duration": "1 天（也可住一晚）",
+    "budget": "上里古镇免费 · 碧峰峡门票约 118 元 · 午饭人均 50–70 元",
+    "distance": "成都到上里约 150 公里，自驾 2 小时",
+    "best": "11 月下旬–12 月中旬",
+    "route": [
+      {
+        "time": "08:00",
+        "name": "成都出发 · 成雅高速",
+        "text": "走成雅高速到雅安，再转上里方向；周末早走，避开成雅高速的出游车流。"
+      },
+      {
+        "time": "10:30",
+        "name": "上里古镇 · 老街",
+        "text": "沿白马河走一圈，看木结构铺面和石桥；古镇不大，慢慢逛 1.5 小时。"
+      },
+      {
+        "time": "12:30",
+        "name": "雅安市区 · 午饭",
+        "text": "吃砂锅雅鱼或挞挞面，顺路补给；城区小馆子人均五六十。"
+      },
+      {
+        "time": "14:00",
+        "name": "碧峰峡 · 峡谷",
+        "text": "走栈道看瀑布和深潭，坡不陡但路滑；只走精华段，来回 2 小时。"
+      },
+      {
+        "time": "16:30",
+        "name": "河边喝茶",
+        "text": "回上里找家临河茶馆坐半小时，晒太阳；山里湿气重，外套别脱太快。"
+      },
+      {
+        "time": "18:00",
+        "name": "返程",
+        "text": "回成都约 2 小时；不想赶夜路就住一晚，第二天再走。"
+      }
+    ],
+    "tips": [
+      "上里古镇免费，部分小景点单独收费，现场看公告。",
+      "碧峰峡栈道有水，穿防滑鞋；雨天带雨衣。",
+      "周末古镇人多，上午先去，下午再进峡谷。",
+      "自驾走成雅高速，回程避开晚高峰。"
+    ],
+    "images": [
+      {
+        "src": "assets/shangli.jpg",
+        "alt": "上里古镇老街",
+        "caption": "上里古镇老街，2010 年。图 / ping lin · CC BY-SA 3.0"
+      },
+      {
+        "src": "assets/bifengxia.jpg",
+        "alt": "碧峰峡瀑布",
+        "caption": "碧峰峡瀑布，2010 年。图 / zhanyoun · CC BY-SA 3.0"
+      }
+    ],
+    "source": "综合 Trip.com / 雅安文旅公开信息",
+    "tags": [
+      "成都周边",
+      "一日游",
+      "雅安"
+    ]
+  },
+  "oil": {
+    "id": "oil01",
+    "title": "92 号还是 8.11 元，12 月 10 日窗口再看",
+    "verdict": "已下调 · 按新价加",
+    "effective": "2026-11-26 24:00",
+    "before": {
+      "92": 8.46,
+      "95": 9.04,
+      "0": 8.09
+    },
+    "after": {
+      "92": 8.11,
+      "95": 8.67,
+      "0": 7.73
+    },
+    "delta": {
+      "92": -0.35,
+      "95": -0.37,
+      "0": -0.36
+    },
+    "reason": "上一轮国际原油均价低于上轮，变化率约 -8.37%，汽油每吨下调 440 元、柴油 425 元；年内第七次下调，也是连续第二次跌。",
+    "next": "截至 12 月 4 日 08:30 未收到新的调价通知，现行价仍按 11 月 26 日 24 时执行。下一轮窗口按 10 个工作日推算在 12 月 10 日 24 时。",
+    "note": "预测只作加油参考，最终以发改委调价通知为准。",
+    "source": "国家发改委 / 四川发改委 / 中国新闻网",
+    "tags": [
+      "油价",
+      "成都",
+      "民生"
+    ],
+    "forecast": {
+      "direction": "上调",
+      "range": "0.08–0.12",
+      "window": "12 月 10 日 24 时",
+      "prices": {
+        "92": 8.2,
+        "95": 8.76,
+        "0": 7.82
+      },
+      "text": "截至 08:30，预测下一轮（12 月 10 日 24 时）上调 0.08–0.12 元/升。布油仍在 96 美元附近，原油变化率由负转正；离窗口还有 4 个工作日，幅度会变，先按小幅上调准备。",
+      "note": "预测只作加油参考，最终以发改委调价为准。"
+    }
+  },
+  "skills": [
+    {
+      "id": "sk01",
+      "name": "brooks-test",
+      "source": "社区",
+      "desc": "测试质量审查：脆弱的 mock、覆盖假象、慢测试，按 xUnit 模式逐条挑。",
+      "tags": [
+        "测试",
+        "工程质量"
+      ],
+      "links": [
+        {
+          "label": "GitHub · 来源",
+          "url": "https://github.com/obra/superpowers"
+        }
+      ]
+    },
+    {
+      "id": "sk02",
+      "name": "brooks-audit",
+      "source": "社区",
+      "desc": "架构审计：模块依赖、分层、循环引用和结构腐化，接手陌生代码库时先跑一遍。",
+      "tags": [
+        "架构",
+        "审计"
+      ],
+      "links": [
+        {
+          "label": "GitHub · 来源",
+          "url": "https://github.com/obra/superpowers"
+        }
+      ]
+    },
+    {
+      "id": "sk03",
+      "name": "brooks-health",
+      "source": "社区",
+      "desc": "把 PR、架构、技术债和测试四个维度合成一张健康分，适合发版前做体检。",
+      "tags": [
+        "质量",
+        "体检"
+      ],
+      "links": [
+        {
+          "label": "GitHub · 来源",
+          "url": "https://github.com/obra/superpowers"
+        }
+      ]
+    },
+    {
+      "id": "sk04",
+      "name": "guizang-ppt-skill",
+      "source": "社区",
+      "desc": "网页 PPT：横向翻页、演讲者视图、WebGL 背景，适合分享、发布会和内部汇报。",
+      "tags": [
+        "演示",
+        "网页"
+      ],
+      "links": [
+        {
+          "label": "GitHub · 来源",
+          "url": "https://github.com/op7418/guizang-skill"
+        }
+      ]
+    },
+    {
+      "id": "sk05",
+      "name": "guizang-social-card-skill",
+      "source": "社区",
+      "desc": "小红书图文、封面卡片、实况照片拼图；3:4 和九宫格都能直接出。",
+      "tags": [
+        "社交卡片",
+        "设计"
+      ],
+      "links": [
+        {
+          "label": "GitHub · 来源",
+          "url": "https://github.com/op7418/guizang-skill"
+        }
+      ]
+    },
+    {
+      "id": "sk06",
+      "name": "office",
+      "source": "官方",
+      "desc": "Word、Excel、PPT 的创建、读取、渲染和校验，做周报、数据表、汇报稿不用来回换工具。",
+      "tags": [
+        "Office",
+        "文档"
+      ],
+      "links": [
+        {
+          "label": "GitHub · 来源",
+          "url": "https://github.com/anthropics/skills"
+        }
+      ]
+    },
+    {
+      "id": "sk07",
+      "name": "office-xlsx",
+      "source": "官方",
+      "desc": "Excel 读写、公式和校验；周报、数据表、批量整理，不用来回换工具。",
+      "tags": [
+        "Excel",
+        "表格"
+      ],
+      "links": [
+        {
+          "label": "GitHub · 来源",
+          "url": "https://github.com/anthropics/skills"
+        }
+      ]
+    },
+    {
+      "id": "sk08",
+      "name": "code-review-excellence",
+      "source": "社区",
+      "desc": "把代码评审做成可复用的检查清单：先看边界和失败路径，再看风格。",
+      "tags": [
+        "代码审查",
+        "协作"
+      ],
+      "links": [
+        {
+          "label": "GitHub · 来源",
+          "url": "https://github.com/github/awesome-copilot"
+        }
+      ]
+    },
+    {
+      "id": "sk09",
+      "name": "web-design-guidelines",
+      "source": "社区",
+      "desc": "网页设计的可访问性、排版和交互检查，适合在交付前扫一遍。",
+      "tags": [
+        "设计",
+        "可访问性"
+      ],
+      "links": [
+        {
+          "label": "GitHub · 来源",
+          "url": "https://github.com/vercel-labs/agent-skills"
+        }
+      ]
+    },
+    {
+      "id": "sk10",
+      "name": "machine",
+      "source": "社区",
+      "desc": "把一句“做台涡轮风扇发动机”变成可交互的 3D 机械仿真，适合做原理演示。",
+      "tags": [
+        "3D",
+        "机械"
+      ],
+      "links": [
+        {
+          "label": "GitHub · 来源",
+          "url": "https://github.com/liustack/machine"
+        }
+      ]
+    }
+  ],
+  "quote": "先把手头的事做好，答案会自己浮出来。"
+}

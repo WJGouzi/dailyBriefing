@@ -1,0 +1,1250 @@
+{
+  "issue": 30,
+  "date": "2026-12-11",
+  "weekday": "星期五",
+  "updatedAt": "2026-12-11T08:36:49+08:00",
+  "nextUpdates": [
+    "08:30"
+  ],
+  "quote": "把每件小事落在实处，心里自然有底气。",
+  "city": {
+    "name": "成都",
+    "province": "四川省",
+    "lat": 30.67,
+    "lon": 104.07,
+    "note": "IP 定位，可能有偏差",
+    "source": "网络 IP 定位"
+  },
+  "weather": {
+    "city": "成都",
+    "region": "四川省",
+    "temp": "7.9",
+    "feels": "6.1",
+    "current": "7.9",
+    "feelsLike": "6.1",
+    "condition": "阴",
+    "icon": "cloudy",
+    "code": 3,
+    "high": "10.8",
+    "low": "7.8",
+    "humidity": "79",
+    "wind": "3.3",
+    "rainChance": "4",
+    "precip": "4",
+    "uv": "1.55",
+    "aqi": "165",
+    "aqiLevel": "中度污染",
+    "aqiLabel": "中度污染",
+    "pm25": "121.1",
+    "pm10": "122.0",
+    "sunrise": "07:50",
+    "sunset": "18:02",
+    "observedAt": "08:30",
+    "source": "Open-Meteo",
+    "advice": "今日阴天为主、昼夜温差不大，体感整体湿冷，建议内搭针织加防风外套；空气质量中度污染，外出注意佩戴口罩。"
+  },
+  "oil": {
+    "id": "oil01",
+    "title": "92 号现价 8.11 元，新周期首日执行现行价",
+    "verdict": "昨日搁浅 · 按现行价加",
+    "effective": "2026-11-26 24:00",
+    "before": {
+      "0": 8.09,
+      "92": 8.46,
+      "95": 9.04
+    },
+    "after": {
+      "0": 7.73,
+      "92": 8.11,
+      "95": 8.67
+    },
+    "delta": {
+      "0": -0.36,
+      "92": -0.35,
+      "95": -0.37
+    },
+    "reason": "12月10日24时调价窗口因汽柴油折算幅度不足 50 元/吨红线而搁浅，未调金额滚入本轮；目前仍执行 11月26日24时下调后现行价（汽油每吨降 440 元、柴油 425 元）。",
+    "next": "现行价按 2026-11-26 24:00 执行；今日为本轮计价周期首日（12月11日），预测数据将于明日（12月12日）起显示，下一轮调价窗口 2026-12-24 24 时。",
+    "note": "预测只作加油参考，最终以发改委调价通知为准。",
+    "source": "国家发改委 / 四川发改委",
+    "tags": [
+      "油价",
+      "成都",
+      "民生"
+    ],
+    "cycle": {
+      "start": "2026-12-11",
+      "end": "2026-12-24",
+      "workingDays": 10,
+      "elapsed": 1,
+      "remain": 9,
+      "tradingDays": 0,
+      "upDays": 0,
+      "downDays": 0,
+      "flatDays": 0,
+      "daily": []
+    },
+    "international": null,
+    "forecast": null
+  },
+  "news": [
+    {
+      "id": "n01",
+      "category": "财经",
+      "title": "中央经济工作会议在京举行，12 字定调对外开放新格局",
+      "summary": "会议明确在百年变局下推进高水平对外开放，提出塑造“自主推动、安全韧性、合作共赢”的对外开放新格局，稳步扩大制度型开放。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746590.shtml",
+      "tags": [
+        "宏观政策",
+        "对外开放"
+      ]
+    },
+    {
+      "id": "n02",
+      "category": "财经",
+      "title": "中央经济工作会议定调 2027 年货币政策：降准降息仍可期",
+      "summary": "会议提出明年坚持适度宽松的货币政策，综合运用降准降息等多种工具保持流动性充裕，推动融资成本稳中有降。",
+      "source": "21财经",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaXdIOG1MeVM2MVJnSmJNWnh0M0VLemNBV2dOam1lTGhyT1FWQi1kdnVOT0VsNXktTkUxWmlaMnF4NVg3Z0JTUFUtTzh3bFZRRENaOXg3cnZwUk93anBlbG5RbHFCQlZack9uSHI4ZDhHZlZjWGROYTcyd2c1LV9laWo5QQ?oc=5",
+      "tags": [
+        "货币政策",
+        "降准降息"
+      ]
+    },
+    {
+      "id": "n03",
+      "category": "财经",
+      "title": "扩内需摆在突出位置，县域消费焕新释放下沉市场潜力",
+      "summary": "政策着力推动消费扩容提质，各地借助品质商业下沉与以旧换新政策激活县域消费场景，提升居民日常消费体验。",
+      "source": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPaGdqbmxCQy1lUlZILS0tVG1iSkxHRFVRTDlPNXR6ZFdHWmlNZGV5MTh2ZC1GUUZYaldGNFczVGlMSzZlRTVmeXpFVG4tUDVmOW90QVo3MWRsa0RXZHRsNGVqY2h0RmpUd1h1WlEzbFdGV0Z2STlocy1FY3ZTWTIyaUFR?oc=5",
+      "tags": [
+        "扩内需",
+        "县域消费"
+      ]
+    },
+    {
+      "id": "n04",
+      "category": "财经",
+      "title": "商务部回应欧盟“多元化欧盟”一揽子方案：密切关注、持续评估",
+      "summary": "针对欧委会发布的贸易防御与多元化工具方案，商务部表示正持续评估相关措施进展及潜在影响，将坚决维护中方正当权益。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746587.shtml",
+      "tags": [
+        "中欧经贸",
+        "商务部"
+      ]
+    },
+    {
+      "id": "n05",
+      "category": "财经",
+      "title": "商务部坚决反对美国会涉华消极法案泛化国家安全概念",
+      "summary": "美国会《2027财年国防授权法案》审议文本纳入多项芯片与算力管制涉华条款，商务部回应称美方滥施长臂管辖，坚决反对。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746586.shtml",
+      "tags": [
+        "中美经贸",
+        "出口管制"
+      ]
+    },
+    {
+      "id": "n06",
+      "category": "财经",
+      "title": "更新：鹰派加息叠加 AI 融资担忧，美股三大指数重挫约 3%",
+      "summary": "消化美联储加息及明年再紧缩信号后，周四美股全线大跌，道指下挫逾 1500 点，算力融资前景承压拖累科技板块同步回调。",
+      "source": "搜狐财经",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVmVXb0Y2Q0NWWkxwMmVpMno4UUstREMxUC1TNmplSEdURDAza09kMzdZMGRLQVYtTEl3XzY5dGthN2R2dm5pWE5La2NYZ0thTV91dFdfTHJLaUdMcHJNMVphRENNajR4d1RxSlBpQUtUdUlRYTZKQzlEM2tVXzNjV1V4aDIyUDVN?oc=5",
+      "tags": [
+        "美股",
+        "美联储"
+      ]
+    },
+    {
+      "id": "n07",
+      "category": "财经",
+      "title": "现货黄金连续走低跌破 3700 美元关口，美元指数走强",
+      "summary": "受美国利率路径偏鹰推动美元大幅走高影响，国际现货黄金承压跌破每盎司 3700 美元，黄金资产普遍回吐此前涨幅。",
+      "source": "东方财富网",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5CbkR4R2RBUEpmZ1JKamZ1ZTFheTljb0ZnMDc3SDVQbW1zSTMtYlhLV3ZEQlUxamtoT0xvN3lYbVFmMGRzbDNlOHkxU1A4WVAta21sTnlvQ1BWMEstUzJGLQ?oc=5",
+      "tags": [
+        "黄金",
+        "大宗商品"
+      ]
+    },
+    {
+      "id": "n08",
+      "category": "财经",
+      "title": "世界黄金协会展望 2027 年：全球金价或维持区间震荡",
+      "summary": "协会最新年度报告认为，在利率预期与地缘风险多空交织下，明年黄金走势或呈现一定非对称性与区间波动特征。",
+      "source": "财新",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5oY2ZsWExCRzVIY2dOd2lzeDBBM2Z6ZE40RTZUMTUzVEFhQlVMcXlFY29VbFJrbVVIUzhVcjVoSHp1NDduak1Ib2w4c18xUlV5emJsTWttTkZyY0JZSU9mU1lR?oc=5",
+      "tags": [
+        "黄金市场",
+        "机构展望"
+      ]
+    },
+    {
+      "id": "n09",
+      "category": "财经",
+      "title": "11 月中国电商物流指数升至 112.3 点，供给履约指标全面改善",
+      "summary": "中物联数据显示 11 月电商物流指数环比回升 0.2 点，时效、履约率及实载率同步上行，末端配送供给能力持续增强。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746563.shtml",
+      "tags": [
+        "物流",
+        "电商指数"
+      ]
+    },
+    {
+      "id": "n10",
+      "category": "财经",
+      "title": "前 11 个月京津冀进出口达 5.06 万亿元，创历史同期新高",
+      "summary": "天津海关统计显示京津冀外贸同比增长 17.8%，占全国比重超一成，11 月单月进出口首次突破 5000 亿元关口。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746579.shtml",
+      "tags": [
+        "京津冀",
+        "外贸"
+      ]
+    },
+    {
+      "id": "n11",
+      "category": "财经",
+      "title": "广州出台首部跨境电商促进条例，明年 1 月 1 日正式施行",
+      "summary": "广州市人大常委会发布跨境电子商务促进条例，为获批综试区十年来首部地方性法规，从通关便利与海外仓等方面提供制度保障。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746577.shtml",
+      "tags": [
+        "跨境电商",
+        "广州"
+      ]
+    },
+    {
+      "id": "n12",
+      "category": "财经",
+      "title": "挪威水产巨头美威北方首条三文鱼深加工产线在天津投产",
+      "summary": "项目落地中新天津生态城，达产后年产值预计约 2 亿元，冰鲜产品可实现京津冀消费市场当日达。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746564.shtml",
+      "tags": [
+        "外资投资",
+        "冷链"
+      ]
+    },
+    {
+      "id": "n13",
+      "category": "财经",
+      "title": "三季报 5500 亿元社保基金重仓动向揭晓：新进 146 只个股",
+      "summary": "公开持仓统计显示社保基金三季度保持稳健调仓节奏，新进 146 家公司前十大流通股东并增持 195 只标的。",
+      "source": "财联社",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5EQU02YzZBUzBiZ2RMcVUwWktaaUdyc0dPUlBRX1NNb3ByVFBLMUxab2F5TERVZ0tvNmY1T0pOcmxUbkdXcUhwVw?oc=5",
+      "tags": [
+        "社保基金",
+        "A股"
+      ]
+    },
+    {
+      "id": "n14",
+      "category": "财经",
+      "title": "18 家公募基金公司罚单曝光，内控与合规审查趋严",
+      "summary": "年内多家基金公司因投研风控、信息披露或营销合规问题收到监管罚单，多个新型违规事由首次进入处罚清单。",
+      "source": "财联社",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1RYlhFdEtoVzU3d0ZGVmdmSTNGbGh1RU96VFYwSW1sMDNxcVRzVVVGbnlWOXlEX2pPVjBRd2F5NGthUnQta1djdg?oc=5",
+      "tags": [
+        "公募监管",
+        "金融合规"
+      ]
+    },
+    {
+      "id": "n15",
+      "category": "科技",
+      "title": "传 DeepSeek 计划明年 2 月初前向科创板提交 IPO 上市申请",
+      "summary": "市场消息称 DeepSeek 正筹备赴上海科创板挂牌并寻求约 2500 亿美元估值，若成行将考验市场大盘科技股承接力。",
+      "source": "财联社",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1UVFNzR0JZNF9heDZIUEVVT1hldEVxb3hIb3ZXc0FaY08zM1pydHBRdTVrT0JDdExQbERBME5zbklEb1p2aE5pQg?oc=5",
+      "tags": [
+        "DeepSeek",
+        "科创板"
+      ]
+    },
+    {
+      "id": "n16",
+      "category": "科技",
+      "title": "我国实现全连接量子网络，首次突破无中继网络容量界限",
+      "summary": "国内科研团队在多用户全连接量子网络实验上取得突破，攻克无中继条件下的传输容量瓶颈，为广域量子互联打基础。",
+      "source": "新华网",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSGZ0ZzBxVmxaZk9xd3k5UUxLRW1lVjU4VVlPNnlfVE00WjVKRU9kOWhONUFWSmpyaTZpTDVtSWlhSmY1NWV3TGlac3l2Yjc5NFJzR0Z2anp6UlUxSENub2dwRURlRVBrSVNDZVY3cUljNE5YRzBDR2VIeHpJckJMb3Vn?oc=5",
+      "tags": [
+        "量子网络",
+        "前沿科研"
+      ]
+    },
+    {
+      "id": "n17",
+      "category": "科技",
+      "title": "科学家首次实现自由电子与光子的量子纠缠",
+      "summary": "最新研究在超快电子显微镜中建立自由电子与光子的量子纠缠态，为量子成像与新型光源研究打开技术新路径。",
+      "source": "澎湃新闻",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBXcS1yaFhNX0o2R0ExRVozVTMwSWh0S043MDdyRGd2a1BQVVRTdlZKS09HUU92cTF4b1VFRkZ1UUszMkd2dVdSWVpnaGY5RmczbnBFdm4xZzgtZjNQSWFvYg?oc=5",
+      "tags": [
+        "量子物理",
+        "光子学"
+      ]
+    },
+    {
+      "id": "n18",
+      "category": "科技",
+      "title": "北京团队在真实光纤跑出千倍提速，为量子通信搭起“立交桥”",
+      "summary": "研究人员在现有商用光纤网络上验证高维量子路由复用方案，显著提升多路量子信号并发传输效率。",
+      "source": "新京报",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9YMTBtbWhiMmluQUJYWlB4aUE0TkE3OG5vZjFOZWEtTGtaLXlNc1ZfTGpHR2ctWG9pMGVnRldGR2xtZ1ZyS3VYZWR6ZU9NcFBlLVNFNDhYUGxFYjdZalA4cnZQaHM?oc=5",
+      "tags": [
+        "量子通信",
+        "光通信"
+      ]
+    },
+    {
+      "id": "n19",
+      "category": "科技",
+      "title": "固态电池安全国标启动制定，“参数战”迎来统一安全标尺",
+      "summary": "固态锂电池及电池组安全技术规范国家标准启动会在京召开，将对热失控、机械冲击等关键安全指标建立统一测试门槛。",
+      "source": "上海有色金属网",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4zRVNYazcxd1FaWkF0UjBNVTcxSzRkaHlMLWdpRUhmTFd0TjBWQ1kxNWk4R0ZBR29XRjZuUUpPM2NSRFhaRUZ1cmEyQ01vd3BHUzRzWUFJaTRIU0RtQUxqckFHeVFFc01Hc3M0VFl6TXhEQQ?oc=5",
+      "tags": [
+        "固态电池",
+        "国家标准"
+      ]
+    },
+    {
+      "id": "n20",
+      "category": "科技",
+      "title": "Kimi 筹备推出 Flash 轻量大模型，已适配多款国产 AI 芯片",
+      "summary": "消息称月之暗面即将发布主打低延迟高性价比的 Flash 版本模型，并与多家本土算力芯片厂商完成推理适配优化。",
+      "source": "驱动之家",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB1U0hXbm9pS01UYkVrdzN5dUVId1BBR3hYbktFTzRlRHBUNEhWYjlqUHZCSW8tOHRNZ3hPTnVtNlozX3E5cXppR3QzMlVSZDhPbmVjZl9EVkU?oc=5",
+      "tags": [
+        "大模型",
+        "国产芯片"
+      ]
+    },
+    {
+      "id": "n21",
+      "category": "科技",
+      "title": "亚马逊再签超 70 次火箭发射协议，加快卫星互联网星座组网",
+      "summary": "亚马逊锁定多型运载火箭超过 70 次发射机会，持续扩张低轨宽带星座部署节奏，直接竞逐卫星互联网市场。",
+      "source": "财联社",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE94OWo3eWJpaW5TRms2eWFEUU03dVRMcDRoMVNuOVAwWFVBaktsWG9Mc0RrYnktU0lPaWI2bTUxOVhCNzNzeDIzdw?oc=5",
+      "tags": [
+        "卫星互联网",
+        "商业航天"
+      ]
+    },
+    {
+      "id": "n22",
+      "category": "科技",
+      "title": "英伟达参投算力基建商 Nscale 暂停一座大型数据中心项目",
+      "summary": "面对电力接入与融资成本压力，欧洲算力云公司 Nscale 暂缓部分大型算力中心建设，引发市场对算力基建节奏的重新评估。",
+      "source": "东方财富网",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5pNzdDYWRDUHZWTUxhcFoxZDIxTDdlMXRHRVpubURabUFURnBiVXBLZXB2czNuamhLR0ZvR0Ryd0lidld1eUxaSGF5UjhxSE80WmxxTWtudE8wQmh5dnc3OHJtRQ?oc=5",
+      "tags": [
+        "算力中心",
+        "数据中心"
+      ]
+    },
+    {
+      "id": "n23",
+      "category": "科技",
+      "title": "建设银行推出“词元贷”，用算力与 Token 消耗评估 AI 企业授信",
+      "summary": "金融服务开始对接大模型产业计量指标，将企业的模型调用量与算力资产纳入信用评估，缓解轻资产 AI 团队融资难。",
+      "source": "21财经",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVjdHUmVXT1M0MDdKNGpFV3E3ZG1lcEt4N25ER2ZPNzhKblNjdkNvd3dQb0FqeXlGczEzYXZhN2NTamZvYkhoS05oTVVjTkVRRkh5Z0kxbF9nTWlUQnZuM01UUFJ5VFhPcW1vNUYtNnA1ajBhWFpKMU1oYlI2N19SNHJaWQ?oc=5",
+      "tags": [
+        "AI融资",
+        "科技金融"
+      ]
+    },
+    {
+      "id": "n24",
+      "category": "科技",
+      "title": "山东济南发布第二批 89 个机器人应用场景，累计开放 837 个",
+      "summary": "新一批场景覆盖智能制造、智慧农业与医疗物流等 8 大领域，当地通过现场供需撮合加速具身与工业机器人规模落地。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746571.shtml",
+      "tags": [
+        "机器人",
+        "场景开放"
+      ]
+    },
+    {
+      "id": "n25",
+      "category": "科技",
+      "title": "国产腔镜手术机器人提速商业化，微创精度迈向亚毫米级",
+      "summary": "多家本土医疗机器人厂商加快多孔及单孔腔镜系统临床推广，逐步打破高值医疗装备长期依赖进口的格局。",
+      "source": "21财经",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNllRLTJfQ3JWZE5EOUdjN3FjREc3UFlGdjVXZF9aa0lON2hDSXRLanBRTEJMdkpBOWhIS3dmSFNwOEZlWGMycElOcFhxelFmWV9qVHhoOEl2aVVqdzA0VVA3ZndkWDlUUzYtTnZrSjR6cUxMeXJURUI5Rkd6MmJUOXlNd2xRbnQwcHM4aQ?oc=5",
+      "tags": [
+        "手术机器人",
+        "医疗器械"
+      ]
+    },
+    {
+      "id": "n26",
+      "category": "科技",
+      "title": "国家航天局发布首批商业航天公共试验与中试验证平台目录",
+      "summary": "首批目录向商业火箭与卫星研发企业开放共享振动、热真空及综合试验资源，降低民营航天前期重资产投入。",
+      "source": "湖北省经信厅",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8tXzJfQ29TMUZOTjV0N1hLbHFBdmIwTHJpeWx2VUtwT2tjLVFwSjVDLWJRNlpwMkRqLUpNSkotMEdUYnlpcXZfTWFkaFh4Z0FsaXRJemI4VnZTakt1LTEzdlBxM01MWG5oQ0tUWXd1alIwUQ?oc=5",
+      "tags": [
+        "商业航天",
+        "中试平台"
+      ]
+    },
+    {
+      "id": "n27",
+      "category": "科技",
+      "title": "联合国机构与政企学界齐聚香港，探讨人工智能跨境治理",
+      "summary": "与会代表聚焦模型安全评测、跨境数据流通与国际标准互认，呼吁在鼓励创新的同时建立透明可核验的治理框架。",
+      "source": "新华网客户端",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVW5vbFZ6eUpkek9oMUl1TVNNaUpfUVVvVWRtc0dNMGdoc1pLMld2VXA3S3hwWVBVODhoT0QtZkM2bzFuZmxDeDBqeGt0Q2NyRk5zSkdIUTk5c19xZDQ5NV85Z1FwQ2xpYzhGTE5CdEdOYWtxcnZ3TmlwdXlWTzVfc3N3eWwwcnpadHFPOVBjTnFIcXlfcnUzamxn?oc=5",
+      "tags": [
+        "AI治理",
+        "香港"
+      ]
+    },
+    {
+      "id": "n28",
+      "category": "科技",
+      "title": "江波龙完成与 AMD、高通等芯片平台的端侧 AI 存储方案适配",
+      "summary": "面向本地大模型手机与 AI PC 需求，存储厂商加快低功耗高带宽 LPDDR 与嵌入式闪存主控的平台兼容性验证。",
+      "source": "证券之星",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9yMVdWbERQcEN2MnowTzRXQ1lrcGx2Q3JqejFXQ1owUDZxT0hhUHphU05sODBEV3R0YzVKbDljT080dlJNa0hEVERzbzlaeXJHTFlWSHMwSGh5WDB2QmFzMA?oc=5",
+      "tags": [
+        "端侧AI",
+        "存储芯片"
+      ]
+    },
+    {
+      "id": "n29",
+      "category": "汽车",
+      "title": "比亚迪明确“天神之眼”智驾软件全系终身免费，选装激光雷达 1.2 万元",
+      "summary": "面对行业高阶智驾按月订阅趋势，比亚迪高管重申软件功能标配不额外收费，仅激光雷达等硬件选装收取 1.2 万元。",
+      "source": "凤凰网科技",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5uZTJ6MHBjdGpjclN1RUlOTkRIcVdmQ241eWFPLXhCZ2dwUkVEV0ZWTW9RSGJfS0h3elZINmZtRmpQZjRQczNvME1mWFM?oc=5",
+      "tags": [
+        "比亚迪",
+        "智能驾驶"
+      ]
+    },
+    {
+      "id": "n30",
+      "category": "汽车",
+      "title": "蔚来充换电站全国突破一万座，累计帮用户省下超 345 亿元",
+      "summary": "随着换电县县通与超充网络加密，蔚来能源补能站点跨过万座门槛，进一步验证高频补能网络的规模摊薄效应。",
+      "source": "汽车之家",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE42cjRkc21MNXk3c1FUVnhIUlBuQW15YnhUNUZOZ0FybXF3Sm9fSFpCVzl6VDlFbEtfRFpQbjhUN3owZUNXUm9Lb0hFUU9qbGZIcmlQVVVOb2VXTk9IdHBZdGVDLXBtcVphdFNZ?oc=5",
+      "tags": [
+        "蔚来",
+        "换电站"
+      ]
+    },
+    {
+      "id": "n31",
+      "category": "汽车",
+      "title": "吉利新一代不插电混动热效率突破 48.41%，继续深挖内燃机潜能",
+      "summary": "通过超高压缩比与热管理协同，新一代油电混动专用发动机量产热效率推高至 48.41%，瞄准无充电条件家庭的节能刚需。",
+      "source": "爱咖号",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5FaGxBREFWT1lFa2lTcldNdE9iUVNOTldBc19PZUliekVDQV9fQXloLTV1ajMwSWZRV2VuU083NkZOdkNIVk90bVRQLXRBQnplYm15SktmSGo?oc=5",
+      "tags": [
+        "混动技术",
+        "吉利"
+      ]
+    },
+    {
+      "id": "n32",
+      "category": "汽车",
+      "title": "中国车企在 39 个海外市场份额反超日系，汽车年出口迈向千万辆级",
+      "summary": "凭借新能源与智能化先发优势，中国汽车品牌在东南亚、拉美及中东多国市场市占率实现换位，海外本地化产能同步起量。",
+      "source": "盖世汽车",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE43SmJkTGV5VkVfMm9TTWJVbkQxS2pPY3dvampoRzVHVml0OVVYUHlraWR0VjM0RmtzdVVEZjRrZXYtOXFXVm05OFRBZ2dMaVBx?oc=5",
+      "tags": [
+        "汽车出海",
+        "全球市场"
+      ]
+    },
+    {
+      "id": "n33",
+      "category": "体育",
+      "title": "WTT 香港总决赛：孙颖莎战胜陈幸同晋级女单八强",
+      "summary": "在 2026 年 WTT 香港总决赛女单较量中，孙颖莎发挥稳定击败队友陈幸同，顺利锁定八强席位。",
+      "source": "中国新闻网",
+      "url": "http://www.chinanews.com.cn/tp/hd2011/2026/12-11/1213650.shtml",
+      "tags": [
+        "乒乓球",
+        "WTT总决赛"
+      ]
+    },
+    {
+      "id": "n34",
+      "category": "体育",
+      "title": "WTT 香港总决赛：黄镇廷/杜凯琹 3:0 晋级混双四强",
+      "summary": "东道主组合黄镇廷/杜凯琹直落三局轻取印度对手晋级半决赛，下一轮将与中国台北组合林昀儒/郑怡静交手。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-10/10746603.shtml",
+      "tags": [
+        "乒乓球",
+        "混双"
+      ]
+    },
+    {
+      "id": "n35",
+      "category": "体育",
+      "title": "世界花样滑冰大奖赛总决赛在重庆开赛，顶尖名将冰上角逐",
+      "summary": "本赛季花滑大奖赛总决赛落户重庆，男女单人滑、双人滑及冰舞各路好手集结山城展开收官巅峰对决。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-10/10746456.shtml",
+      "tags": [
+        "花样滑冰",
+        "重庆"
+      ]
+    },
+    {
+      "id": "n36",
+      "category": "体育",
+      "title": "杭州进入 U20 亚洲杯赛时模式，4 座亚运场馆承接赛事",
+      "summary": "杭州市公布 U20 亚洲杯筹备进展，将启用四座亚运足球及综合场馆办赛，并同步完善赛区交通与草坪保障。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-10/10746540.shtml",
+      "tags": [
+        "足球",
+        "杭州"
+      ]
+    },
+    {
+      "id": "n37",
+      "category": "文化",
+      "title": "杭州举办“布达与佩斯”特展，141 件匈牙利珍贵文物跨国亮相",
+      "summary": "展览精选匈牙利多家博物馆馆藏银器、瓷器与历史手稿等 141 件文物，系统呈现多瑙河畔双子城的历史风貌。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-10/10746589.shtml",
+      "tags": [
+        "博物馆",
+        "文博特展"
+      ]
+    },
+    {
+      "id": "n38",
+      "category": "文化",
+      "title": "《重修三坊七巷志》在福州首发，扫码可线上“逛”古坊巷",
+      "summary": "新修方志系统梳理三坊七巷建筑沿革与名人故居史料，并配套数字导览二维码，让历史街区记忆可查可游。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-10/10746551.shtml",
+      "tags": [
+        "方志出版",
+        "福州"
+      ]
+    },
+    {
+      "id": "n39",
+      "category": "文化",
+      "title": "美术出版人才创意大展在京启幕，手作书将冰川秋叶装进纸页",
+      "summary": "展览汇聚全国 15 省市 30 位青年创作者作品，以实验书籍和信息可视化探讨气候变暖与生态议题。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-10/10746367.shtml",
+      "tags": [
+        "书籍装帧",
+        "艺术展"
+      ]
+    },
+    {
+      "id": "n40",
+      "category": "文化",
+      "title": "四川眉山启动“东坡文化月”暨冬韵文旅消费季",
+      "summary": "眉山整合三苏遗址、非遗展演与冬季美食推出系列文化活动，推动东坡文脉融入冬季文旅消费体验。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-10/10746574.shtml",
+      "tags": [
+        "东坡文化",
+        "四川"
+      ]
+    },
+    {
+      "id": "n41",
+      "category": "知识",
+      "title": "《自然》动物考古研究：多种现代欧洲犬遗传谱系约千年前成型",
+      "summary": "科研团队通过古犬基因组测序发现，惠比特犬、腊肠犬等现代犬种的基础遗传分支早在中世纪前期便已分化。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-10/10746260.shtml",
+      "tags": [
+        "考古基因组",
+        "自然科学"
+      ]
+    },
+    {
+      "id": "n42",
+      "category": "知识",
+      "title": "雪后这 8 处路面最易暗藏薄冰，砖缝青苔早晚需绕行",
+      "summary": "科普提示指出吸水性强的透水砖、地下车库坡道与桥面背阴处最易融雪复冻，早晚通勤踩砖面中部更防滑。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/life/2026/12-11/10746632.shtml",
+      "tags": [
+        "冬季防滑",
+        "出行安全"
+      ]
+    },
+    {
+      "id": "n43",
+      "category": "知识",
+      "title": "近半数成年人存在睡眠困扰，专家解答早醒多梦应对之道",
+      "summary": "报告显示 48.5% 成年人受入睡难或早醒困扰，医学专家建议固定起床时间、减少睡前蓝光刺激并客观看待手环监测数据。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/jk/2026/12-11/10746620.shtml",
+      "tags": [
+        "睡眠健康",
+        "医学科普"
+      ]
+    },
+    {
+      "id": "n44",
+      "category": "知识",
+      "title": "冬日润燥吃甘蔗有讲究，偏寒人群蒸熟温食更温和",
+      "summary": "传统本草认为甘蔗能生津清热，但糖分较高且性偏甘凉，脾胃虚寒或血糖偏高人群应控制食用量或加热熟吃。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/life/2026/12-11/10746623.shtml",
+      "tags": [
+        "应季饮食",
+        "健康科普"
+      ]
+    },
+    {
+      "id": "n45",
+      "category": "社会",
+      "title": "我国新增 4 个联合国“最佳旅游乡村”，入选总数升至 23 个",
+      "summary": "浙江径山村、安徽西溪南村、海南博后村、云南芒景村入选 2026 年名单，展现乡村生态保护与农文旅融合成果。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-11/10746615.shtml",
+      "tags": [
+        "乡村振兴",
+        "旅游乡村"
+      ]
+    },
+    {
+      "id": "n46",
+      "category": "社会",
+      "title": "“手搓论文”也被判高 AI 率？AIGC 检测标准争议引关注",
+      "summary": "不少大学生反映纯人工撰写且行文规范的论文反被系统标红，不得不故意拆散句式降率，学界呼吁优化原创甄别机制。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-11/10746633.shtml",
+      "tags": [
+        "高校教育",
+        "AIGC检测"
+      ]
+    },
+    {
+      "id": "n47",
+      "category": "社会",
+      "title": "广州白云站试行站内机场值机，空铁联运可享高铁票 8 折",
+      "summary": "广铁联合白云机场推出“经广飞”联运服务，符合条件旅客可在高铁站直接办理值机并免费搭乘机场接驳大巴。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-11/10746624.shtml",
+      "tags": [
+        "空铁联运",
+        "便民出行"
+      ]
+    },
+    {
+      "id": "n48",
+      "category": "社会",
+      "title": "净网专项行动通报：烟台网安打掉黑客窃取个人信息犯罪团伙",
+      "summary": "山东烟台公安网安部门侦破一起利用黑客技术侵入计算机系统盗取公民信息案，依法刑拘 4 名犯罪嫌疑人。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/fz/2026/12-11/10746635.shtml",
+      "tags": [
+        "网络安全",
+        "隐私保护"
+      ]
+    },
+    {
+      "id": "n49",
+      "category": "美食",
+      "title": "“中餐”申遗热潮带动多地开席联动，川粤陕风味齐亮相",
+      "summary": "围绕中餐非遗技艺传播，多地集中举办地方名菜品鉴与烹饪市集，四川火锅、广式早茶与传统面点引来食客打卡。",
+      "source": "搜狐美食",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOT1JYZW9KT2ZVVFpJQ1VwRFhpczBYMWxLdW1kTkd4TWk1QnJpblozSmIyUmFjR29sX0x4XzEtZ09ldHhsdzlaa0thQUZ5R041WWRkLWN6emNtNTFKV25vS1ljdmh2VUE0dTdzaHR3YzFka1E3OGlNOGhST3dQNjZiamhQWm1QYnZlWF9iag?oc=5",
+      "tags": [
+        "中餐非遗",
+        "地方风味"
+      ]
+    },
+    {
+      "id": "n50",
+      "category": "美食",
+      "title": "浙江台州全力申创“世界美食之都”，擦亮山海鲜味城市名片",
+      "summary": "台州围绕新荣记等本土餐饮标杆与糯叽叽小吃生态完善行业标准，借山海食材特色推进世界美食之都申报。",
+      "source": "台州新闻",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ESHBXSm1PYmxRY0hjV3VhTHR4ZUY4NXJ2Y3BpOUVQdUZnclJTbmtUU194NFNWWnlDdzRSeWZ2Wkp6dlNzUGE3Zzl3V0tGMFNRZkdKaXVob211N3pSTF8xOG5ENEJybU4xajQ0?oc=5",
+      "tags": [
+        "台州美食",
+        "美食之都"
+      ]
+    },
+    {
+      "id": "n51",
+      "category": "美食",
+      "title": "千问办公餐饮版上线，AI Agent 助力连锁门店管理采购与巡检",
+      "summary": "新版本针对餐饮连锁门店接入库存预警、供应商比价与后厨食安自检流程，降低多店日常运营沟通成本。",
+      "source": "21财经",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaWhtdk1vU21adFJObHE5WDhiQjZWNXVkNnFUdlNKQmdONVJ0VmdLcXdsWDNaN1lvOHB4Q0tLXzRwTjV2cnMtSTBLd1pWUTRaM253bTlMUndUT0dIVDlqVE81VjQ0bW9WbkExcDJPZkRmWDN1QmtBMktDTFJxamtrTlFqNXFPWGlrNkFqdg?oc=5",
+      "tags": [
+        "智慧餐饮",
+        "供应链"
+      ]
+    },
+    {
+      "id": "n52",
+      "category": "美食",
+      "title": "水果店兴起“冰淇淋小番茄”，育种团队怎么把番茄种成甜品",
+      "summary": "通过筛选高糖低酸种质资源并调控水肥光温，农技团队培育出皮薄爆汁的高甜度小番茄，成功走红精品水果货架。",
+      "source": "中国新闻网",
+      "url": "https://www.chinanews.com.cn/life/2026/12-10/10746122.shtml",
+      "tags": [
+        "时令鲜果",
+        "育种故事"
+      ]
+    }
+  ],
+  "github": [
+    {
+      "id": "g01",
+      "name": "openai/codex",
+      "url": "https://github.com/openai/codex",
+      "stars": "13.8 万",
+      "language": "Rust",
+      "tags": [
+        "编程代理",
+        "CLI"
+      ],
+      "desc": "OpenAI 开源的终端原生编码代理，核心以 Rust 重写实现轻量沙箱与高速执行；在终端自主改代码、跑测试很顺手。"
+    },
+    {
+      "id": "g02",
+      "name": "google-gemini/gemini-cli",
+      "url": "https://github.com/google-gemini/gemini-cli",
+      "stars": "11 万",
+      "language": "TypeScript",
+      "tags": [
+        "终端代理",
+        "Gemini"
+      ],
+      "desc": "Google 官方开源的命令行 AI 代理，原生支持长上下文读写、MCP 工具与联网检索；在终端协作修 Bug 和理仓库高效。"
+    },
+    {
+      "id": "g03",
+      "name": "lobehub/lobehub",
+      "url": "https://github.com/lobehub/lobehub",
+      "stars": "8.7 万",
+      "language": "TypeScript",
+      "tags": [
+        "对话工作台",
+        "插件"
+      ],
+      "desc": "支持多模型切换、知识库挂载与函数插件的高颜值开源 AI 工作台；个人或团队快速搭私有对话与 Agent 入口常用。"
+    },
+    {
+      "id": "g04",
+      "name": "Mintplex-Labs/anything-llm",
+      "url": "https://github.com/Mintplex-Labs/anything-llm",
+      "stars": "6.9 万",
+      "language": "JavaScript",
+      "tags": [
+        "桌面RAG",
+        "知识库"
+      ],
+      "desc": "开箱即用的本地全栈文档问答与私有知识库桌面应用，内置向量库和权限管理；不想折腾环境快速建部门知识库首选。"
+    },
+    {
+      "id": "g05",
+      "name": "continuedev/continue",
+      "url": "https://github.com/continuedev/continue",
+      "stars": "3.7 万",
+      "language": "TypeScript",
+      "tags": [
+        "IDE助手",
+        "可定制"
+      ],
+      "desc": "面向 VS Code 与 JetBrains 的开源代码助手框架，支持自带任意云端或本地模型；团队需要可控内网编码助手时好用。"
+    },
+    {
+      "id": "g06",
+      "name": "getzep/graphiti",
+      "url": "https://github.com/getzep/graphiti",
+      "stars": "3.3 万",
+      "language": "Python",
+      "tags": [
+        "时序图谱",
+        "记忆"
+      ],
+      "desc": "为 AI Agent 打造的实时时序知识图谱引擎，能随时间增量更新实体与关系演化；做长周期个人记忆或业务图谱很扎实。"
+    },
+    {
+      "id": "g07",
+      "name": "ComposioHQ/composio",
+      "url": "https://github.com/ComposioHQ/composio",
+      "stars": "3.2 万",
+      "language": "TypeScript",
+      "tags": [
+        "工具集成",
+        "OAuth"
+      ],
+      "desc": "给 Agent 统一接入 GitHub、Slack、Notion 等数百款 SaaS 的工具层与托管鉴权沙箱；省去手写 OAuth 胶水代码。"
+    },
+    {
+      "id": "g08",
+      "name": "camel-ai/camel",
+      "url": "https://github.com/camel-ai/camel",
+      "stars": "1.8 万",
+      "language": "Python",
+      "tags": [
+        "多智能体",
+        "科研"
+      ],
+      "desc": "专注角色扮演协作与规模化多智能体交互的开源框架，内置丰富环境模拟器；研究 Agent 群体协作或合成数据时常用。"
+    }
+  ],
+  "skills": [
+    {
+      "id": "s01",
+      "name": "huggingface-datasets",
+      "source": "官方",
+      "desc": "用流式切片与转换管线处理 Hugging Face 数据集；准备微调语料时用。",
+      "tags": [
+        "HuggingFace",
+        "数据集"
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/huggingface/skills/tree/main/skills/huggingface-datasets"
+        }
+      ]
+    },
+    {
+      "id": "s02",
+      "name": "gemini-api-dev",
+      "source": "官方",
+      "desc": "按新版 SDK 接入文本生成、结构化输出与工具调用；项目接入 Gemini 时用。",
+      "tags": [
+        "Gemini",
+        "SDK"
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/google-gemini/gemini-skills/tree/main/skills/gemini-api-dev"
+        }
+      ]
+    },
+    {
+      "id": "s03",
+      "name": "executing-plans",
+      "source": "社区",
+      "desc": "按既定实现方案分批编码并设检查点汇报；稳步落地复杂多步骤重构时用。",
+      "tags": [
+        "工作流",
+        "工程执行"
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/obra/superpowers/tree/main/skills/executing-plans"
+        }
+      ]
+    },
+    {
+      "id": "s04",
+      "name": "doc-coauthoring",
+      "source": "官方",
+      "desc": "引导收集背景、分段起草并逐轮审阅长文；与 Agent 协作写技术方案时用。",
+      "tags": [
+        "文档协作",
+        "写作"
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/anthropics/skills/tree/main/skills/doc-coauthoring"
+        }
+      ]
+    },
+    {
+      "id": "s05",
+      "name": "composition-patterns",
+      "source": "官方",
+      "desc": "用复合组件替代繁杂布尔属性，保持 React 接口整洁；重构复杂 UI 时用。",
+      "tags": [
+        "React",
+        "组件架构"
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/vercel-labs/agent-skills/tree/main/skills/composition-patterns"
+        }
+      ]
+    },
+    {
+      "id": "s06",
+      "name": "prisma-postgres-setup",
+      "source": "官方",
+      "desc": "零配置拉起托管 Postgres 并生成连接串与迁移；新全栈项目快速建库时用。",
+      "tags": [
+        "Prisma",
+        "Postgres"
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/prisma/skills/tree/main/prisma-postgres-setup"
+        }
+      ]
+    },
+    {
+      "id": "s07",
+      "name": "firebase-app-hosting-basics",
+      "source": "官方",
+      "desc": "配置 apphosting.yaml、密钥与自动构建；部署 Next.js 应用上线时用。",
+      "tags": [
+        "Firebase",
+        "部署"
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/firebase/agent-skills/tree/main/skills/firebase-app-hosting-basics"
+        }
+      ]
+    },
+    {
+      "id": "s08",
+      "name": "eas-workflows",
+      "source": "官方",
+      "desc": "编排 Expo 云端打包、测试与商店发布流水线；配置移动端 CI/CD 时用。",
+      "tags": [
+        "Expo",
+        "移动端"
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/expo/skills/tree/main/plugins/expo/skills/eas-workflows"
+        }
+      ]
+    },
+    {
+      "id": "s09",
+      "name": "remotion-captions",
+      "source": "官方",
+      "desc": "生成词级同步字幕与动态高亮轨道；给自动化渲染视频配双语字幕时用。",
+      "tags": [
+        "Remotion",
+        "视频字幕"
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/remotion-dev/skills/tree/main/skills/remotion-captions"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "name": "figma-code-connect",
+      "source": "官方",
+      "desc": "维护设计系统组件与源码的映射模板；把 Figma 组件同步给开发团队时用。",
+      "tags": [
+        "Figma",
+        "设计系统"
+      ],
+      "links": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/figma/code-connect"
+        }
+      ]
+    }
+  ],
+  "tips": [
+    {
+      "id": "t01",
+      "title": "用 git bisect 让 Agent 自动二分定位回归提交",
+      "body": "旧功能突然坏掉却不知道哪天改坏的，别靠人肉翻几十个 commit；给 Agent 一个好提交、一个坏提交和一条验证命令，让它自动跑完 bisect 精准揪出罪魁祸首。",
+      "example": "从 v1.4 到 HEAD 之间用 git bisect 跑 npm test 定位登录超时是从哪个 commit 开始坏的",
+      "tags": [
+        "Git",
+        "回归定位"
+      ],
+      "links": [
+        {
+          "label": "Git 官方 · bisect 文档",
+          "url": "https://git-scm.com/docs/git-bisect"
+        }
+      ]
+    },
+    {
+      "id": "t02",
+      "title": "前端改完样式，补做桌面与移动端双视口截图验收",
+      "body": "很多布局错位只在 375px 窄屏或长文本折行时才暴露；每次前端改动收尾时，固定要求浏览器代理同时截 1440px 桌面和 390px 手机两张图并自己看一遍。",
+      "example": "用无头浏览器分别在 1440x900 和 390x844 视口截图，确认卡片没有横向溢出后再收工",
+      "tags": [
+        "响应式",
+        "视觉验收"
+      ],
+      "links": [
+        {
+          "label": "web.dev · 响应式布局基础",
+          "url": "https://web.dev/articles/responsive-web-design-basics"
+        }
+      ]
+    },
+    {
+      "id": "t03",
+      "title": "跨模块改动前先锁定公共 TypeScript 类型契约",
+      "body": "前后端或父子代理分头改代码时，先由一方把共享的请求响应接口写进 types 文件并通过 tsc 检查，后续各自按契约实现，能省去联调时反复对齐字段。",
+      "example": "先把这次新增筛选参数对应的 TypeScript 接口定义改好并跑通 tsc，再分别改接口和页面",
+      "tags": [
+        "类型契约",
+        "工程规范"
+      ],
+      "links": [
+        {
+          "label": "TypeScript · 类型手册",
+          "url": "https://www.typescriptlang.org/docs/handbook/2/everyday-types.html"
+        }
+      ]
+    },
+    {
+      "id": "t04",
+      "title": "模型结构化输出先写 JSON Schema，别靠正则硬抠",
+      "body": "批处理抽字段或生成配置文件时，让 Agent 直接按明确的 JSON Schema 校验脚本落盘，任何缺字段或类型不对在入库前就拦下来，比事后修字符串稳得多。",
+      "example": "写一段 JSON Schema 校验脚本检查生成结果，所有必填字段和枚举通过后再写入目标文件",
+      "tags": [
+        "结构化",
+        "数据校验"
+      ],
+      "links": [
+        {
+          "label": "JSON Schema · 官方指南",
+          "url": "https://json-schema.org/understanding-json-schema"
+        }
+      ]
+    },
+    {
+      "id": "t05",
+      "title": "接口联调前先对齐 OpenAPI 文档再接真实后端",
+      "body": "后端接口还没部署好时，让 Agent 先依据 OpenAPI 描述文件起一个轻量 Mock 服务把前端状态流跑绿，等真实服务就绪只切一次 baseURL 即可。",
+      "example": "照这份 OpenAPI 规范里的错误码和分页结构先写好前端状态处理与 Mock 测试用例",
+      "tags": [
+        "OpenAPI",
+        "联调"
+      ],
+      "links": [
+        {
+          "label": "Swagger · OpenAPI 规范",
+          "url": "https://swagger.io/specification/"
+        }
+      ]
+    },
+    {
+      "id": "t06",
+      "title": "大测试集按文件过滤只跑相关用例，收尾再全量跑绿",
+      "body": "开发迭代期每改两行就跑整套 E2E 会把时间全耗在等待上；修 Bug 期间只筛选相关测试文件快速反馈，确认修通后再在最终提交前跑一次全量套件。",
+      "example": "开发阶段先只跑 auth 相关的单测文件做快速验证，全部改完后再执行一次全量测试",
+      "tags": [
+        "测试效率",
+        "Vitest"
+      ],
+      "links": [
+        {
+          "label": "Vitest · 用例过滤指南",
+          "url": "https://vitest.dev/guide/filtering"
+        }
+      ]
+    },
+    {
+      "id": "t07",
+      "title": "遇到偶发竞态 Bug，让 Agent 跑 20 次循环压测验证",
+      "body": "时序竞争和缓存脏读常常跑一次碰巧通过；修完这类偶发问题别信“单次通过”，明确要求用 repeat 参数连续跑满 20 轮零失败才算真正修复。",
+      "example": "把这条容易偶发超时的用例用 --repeat-each=20 连跑二十遍，确认一轮都不挂再提交",
+      "tags": [
+        "稳定性",
+        "竞态排查"
+      ],
+      "links": [
+        {
+          "label": "Playwright · 重试与稳定性",
+          "url": "https://playwright.dev/docs/test-retries"
+        }
+      ]
+    },
+    {
+      "id": "t08",
+      "title": "每个新配置开关，顺手补一条异常输入单测",
+      "body": "AI 默认常只写“正常传参”的 happy path 测试；要求它遵循 Given-When-Then 为空值、越界值和超时分支各补一条失败路径断言，上线后少一半半夜报警。",
+      "example": "除了正常分支，按 Given-When-Then 给空配置和非法日期各补一条失败路径的单元测试",
+      "tags": [
+        "边界测试",
+        "TDD"
+      ],
+      "links": [
+        {
+          "label": "Martin Fowler · GivenWhenThen",
+          "url": "https://martinfowler.com/bliki/GivenWhenThen.html"
+        }
+      ]
+    },
+    {
+      "id": "t09",
+      "title": "引入新依赖前顺手跑一遍安全审计与包体积检查",
+      "body": "让 Agent 自主选库时偶尔会为了一个小函数装进几十兆重依赖；定一条规矩：加完 package.json 后必须汇报新增包体积与安全审计结果。",
+      "example": "安装这个库前先查一下它的零依赖替代或体积大小，装完跑一次 npm audit 汇报有没有高危漏洞",
+      "tags": [
+        "依赖治理",
+        "安全"
+      ],
+      "links": [
+        {
+          "label": "npm · 安全审计文档",
+          "url": "https://docs.npmjs.com/cli/v10/commands/npm-audit"
+        }
+      ]
+    },
+    {
+      "id": "t10",
+      "title": "代码改完顺手反查 README 里的所有命令与路径",
+      "body": "脚本改了参数或文件挪了目录，文档里过时的命令行最坑后人；收工前让 Agent 照着最新代码核对一遍 README 中的示例命令，保证文档里每条指令都能直接跑通。",
+      "example": "对照刚刚改过的脚本参数，把 README 里所有示例代码和路径核对一遍，过时的直接同步改掉",
+      "tags": [
+        "文档同步",
+        "可维护性"
+      ],
+      "links": [
+        {
+          "label": "Diátaxis · 技术文档框架",
+          "url": "https://diataxis.fr/"
+        }
+      ]
+    }
+  ],
+  "history": [
+    {
+      "id": "h01",
+      "year": "220",
+      "title": "曹丕称帝建曹魏，东汉正式灭亡",
+      "body": "汉献帝刘协禅让帝位于魏王曹丕，曹丕登基定国号为“魏”、改元黄初，延续近两百年的东汉落幕，中国历史正式进入三国时期。",
+      "cat": "政治 · 中国史",
+      "tags": [
+        "政治 · 中国史"
+      ]
+    },
+    {
+      "id": "h02",
+      "year": "1911",
+      "title": "“中国航天之父”钱学森在上海诞生",
+      "body": "作为空气动力学与系统工程大师，钱学森冲破重重阻力归国后主持“两弹一星”与早期火箭导弹研制，为中国航天与国防科技奠基。",
+      "cat": "科学 · 人物",
+      "tags": [
+        "科学 · 人物"
+      ]
+    },
+    {
+      "id": "h03",
+      "year": "1972",
+      "title": "阿波罗 17 号成功着陆月球",
+      "body": "美国航天员塞尔南与施密特驾驶“挑战者号”登月舱降落在陶拉斯—利特罗山谷，成为人类阿波罗计划乃至二十世纪最后一次载人登月。",
+      "cat": "航天 · 探索",
+      "tags": [
+        "航天 · 探索"
+      ]
+    },
+    {
+      "id": "h04",
+      "year": "1997",
+      "title": "《京都议定书》在日本京都通过",
+      "body": "《联合国气候变化框架公约》第三次缔约方大会表决通过这份具有法律约束力的减排协议，首次为主要工业化国家设定温室气体量化减排目标。",
+      "cat": "气候 · 国际",
+      "tags": [
+        "气候 · 国际"
+      ]
+    },
+    {
+      "id": "h05",
+      "year": "2001",
+      "title": "中国正式加入世界贸易组织（WTO）",
+      "body": "历经十五年复关与入世谈判，中国正式成为世贸组织第 143 个成员，深度融入全球贸易分工体系，经济与外贸随后迎来跨越式增长。",
+      "cat": "经济 · 开放",
+      "tags": [
+        "经济 · 开放"
+      ]
+    }
+  ],
+  "travel": {
+    "id": "tr20",
+    "title": "去黄龙溪古镇走青石板老街，下午临溪喝茶吃一根面",
+    "subtitle": "地铁 5 号线回龙站 → 公交 S18 路 → 古镇核心区/三县衙门 → 廊桥溪畔",
+    "intro": "从城南乘地铁 5 号线到回龙站接驳公交直达双流黄龙溪，上午逛明清老街、古榕树与三县衙门旧址，下午沿着鹿溪河廊桥喝碗盖碗茶，冬日慢逛不赶路。",
+    "duration": "1 天",
+    "budget": "地铁+公交往返约 16 元 · 古镇免费开放 · 餐饮人均 45–70 元",
+    "distance": "成都南郊约 42 公里，地铁 5 号线接公交约 1 小时 15 分钟，自驾约 50 分钟",
+    "best": "冬春晴朗或微阴工作日清晨人少清净，穿防滑休闲鞋踩青石板最舒适",
+    "images": [
+      {
+        "src": "assets/huanglongxi-yamen.jpg",
+        "alt": "黄龙溪古镇三县衙门红墙飞檐与堂鼓",
+        "caption": "清代共管三县治安的三县衙门旧址红墙与飞檐。图 / Underbar dk · CC BY-SA 4.0"
+      },
+      {
+        "src": "assets/huanglongxi-street.jpg",
+        "alt": "黄龙溪古镇临水彩绘廊桥与锦江岸景",
+        "caption": "黄龙溪临水廊桥、石栏雕刻与河岸风光。图 / Huangdan2060 · CC0"
+      }
+    ],
+    "route": [
+      {
+        "time": "09:15",
+        "name": "地铁 5 号线转 S18 路公交抵达古镇",
+        "text": "乘地铁 5 号线至回龙站出站换乘 S18 路直达黄龙溪景区入口，进古镇无需门票，顺着牌坊走进正街。"
+      },
+      {
+        "time": "10:15",
+        "name": "三县衙门与古街老院落",
+        "text": "参观清代“一衙管三县”的三县衙门、古戏台与百年黄桷树，青石板路旁保留了不少川西穿斗式木结构老铺。"
+      },
+      {
+        "time": "12:15",
+        "name": "古镇午饭 · 一根面与焦皮肘子",
+        "text": "挑一家老面馆点一碗现甩现煮的黄龙溪一根面，搭配豆豉猫猫鱼或脆皮肘子，热汤下肚正适合冬日驱寒。"
+      },
+      {
+        "time": "14:00",
+        "name": "廊桥吹风喝盖碗茶",
+        "text": "穿过古镇来到锦江与鹿溪河交汇处，在彩绘廊桥边找家临水茶铺要碗茉莉花茶，看江面游船与对岸田园。"
+      },
+      {
+        "time": "16:30",
+        "name": "乘接驳公交返程回城",
+        "text": "天黑前坐 S18 路或机场专线回地铁回龙站，避开晚高峰轻松回到市区。"
+      }
+    ],
+    "tips": [
+      "古镇青石板经年打磨较光滑，阴雨或冬晨湿冷时穿鞋底抓地力好的运动鞋。",
+      "一根面、丁丁糖等小吃现做体验感强，主餐建议选明码标价的本地老馆子。",
+      "周末午后自驾车流偏多，优先“地铁 5 号线+公交”更省找车位的时间。"
+    ],
+    "source": "天府新区 / 双流区文旅公开信息 · 成都公交",
+    "tags": [
+      "黄龙溪",
+      "川西古镇",
+      "地铁公交游"
+    ]
+  }
+}
